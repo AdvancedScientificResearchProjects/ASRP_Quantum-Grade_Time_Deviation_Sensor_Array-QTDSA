@@ -1,0 +1,21 @@
+standard: asrp-knowledge/1.1
+run_id: run-qtdsa-0901
+date: 2026-12-07
+corner: qtdsa
+step: semantic
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-strict-priority-check/1.0
+inputs:
+  - {path: "knowledge/findings.yaml"}
+  - {path: "knowledge/argument.yaml"}
+  - {path: "../research-hub/knowledge/claims.yaml"}
+outputs:
+  - {path: "knowledge/findings.yaml"}
+counts: {checked: 19, failed: 2, passed: 17, checker_errors: 0}
+notes: >-
+  Default-reject check of non-core findings that sit under a premise or in a hub claim and were not verified by run-qtdsa-0601 or run-qtdsa-0802.
+  17 passed with the quotes read in context; their basis is not set, so record_status is unchanged (stated or open).
+  Failed records: semantic fail, record_status open, evidence_level E1, external no. No record deleted.
+  Failed ids and reasons:
+  - f-spec-status-line-last-updated: quotes show only Last Updated July 2026 and the status line; nothing shows an inconsistency with the 2026-11-19 archive date (the study history shows the README last changed 2026-07-18), so the polarity and the inconsistency scope are not supported
+  - f-guides-depends-on-external-references: source says no ASRP study or patent is named as a dependency; the claim says none is a dependency (named vs actual scope)

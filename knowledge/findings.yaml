@@ -775,7 +775,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1007,7 +1007,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1401,7 +1401,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1537,7 +1537,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1583,7 +1583,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1630,8 +1630,8 @@ findings:
   assumptions_ru: *id002
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1821,7 +1821,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1862,7 +1862,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1903,7 +1903,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1940,7 +1940,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1981,7 +1981,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2118,7 +2118,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2133,7 +2133,7 @@ findings:
   polarity: positive
   scope_en: Dependencies as stated by the study
   scope_ru: Зависимости по заявлению исследования
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -2170,8 +2170,8 @@ findings:
   - Коммерческие генераторы обеспечивают нужную проекту стабильность.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2212,7 +2212,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2261,7 +2261,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2298,7 +2298,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2335,7 +2335,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2413,7 +2413,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2521,7 +2521,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
