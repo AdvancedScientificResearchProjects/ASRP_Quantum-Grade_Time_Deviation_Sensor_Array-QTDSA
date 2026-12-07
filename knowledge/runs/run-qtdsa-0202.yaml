@@ -1,0 +1,17 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0202
+date: 2026-12-07
+corner: qtdsa
+step: semantic
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-semantic/1.0
+inputs:
+  - {path: "guide/EVIDENCE.md", sha256: "e113786acb6c1d4ea0cd9ced5ca2e90d16e4a67d76265cd6477bb07ca94a28af"}
+  - {path: "guide/STUDY.md", sha256: "45d159bbd007002029a5fd6de3248e96c3e851d0fa36ab3e75889402e18e4e74"}
+  - {path: "guide/DESIGN.md", sha256: "a3949453ab504c5fe92fe47eca0feb866820f194f397bc75f6fff3cd59ec8fff"}
+  - {path: "guide/ECOSYSTEM.md", sha256: "8155025b9b65e6e58bee5fe1e637e4eb5b6ef120a3cd119559c5152001b8a10a"}
+  - {path: "knowledge/sources.yaml", sha256: "26c8edeaf63167ed15dd1134c24987a630864a3f8f028c200ee6304212188909"}
+outputs:
+  - {path: "knowledge/_parts/guides.yaml", sha256: "c7da736e4048b2f2c5eb5e82c1c7cd2f81e3cb631eadf4d990048d77f7bac2da"}
+counts: {findings: 36, semantic_pass: 36, mechanical_pass: 36}
+notes: "Part guides verified. Wording narrowed in 4 claims; evidence added to 5 findings. All stay stated/open, E0/E1 (no stored full text, no data)."

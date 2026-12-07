@@ -1,0 +1,19 @@
+standard: asrp-knowledge/1.1
+run_id: run-qtdsa-0802
+date: 2026-12-07
+corner: qtdsa
+step: semantic
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-source-appraisal-check/1.0
+inputs:
+  - {path: "knowledge/sources.yaml"}
+  - {path: "knowledge/findings.yaml"}
+  - {path: "knowledge/argument.yaml"}
+outputs:
+  - {path: "knowledge/argument.yaml"}
+  - {path: "knowledge/findings.yaml"}
+counts: {checked: 3, corrected: 1, checker_errors: 0, proven: 13}
+notes: >-
+  Default-reject check of run-qtdsa-0801. Three appraisals (E0, full-text, matches) accepted: own specification text, no data.
+  Thesis context: the 8 arXiv titles and DOIs were checked against the arXiv API. Two summary details corrected: TDC precision range 3-26 ps (one work reports 3.38 ps RMS), and the Kalman divergence is that of the conventional filter covariance, not of mixed ensembles in general.
+  13 core findings with basis source-text and a quote from the source's own text set to record_status: proven; 2 stay open (they record inconsistencies).
