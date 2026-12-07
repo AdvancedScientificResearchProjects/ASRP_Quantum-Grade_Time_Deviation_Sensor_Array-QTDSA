@@ -1,0 +1,83 @@
+standard: asrp-knowledge/1.0
+corner: qtdsa
+sources:
+  - id: qtdsa-spec-archive-2026-11
+    kind: own-publication
+    title: "Quantum-Grade Time Deviation Sensor Array (QTDSA): specification README, pre-showcase state"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: ["guide/EVIDENCE.md:12", "guide/DESIGN.md:5"]
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "The study's own specification text (byte-identical to README.md at tag pre-showcase-2026-11). Primary basis of all design claims; no external literature is cited in it."
+    notes_ru: "Собственный текст спецификации исследования (побайтово совпадает с README.md на теге pre-showcase-2026-11). Первичная основа всех проектных утверждений; внешняя литература в нём не цитируется."
+  - id: qtdsa-readme
+    kind: own-publication
+    title: "QTDSA README (showcase version)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/README.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "Current README; restates the specification and the claimed-vs-shown status."
+    notes_ru: "Текущий README; повторяет спецификацию и статус «заявлено против показано»."
+  - id: qtdsa-guide-evidence
+    kind: own-publication
+    title: "Claimed vs shown (QTDSA evidence page)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/EVIDENCE.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "The study's own audit of which statements are shown and which only claimed."
+    notes_ru: "Собственный аудит исследования: какие утверждения показаны, а какие только заявлены."
+  - id: qtdsa-guide-ecosystem
+    kind: own-publication
+    title: "ASRP ecosystem, patents, security and contact (QTDSA guide page)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/ECOSYSTEM.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "Lists related repositories and patent applications for context only; the study states none is a dependency. Patent rows are not recorded as sources."
+    notes_ru: "Перечисляет связанные репозитории и патентные заявки только для контекста; исследование прямо указывает, что ни одна из них не является зависимостью. Патентные строки не записаны как источники."

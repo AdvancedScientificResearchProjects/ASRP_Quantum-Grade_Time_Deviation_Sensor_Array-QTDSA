@@ -1,0 +1,16 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0001
+date: 2026-12-07
+corner: qtdsa
+step: sources
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-sources/1.0
+inputs:
+  - {path: "README.md", sha256: "36783c2ec849b6f8d9b220fb25842173fc929e5474f2d7044e90d1e0e35ace28"}
+  - {path: "archive/README_2026-11-19_pre-showcase.md", sha256: "d132a9daf97f0cfad2e3cc8f74011c42da042d28d065444781ee20d4f4bbe48c"}
+  - {path: "guide/EVIDENCE.md", sha256: "e113786acb6c1d4ea0cd9ced5ca2e90d16e4a67d76265cd6477bb07ca94a28af"}
+  - {path: "guide/ECOSYSTEM.md", sha256: "8155025b9b65e6e58bee5fe1e637e4eb5b6ef120a3cd119559c5152001b8a10a"}
+outputs:
+  - {path: "knowledge/sources.yaml", sha256: "26c8edeaf63167ed15dd1134c24987a630864a3f8f028c200ee6304212188909"}
+counts: {sources: 4, external_sources: 0, files_stored: 0}
+notes: "The study cites no external literature (no DOI, no reference list). Only the study's own documents are recorded as sources. No full text stored; OpenAlex not needed. Patent applications in guide/ECOSYSTEM.md are context only and not recorded."
