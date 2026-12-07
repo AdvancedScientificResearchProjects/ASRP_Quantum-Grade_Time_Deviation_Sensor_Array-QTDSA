@@ -1,0 +1,1402 @@
+- id: f-spec-principle-indirect
+  claim_en: 'QTDSA infers time deviation indirectly: it measures phase, frequency and their fluctuations, not time directly.'
+  claim_ru: 'QTDSA определяет отклонение времени косвенно: измеряются фаза, частота и их флуктуации, а не время напрямую.'
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:68
+    quote: '**Key principle:** the system does not measure time directly — it measures phase,'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:68
+    quote: '**Key principle:** the system does not measure time directly. It measures phase, frequency and their'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A design review or prototype showing that the planned TDC chain reports an absolute time value that cannot be reduced to phase or frequency differences between the oscillators would contradict this description of the measurement principle.
+  falsifiable_by_ru: Анализ проекта или прототип, показывающий, что запланированная цепочка TDC выдаёт абсолютное значение времени, не сводимое к разностям фазы или частоты осцилляторов, противоречил бы этому описанию принципа.
+  alternatives_en:
+  - Any time-interval counter also measures phase differences; 'inferred time deviation' may be a relabelling of standard phase-difference metrology rather than a distinct principle.
+  alternatives_ru:
+  - Любой счётчик интервалов времени тоже измеряет разности фаз; «выводимое отклонение времени» может быть переименованием стандартной метрологии разностей фаз, а не отдельным принципом.
+  assumptions_en:
+  - The phase and frequency differences of independent oscillators carry usable information about time deviation.
+  - A deviation of time is defined relative to a reference that the study does not yet define.
+  assumptions_ru:
+  - Разности фазы и частоты независимых осцилляторов несут пригодную информацию об отклонении времени.
+  - Отклонение времени определяется относительно эталона, который исследование пока не определяет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-not-a-clock
+  claim_en: The study states that the system is not a clock but a detector of instability.
+  claim_ru: Исследование заявляет, что система не является часами, а является детектором нестабильности.
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:71
+    quote: '**This system is not a clock — it is a detector of instability.**'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:69
+    quote: '**This system is not a clock — it is a detector of instability.**'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: &id001 []
+  alternatives_ru: &id002 []
+  assumptions_en: &id003 []
+  assumptions_ru: &id004 []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-concept-stage-no-hardware
+  claim_en: 'At the archived state, the repository defined only specification, architecture and roadmap: no hardware was built, no firmware written, no measurement data collected.'
+  claim_ru: 'В архивном состоянии репозиторий содержал только спецификацию, архитектуру и дорожную карту: оборудование не построено, прошивка не написана, измерительные данные не собраны.'
+  type: observation
+  polarity: negative
+  scope_en: Self-declared status as of the archive (19 Nov 2026) and the current README.
+  scope_ru: Самооценка статуса на момент архива (19.11.2026) и в текущем README.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:62
+    quote: '**Status: concept / design stage.** This repository currently defines the technical'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:63
+    quote: specification, architecture, and roadmap only — no hardware has been built, no firmware
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:75
+    quote: '**Status: concept / design stage.** This repository defines the specification, the architecture and the'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A repository commit containing hardware design files, firmware or measurement data would contradict the statement for the state after that commit.
+  falsifiable_by_ru: Коммит с файлами проекта оборудования, прошивкой или измерительными данными противоречил бы утверждению для состояния после этого коммита.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-no-validated-result
+  claim_en: The study states that nothing in the specification should be read as a validated result; numbers are design targets.
+  claim_ru: Исследование заявляет, что ничего в спецификации не следует воспринимать как подтверждённый результат; числа - проектные цели.
+  type: observation
+  polarity: negative
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:64
+    quote: written, and no measurement data collected yet. Nothing below should be read as a
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:65
+    quote: validated result; it is a design document for a system that is planned but not yet
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:25
+    quote: '> **Reading guide.** Badges and numbers describe the design, not measurements. Nothing here is a validated result.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-heterogeneous-array
+  claim_en: 'The planned array combines independent oscillators of four types: quartz, TCXO, OCXO and experimental MCU-based clocks.'
+  claim_ru: 'Планируемый массив объединяет независимые осцилляторы четырёх типов: кварц, TCXO, OCXO и экспериментальные MCU-часы.'
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:58
+    quote: array of independent oscillators (quartz, TCXO, OCXO, and experimental MCU-based clocks),
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:64
+    quote: 'indirectly: it measures phase and frequency instability across a heterogeneous array of independent'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - Oscillators of different types share environmental disturbances (temperature, vibration), so they may not be fully independent.
+  alternatives_ru:
+  - Осцилляторы разных типов подвержены общим внешним воздействиям (температура, вибрация), поэтому могут быть не полностью независимыми.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-quartz-range
+  claim_en: The specification supports quartz resonators from 32 kHz to 50 MHz.
+  claim_ru: Спецификация поддерживает кварцевые резонаторы от 32 кГц до 50 МГц.
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:116
+    quote: '- Quartz resonators (32 kHz – 50 MHz) / Кварцевые резонаторы (32 кГц – 50 МГц)'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:88
+    quote: a resolution of 10–50 ps; quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - A 50 MHz input has a 20 ns period; ps-level resolution of its edges depends on jitter and TDC range, which the specification does not state.
+  alternatives_ru:
+  - Входу 50 МГц соответствует период 20 нс; разрешение его фронтов на уровне пс зависит от джиттера и диапазона TDC, которые спецификация не указывает.
+  assumptions_en:
+  - One measurement core can handle input frequencies across this whole range.
+  assumptions_ru:
+  - Одно измерительное ядро способно обрабатывать входные частоты во всём этом диапазоне.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-mcu-auxiliary
+  claim_en: MCU-based clocks are experimental and are not a precise time source; they serve only as an auxiliary channel.
+  claim_ru: MCU-часы экспериментальны и не являются точным источником времени; они используются только как вспомогательный канал.
+  type: definition
+  polarity: negative
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:121
+    quote: ⚠️ **EN:** MCU is not a precise time source — used only as an auxiliary channel.
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:207
+    quote: '- **EN:** Quartz ≠ absolute time. MCU ≠ precision time source. Wireless link ≠ precise'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:89
+    quote: MCU clocks are experimental and only an auxiliary channel.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - Counting MCU clocks as one of four 'sensor types' while treating them as auxiliary leaves unclear whether they enter the main channel count.
+  alternatives_ru:
+  - Учёт MCU-часов как одного из четырёх «типов датчиков» при их вспомогательной роли оставляет неясным, входят ли они в основной счёт каналов.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-quartz-wireless-limits
+  claim_en: The specification states that quartz is not absolute time and that a wireless link is not precise measurement.
+  claim_ru: Спецификация утверждает, что кварц не является абсолютным временем, а беспроводная связь не даёт точных измерений.
+  type: definition
+  polarity: negative
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:207
+    quote: '- **EN:** Quartz ≠ absolute time. MCU ≠ precision time source. Wireless link ≠ precise'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:162
+    quote: '- Wi-Fi / Bluetooth (UI only / только интерфейс)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A measurement over a wireless link that meets the stated ps-level resolution would contradict the statement.
+  falsifiable_by_ru: Измерение по беспроводному каналу с заявленным разрешением на уровне пс противоречило бы утверждению.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-channels-min8-target16-64
+  claim_en: 'Channel topology: a minimum of 8 channels, a target of 16-64 channels, with support for distributed sensors.'
+  claim_ru: 'Топология каналов: минимум 8 каналов, цель 16-64 канала, с поддержкой распределённых датчиков.'
+  type: definition
+  polarity: positive
+  scope_en: Design target; no channel count has been built or tested.
+  scope_ru: Проектная цель; ни одно число каналов не построено и не проверено.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:126
+    quote: '- Minimum / Минимум: 8 channels / каналов'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:127
+    quote: '- Target / Цель: 16–64 channels / каналов'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:87
+    quote: 'hardware blocks and limitations. Headline values: a minimum of 8 channels with a 16–64 channel target;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A published analysis showing that the chosen FPGA/TDC architecture cannot support synchronous acquisition above a given channel count would refute the upper end of the target.
+  falsifiable_by_ru: Опубликованный анализ, показывающий, что выбранная архитектура FPGA/TDC не поддерживает синхронный сбор выше некоторого числа каналов, опроверг бы верхнюю границу цели.
+  alternatives_en:
+  - Phase 2 states 16+ channels and Phase 1 states 4-8; the target may be reached only by staged phases, not by one design.
+  alternatives_ru:
+  - Фаза 2 говорит о 16+ каналах, а фаза 1 - о 4-8; цель может достигаться только поэтапно, а не одним проектом.
+  assumptions_en:
+  - Inter-channel skew stays within the picosecond budget as channels scale from 8 to 64.
+  assumptions_ru:
+  - Перекос между каналами остаётся в пределах пикосекундного бюджета при росте числа каналов с 8 до 64.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-inconsistency-phase1-vs-min8
+  claim_en: Roadmap Phase 1 plans 4-8 channels while the topology section sets a minimum of 8 channels, so the first phase may fall below the stated minimum.
+  claim_ru: Фаза 1 дорожной карты планирует 4-8 каналов, тогда как раздел топологии задаёт минимум 8 каналов, поэтому первая фаза может оказаться ниже заявленного минимума.
+  type: observation
+  polarity: negative
+  scope_en: Internal inconsistency inside one specification text.
+  scope_ru: Внутреннее противоречие в одном тексте спецификации.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:218
+    quote: '| **Phase 1 / Фаза 1** | 4–8 channels / 4–8 каналов |'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:126
+    quote: '- Minimum / Минимум: 8 channels / каналов'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: An owner clarification that 'minimum 8' applies only to the final system and not to Phase 1 would resolve it; the text as written gives no such scoping.
+  falsifiable_by_ru: Пояснение владельца, что «минимум 8» относится только к конечной системе, а не к фазе 1, сняло бы противоречие; в тексте такого ограничения нет.
+  alternatives_en:
+  - Phase 1 is a pilot below the system minimum by intent.
+  - 'Typographic slip: Phase 1 was meant to be 8 or more channels.'
+  alternatives_ru:
+  - Фаза 1 - пилот ниже минимума системы по замыслу.
+  - 'Опечатка: подразумевалось 8 и более каналов в фазе 1.'
+  assumptions_en:
+  - Both statements describe the same system.
+  assumptions_ru:
+  - Оба утверждения описывают одну и ту же систему.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-roadmap-four-phases
+  claim_en: 'The roadmap has four phases: 4-8 channels; 16+ channels with delay compensation; a distributed system; atomic clock integration.'
+  claim_ru: 'Дорожная карта состоит из четырёх фаз: 4-8 каналов; 16+ каналов с компенсацией задержек; распределённая система; интеграция атомных часов.'
+  type: definition
+  polarity: positive
+  scope_en: Plan only; no dates, deliverables or acceptance criteria are given per phase.
+  scope_ru: Только план; сроки, результаты и критерии приёмки по фазам не указаны.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:219
+    quote: '| **Phase 2 / Фаза 2** | 16+ channels + delay compensation / 16+ каналов + компенсация задержек |'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:221
+    quote: '| **Phase 4 / Фаза 4** | Atomic clock integration / Интеграция атомных часов |'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:97
+    quote: 'Four phases: 4–8 channels; 16+ channels with delay compensation; a distributed system; atomic clock'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-roadmap-none-started
+  claim_en: None of the four roadmap phases has started.
+  claim_ru: Ни одна из четырёх фаз дорожной карты не начата.
+  type: observation
+  polarity: negative
+  scope_en: Self-declared status.
+  scope_ru: Самооценка статуса.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:223
+    quote: None of these phases have started yet — see [Overview](#overview--обзор).
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:98
+    quote: integration. **None of the four phases has started.**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-inconsistency-rubidium-vs-phase4
+  claim_en: The reference system already lists a rubidium standard while the roadmap defers atomic clock integration to Phase 4; the specification does not say whether the rubidium standard is a Phase 1 component.
+  claim_ru: Эталон уже включает рубидиевый стандарт, тогда как дорожная карта откладывает интеграцию атомных часов до фазы 4; спецификация не поясняет, входит ли рубидиевый стандарт в фазу 1.
+  type: observation
+  polarity: negative
+  scope_en: Internal inconsistency or unstated phasing.
+  scope_ru: Внутреннее противоречие или неуказанная поэтапность.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:140
+    quote: '- Rubidium standard / Рубидиевый эталон'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:221
+    quote: '| **Phase 4 / Фаза 4** | Atomic clock integration / Интеграция атомных часов |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A statement that the rubidium standard is optional until Phase 4, or that 'atomic clock integration' means a different device, would resolve it.
+  falsifiable_by_ru: Указание, что рубидиевый стандарт необязателен до фазы 4, или что «интеграция атомных часов» означает другое устройство, сняло бы вопрос.
+  alternatives_en:
+  - The rubidium standard is a reference only; Phase 4 refers to atomic clocks as measured sensors.
+  alternatives_ru:
+  - Рубидиевый стандарт - только эталон; фаза 4 относится к атомным часам как измеряемым датчикам.
+  assumptions_en:
+  - The reference system and the roadmap use 'atomic clock' in the same sense.
+  assumptions_ru:
+  - Эталон и дорожная карта используют «атомные часы» в одном смысле.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-resolution-10-50ps
+  claim_en: The measurement core targets a time resolution of 10-50 ps, written as '<= 10-50 ps'.
+  claim_ru: Измерительное ядро нацелено на разрешение по времени 10-50 пс, записанное как «≤ 10-50 пс».
+  type: prediction
+  polarity: positive
+  scope_en: Design target; no TDC has been built or characterised.
+  scope_ru: Проектная цель; TDC не построен и не охарактеризован.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:134
+    quote: '- Resolution / Разрешение: ≤ 10–50 ps / пс'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:88
+    quote: a resolution of 10–50 ps; quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A built FPGA TDC channel whose measured single-shot resolution (RMS) on identical input exceeds 50 ps would refute the target for that implementation.
+  falsifiable_by_ru: Построенный канал TDC на FPGA, у которого измеренное однократное разрешение (СКО) на одинаковом входе превышает 50 пс, опроверг бы цель для этой реализации.
+  alternatives_en:
+  - Resolution (LSB bin width) may reach 10 ps while single-shot precision stays worse because of jitter and clock-tree skew; the text does not say which is meant.
+  alternatives_ru:
+  - Разрешение (ширина кванта) может достигать 10 пс, тогда как однократная точность остаётся хуже из-за джиттера и перекоса тактового дерева; текст не говорит, что имеется в виду.
+  assumptions_en:
+  - An FPGA-based TDC with calibration can reach tens of picoseconds.
+  - Reference-clock jitter and cable delay drift are smaller than the quoted resolution.
+  assumptions_ru:
+  - TDC на FPGA с калибровкой способен достичь десятков пикосекунд.
+  - Джиттер эталонных часов и дрейф задержки кабелей меньше заявленного разрешения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-inconsistency-resolution-wording
+  claim_en: 'The resolution target is worded differently in two places: ''<= 10-50 ps'' in the specification and ''<= 50 ps'' in the issue template; the README restates it as ''10-50 ps'' without the inequality.'
+  claim_ru: 'Цель по разрешению сформулирована по-разному: «≤ 10-50 пс» в спецификации и «≤ 50 пс» в шаблоне задачи; README повторяет её как «10-50 пс» без знака неравенства.'
+  type: observation
+  polarity: negative
+  scope_en: Internal inconsistency in wording of one numeric target.
+  scope_ru: Внутреннее расхождение формулировок одного числового показателя.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:134
+    quote: '- Resolution / Разрешение: ≤ 10–50 ps / пс'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:277
+    quote: '- Phase resolution ≤ 50 ps'
+    relation: qualifies
+  - source: qtdsa-readme
+    locator: README.md:87
+    quote: 'hardware blocks and limitations. Headline values: a minimum of 8 channels with a 16–64 channel target;'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: An owner statement fixing one threshold (for example 50 ps acceptance, 10 ps goal) would resolve it.
+  falsifiable_by_ru: Заявление владельца, фиксирующее один порог (например, приёмка 50 пс, цель 10 пс), сняло бы расхождение.
+  alternatives_en:
+  - 10 ps is the long-term goal and 50 ps the acceptance bound for the first implementation.
+  alternatives_ru:
+  - 10 пс - долгосрочная цель, 50 пс - порог приёмки первой реализации.
+  assumptions_en:
+  - The three wordings refer to the same quantity.
+  assumptions_ru:
+  - Три формулировки относятся к одной и той же величине.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-fpga-tdc-core
+  claim_en: The measurement core requires an FPGA with a time-to-digital converter (TDC) and synchronous multi-channel processing.
+  claim_ru: Измерительное ядро требует FPGA с преобразователем время-код (TDC) и синхронной многоканальной обработкой.
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:132
+    quote: '- FPGA (required / обязательно)'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:133
+    quote: '- TDC (Time-to-Digital Converter)'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:135
+    quote: '- Synchronous multi-channel processing / Синхронная обработка каналов'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - A dedicated TDC ASIC plus FPGA control could meet the same resolution target with a different architecture.
+  alternatives_ru:
+  - Специализированная микросхема TDC плюс управляющая FPGA могла бы достичь той же цели иной архитектурой.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-reference-system
+  claim_en: The reference system consists of a GPSDO and a rubidium standard, with an OCXO as fallback.
+  claim_ru: Эталонная система включает GPSDO и рубидиевый стандарт, а OCXO - как резерв.
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:139
+    quote: '- GPSDO'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:141
+    quote: '- OCXO (fallback / резерв)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - A GPSDO depends on satellite reception; its holdover and stability when the signal is lost are not stated.
+  alternatives_ru:
+  - GPSDO зависит от приёма спутникового сигнала; стабильность и удержание при его потере не указаны.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-delay-model
+  claim_en: 'The delay model corrects a measured time by subtracting cable, hardware and communication delays: T_corrected = T_measured - T_cable - T_hw - T_comm.'
+  claim_ru: 'Модель задержек корректирует измеренное время вычитанием задержек кабеля, аппаратуры и связи: T_corrected = T_measured - T_cable - T_hw - T_comm.'
+  type: mechanism
+  polarity: positive
+  scope_en: Additive model; the study gives no way to measure or calibrate the three terms.
+  scope_ru: Аддитивная модель; способ измерения или калибровки трёх слагаемых не приведён.
+  record_status: stated
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:148
+    quote: T_corrected = T_measured − T_cable − T_hw − T_comm
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A characterisation of a built channel showing a residual delay not captured by the three terms (for example temperature- or amplitude-dependent skew) would refute the completeness of the model.
+  falsifiable_by_ru: Характеризация построенного канала, показывающая остаточную задержку, не учтённую тремя слагаемыми (например, перекос, зависящий от температуры или амплитуды), опровергла бы полноту модели.
+  alternatives_en:
+  - 'Delays are not purely additive and constant: temperature drift and trigger-level walk make them state-dependent.'
+  alternatives_ru:
+  - 'Задержки не являются чисто аддитивными и постоянными: температурный дрейф и уход по порогу делают их зависимыми от состояния.'
+  assumptions_en:
+  - Each delay term can be measured to better than the target resolution.
+  - Delays are constant over the measurement interval.
+  assumptions_ru:
+  - Каждое слагаемое задержки можно измерить точнее целевого разрешения.
+  - Задержки постоянны на интервале измерения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-inconsistency-delay-sources-vs-terms
+  claim_en: The list of delay sources has four entries (cables, connectors, FPGA latency, communication) while the delay model has three terms (T_cable, T_hw, T_comm); how connectors are assigned to a term is not stated.
+  claim_ru: Список источников задержек содержит четыре пункта (кабели, разъёмы, задержка FPGA, связь), а модель - три слагаемых (T_cable, T_hw, T_comm); отнесение разъёмов к слагаемому не указано.
+  type: observation
+  polarity: negative
+  scope_en: Internal gap between a list and a formula.
+  scope_ru: Внутренний пробел между списком и формулой.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:153
+    quote: '- Cables / Кабели'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:154
+    quote: '- Connectors / Разъёмы'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:148
+    quote: T_corrected = T_measured − T_cable − T_hw − T_comm
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A stated mapping (for example connectors counted in T_cable, FPGA latency in T_hw) would resolve it.
+  falsifiable_by_ru: Указанное соответствие (например, разъёмы входят в T_cable, задержка FPGA - в T_hw) сняло бы вопрос.
+  alternatives_en:
+  - Connectors fall under T_cable and FPGA latency under T_hw by convention.
+  alternatives_ru:
+  - Разъёмы по умолчанию входят в T_cable, а задержка FPGA - в T_hw.
+  assumptions_en:
+  - The four listed sources are the complete set.
+  assumptions_ru:
+  - Четыре перечисленных источника - полный набор.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-delay-comp-phase2
+  claim_en: Delay compensation is scheduled for Phase 2 of the roadmap, although the first-phase measurement core already depends on a reference clock and channel synchronisation.
+  claim_ru: Компенсация задержек запланирована на фазу 2 дорожной карты, хотя ядро измерения первой фазы уже зависит от эталона и синхронизации каналов.
+  type: observation
+  polarity: negative
+  scope_en: Possible sequencing gap in the roadmap.
+  scope_ru: Возможный пробел в последовательности дорожной карты.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:219
+    quote: '| **Phase 2 / Фаза 2** | 16+ channels + delay compensation / 16+ каналов + компенсация задержек |'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:278
+    quote: '- Synchronous acquisition'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A statement that Phase 1 measures raw T_measured only, with no claim on absolute delay, would resolve it.
+  falsifiable_by_ru: Указание, что фаза 1 измеряет только T_measured без претензий на абсолютную задержку, сняло бы вопрос.
+  alternatives_en:
+  - Phase 1 needs only relative channel comparison, where common delays cancel.
+  alternatives_ru:
+  - Фазе 1 достаточно относительного сравнения каналов, где общие задержки сокращаются.
+  assumptions_en:
+  - Phase 1 results do not depend on absolute delay.
+  assumptions_ru:
+  - Результаты фазы 1 не зависят от абсолютной задержки.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-metrics-allan
+  claim_en: The software is specified to report fractional frequency deviation (delta f / f), phase deviation delta phi(t) and Allan deviation sigma_y(tau).
+  claim_ru: ПО должно выдавать относительное отклонение частоты (Δf/f), отклонение фазы Δφ(t) и девиацию Аллана σ_y(τ).
+  type: definition
+  polarity: positive
+  scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
+  scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:175
+    quote: '- Δf / f'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:176
+    quote: '- Δφ(t)'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:177
+    quote: '- Allan deviation σ_y(τ)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en:
+  - Allan deviation alone does not separate all noise types; Hadamard or time deviation (TDEV) may be needed, and TDEV is not listed.
+  alternatives_ru:
+  - Девиация Аллана одна не разделяет все типы шумов; могут понадобиться девиация Адамара или TDEV, а TDEV не указан.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-ui-scale-nanoseconds
+  claim_en: The UI is specified to scale down to nanoseconds, although the measurement core targets picosecond resolution.
+  claim_ru: Интерфейс должен масштабироваться до наносекунд, хотя измерительное ядро нацелено на разрешение в пикосекундах.
+  type: observation
+  polarity: negative
+  scope_en: Possible mismatch between display scale and stated resolution.
+  scope_ru: Возможное несоответствие масштаба отображения и заявленного разрешения.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:183
+    quote: '- Scale down to nanoseconds / Масштаб до наносекунд'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:134
+    quote: '- Resolution / Разрешение: ≤ 10–50 ps / пс'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A UI specification allowing picosecond display scales would resolve it.
+  falsifiable_by_ru: Спецификация интерфейса, допускающая масштабы отображения в пс, сняла бы вопрос.
+  alternatives_en:
+  - '''Scale down to nanoseconds'' means a coarsest display step; finer steps are allowed.'
+  alternatives_ru:
+  - «Масштаб до наносекунд» означает самый грубый шаг отображения; более мелкие шаги допускаются.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-environmental-factors
+  claim_en: The specification names temperature, vibration and electromagnetic fields as external factors, but gives no values, limits or mitigation for them.
+  claim_ru: Спецификация называет температуру, вибрации и электромагнитные поля внешними факторами, но не даёт для них значений, пределов или мер защиты.
+  type: observation
+  polarity: negative
+  scope_en: Absence of quantification in the specification text.
+  scope_ru: Отсутствие количественных значений в тексте спецификации.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:187
+    quote: '- Temperature / Температура'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:188
+    quote: '- Vibration / Вибрации'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:189
+    quote: '- Electromagnetic fields / Электромагнитные поля'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A budget in later documents that assigns numeric limits to these factors would show the gap was closed.
+  falsifiable_by_ru: Бюджет в более поздних документах с числовыми пределами для этих факторов показал бы, что пробел закрыт.
+  alternatives_en:
+  - The factors are listed as study subjects (things to be measured), not as disturbances to be rejected.
+  alternatives_ru:
+  - Факторы перечислены как предметы изучения (что измерять), а не как помехи, которые нужно подавлять.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-issue-template-core
+  claim_en: The reference task requires an FPGA core with at least 8 channels, phase resolution of 50 ps or better, synchronous acquisition and reference-clock integration, validated with an identical signal input.
+  claim_ru: Эталонная задача требует ядро на FPGA минимум на 8 каналов, фазовое разрешение не хуже 50 пс, синхронный сбор и интеграцию с эталоном; проверка - на одинаковом входном сигнале.
+  type: method
+  polarity: positive
+  scope_en: Acceptance criteria of a planned task; not executed.
+  scope_ru: Критерии приёмки запланированной задачи; не выполнялась.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:275
+    quote: '- Support ≥ 8 channels'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:284
+    quote: '- Validate with identical signal input'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:112
+    quote: 'The reference task asks for a multi-channel measurement core: at least 8 channels, phase resolution of 50 ps'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A zero-delay test with the same signal fed to all channels that shows an inter-channel spread above 50 ps would fail the criterion.
+  falsifiable_by_ru: Тест с одним сигналом на всех каналах, показывающий разброс между каналами выше 50 пс, не прошёл бы критерий.
+  alternatives_en:
+  - An identical-input test shows only channel skew and noise floor, not accuracy against a reference; it validates relative, not absolute, performance.
+  alternatives_ru:
+  - Тест на одинаковом входе показывает только перекос каналов и шумовой порог, а не точность относительно эталона; он проверяет относительные, а не абсолютные характеристики.
+  assumptions_en:
+  - Identical-signal splitting adds no skew above the resolution target.
+  assumptions_ru:
+  - Разветвление одинакового сигнала не добавляет перекос выше целевого разрешения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-structure-only-readme
+  claim_en: At the archived state the repository contained only README.md; the planned tree (hardware, firmware, software, docs, metadata.yaml) was not created.
+  claim_ru: В архивном состоянии репозиторий содержал только README.md; планируемое дерево (hardware, firmware, software, docs, metadata.yaml) не создано.
+  type: observation
+  polarity: negative
+  scope_en: State at tag pre-showcase-2026-11.
+  scope_ru: Состояние на теге pre-showcase-2026-11.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:230
+    quote: '**EN:** The actual repository currently contains only this `README.md` — no other'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:231
+    quote: files exist yet (`git ls-tree -r --name-only HEAD` returns only `README.md`). The tree below is
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:104
+    quote: 'At tag `pre-showcase-2026-11` the repository held only this `README.md` (archive line 230:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Listing the tree at tag pre-showcase-2026-11 and finding files other than README.md would refute it.
+  falsifiable_by_ru: Просмотр дерева на теге pre-showcase-2026-11 с обнаружением файлов, кроме README.md, опроверг бы утверждение.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-no-qtdsa-patent
+  claim_en: The study states that no patent filing exists for QTDSA and that it does not tie to any existing ASRP Kazpatent filing.
+  claim_ru: Исследование заявляет, что патентной заявки на QTDSA нет и что оно не привязано ни к одной существующей заявке ASRP в Kazpatent.
+  type: observation
+  polarity: negative
+  scope_en: Self-declared legal status; owner to confirm (patents are a flagged item).
+  scope_ru: Самооценка правового статуса; требуется подтверждение владельца (патентные сведения - пункт для владельца).
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:333
+    quote: '**EN:** No patent filing yet — this study is exploratory. QTDSA is a hardware/metrology'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:132
+    quote: '**No QTDSA patent application exists.** The study is exploratory and does not tie to any existing ASRP Kazpatent'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A patent register entry naming QTDSA or its subject matter would contradict the statement.
+  falsifiable_by_ru: Запись патентного реестра с QTDSA или его предметом противоречила бы утверждению.
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en:
+  - The study's statement reflects the complete filing record of the organisation.
+  assumptions_ru:
+  - Заявление исследования отражает полный список заявок организации.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-ecosystem-patents-not-basis
+  claim_en: The study states that the four ASRP patent applications listed in the ecosystem section are context only and are not the IP basis of QTDSA.
+  claim_ru: Исследование заявляет, что четыре перечисленные патентные заявки ASRP приведены только для контекста и не являются патентной основой QTDSA.
+  type: observation
+  polarity: negative
+  scope_en: Self-declared; patent numbers in the list are not recorded here (owner list).
+  scope_ru: Самооценка; номера патентов из списка здесь не фиксируются (список для владельца).
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:369
+    quote: '**EN:** Listed for ecosystem context only — none of these patents are the IP basis for'
+    relation: supports
+  - source: qtdsa-readme
+    locator: README.md:133
+    quote: filing. The patent applications listed for the ecosystem are context only, and **an application is not a granted patent**.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: *id001
+  alternatives_ru: *id002
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-spec-status-line-last-updated
+  claim_en: 'The status line reports ''concept and technical specification defined'' with ''Last Updated: July 2026'', while the archived file is dated 2026-11-19.'
+  claim_ru: 'Строка статуса сообщает «концепция и техническое задание определены» и «Последнее обновление: июль 2026», тогда как архивный файл датирован 2026-11-19.'
+  type: observation
+  polarity: negative
+  scope_en: Date inconsistency between a stated update month and the file's archive date.
+  scope_ru: Расхождение дат между указанным месяцем обновления и датой архивного файла.
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:396
+    quote: '**Last Updated / Последнее обновление:** July 2026'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:398
+    quote: '**Status / Статус:** Concept and technical specification defined; no hardware built, no'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    size: null
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Git history showing that the README content last changed in July 2026 would resolve it.
+  falsifiable_by_ru: История Git, показывающая, что содержимое README последний раз менялось в июле 2026, сняла бы вопрос.
+  alternatives_en:
+  - The archive date is the archiving date, not the content date.
+  alternatives_ru:
+  - Дата архива - это дата архивации, а не дата содержимого.
+  assumptions_en: *id003
+  assumptions_ru: *id004
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0101

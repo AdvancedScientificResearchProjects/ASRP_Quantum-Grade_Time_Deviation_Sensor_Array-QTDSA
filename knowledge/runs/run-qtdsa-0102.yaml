@@ -1,0 +1,17 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0102
+date: 2026-12-07
+corner: qtdsa
+step: extract
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-extract/1.0
+inputs:
+  - {path: "guide/EVIDENCE.md", sha256: "e113786acb6c1d4ea0cd9ced5ca2e90d16e4a67d76265cd6477bb07ca94a28af"}
+  - {path: "guide/STUDY.md", sha256: "45d159bbd007002029a5fd6de3248e96c3e851d0fa36ab3e75889402e18e4e74"}
+  - {path: "guide/DESIGN.md", sha256: "a3949453ab504c5fe92fe47eca0feb866820f194f397bc75f6fff3cd59ec8fff"}
+  - {path: "guide/ECOSYSTEM.md", sha256: "8155025b9b65e6e58bee5fe1e637e4eb5b6ef120a3cd119559c5152001b8a10a"}
+  - {path: "knowledge/sources.yaml", sha256: "26c8edeaf63167ed15dd1134c24987a630864a3f8f028c200ee6304212188909"}
+outputs:
+  - {path: "knowledge/_parts/guides.yaml", sha256: "4eb4807c64b26b762ce2424931769b6226cf5a6ba8c161f3b31a42ab1cec2a27"}
+counts: {findings: 36}
+notes: "Part guides. Sources are the study's own pages; no stored full texts exist, so quotes are taken from the guide pages. Findings stay stated/open, E0/E1."
