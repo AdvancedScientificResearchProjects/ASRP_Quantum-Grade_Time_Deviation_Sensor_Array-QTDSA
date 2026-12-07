@@ -712,7 +712,7 @@
     quote: '- Resolution / Разрешение: ≤ 10–50 ps / пс'
     relation: supports
   - source: qtdsa-spec-archive-2026-11
-    locator: archive/README_2026-11-19_pre-showcase.md:277
+    locator: archive/README_2026-11-19_pre-showcase.md:276
     quote: '- Phase resolution ≤ 50 ps'
     relation: qualifies
   - source: qtdsa-readme
@@ -968,7 +968,7 @@
     quote: '| **Phase 2 / Фаза 2** | 16+ channels + delay compensation / 16+ каналов + компенсация задержек |'
     relation: supports
   - source: qtdsa-spec-archive-2026-11
-    locator: archive/README_2026-11-19_pre-showcase.md:278
+    locator: archive/README_2026-11-19_pre-showcase.md:277
     quote: '- Synchronous acquisition'
     relation: qualifies
   independence:
@@ -1114,15 +1114,15 @@
   design: n/a
   evidence:
   - source: qtdsa-spec-archive-2026-11
-    locator: archive/README_2026-11-19_pre-showcase.md:187
+    locator: archive/README_2026-11-19_pre-showcase.md:188
     quote: '- Temperature / Температура'
     relation: supports
   - source: qtdsa-spec-archive-2026-11
-    locator: archive/README_2026-11-19_pre-showcase.md:188
+    locator: archive/README_2026-11-19_pre-showcase.md:189
     quote: '- Vibration / Вибрации'
     relation: supports
   - source: qtdsa-spec-archive-2026-11
-    locator: archive/README_2026-11-19_pre-showcase.md:189
+    locator: archive/README_2026-11-19_pre-showcase.md:190
     quote: '- Electromagnetic fields / Электромагнитные поля'
     relation: supports
   independence:
@@ -1225,7 +1225,7 @@
     relation: supports
   - source: qtdsa-spec-archive-2026-11
     locator: archive/README_2026-11-19_pre-showcase.md:231
-    quote: files exist yet (`git ls-tree -r --name-only HEAD` returns only `README.md`). The tree below is
+    quote: exist yet (`git ls-tree -r --name-only HEAD` returns only `README.md`). The tree below is
     relation: supports
   - source: qtdsa-readme
     locator: README.md:104
