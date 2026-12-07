@@ -33,10 +33,10 @@
   assumptions_ru:
   - Снимок репозитория на теге - полный учёт исследования.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -76,10 +76,10 @@
   assumptions_ru:
   - Тег указывает на коммит, который описывает исследование.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -115,10 +115,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -160,10 +160,10 @@
   assumptions_ru:
   - Патентный реестр не сверялся; это собственное заявление исследования.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -171,8 +171,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-principle-phase-frequency-instability
-  claim_en: 'The study states the principle of QTDSA: time deviation is inferred from phase and frequency instability of independent oscillators, not measured as time directly.'
-  claim_ru: 'Исследование формулирует принцип QTDSA: отклонение времени выводится из нестабильности фазы и частоты независимых генераторов, а не измеряется напрямую.'
+  claim_en: The study states that the principle of QTDSA is phase and frequency instability, not direct time measurement.
+  claim_ru: 'Исследование заявляет, что принцип QTDSA - нестабильность фазы и частоты, а не прямое измерение времени.'
   type: definition
   polarity: positive
   scope_en: Concept description only; no validation
@@ -205,10 +205,10 @@
   assumptions_ru:
   - Нестабильности генераторов достаточно независимы, чтобы разделяться сравнением.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -242,10 +242,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -291,10 +291,10 @@
   assumptions_ru:
   - Ресурсы ПЛИС и TDC масштабируются до 64 каналов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -340,10 +340,10 @@
   assumptions_ru:
   - TDC с таким разрешением доступен и реализуем в ПЛИС.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -383,10 +383,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -436,10 +436,10 @@
   assumptions_ru:
   - Каждая составляющая задержки измеряется независимо и стабильна во времени.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -481,10 +481,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -522,10 +522,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -563,10 +563,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -604,10 +604,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -649,10 +649,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -690,10 +690,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -733,10 +733,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -774,10 +774,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -811,10 +811,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -852,10 +852,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -863,8 +863,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-numbers-are-design-values
-  claim_en: The study states that every number on its pages is a design value and becomes a result only when a measurement is in the repository.
-  claim_ru: Исследование заявляет, что все числа на его страницах - проектные значения и становятся результатом только при наличии измерения в репозитории.
+  claim_en: The study states that the numbers on its claimed-vs-shown and technical-specification pages are design values, and that a number becomes a result only when a measurement is in the repository.
+  claim_ru: 'Исследование заявляет, что числа на его страницах «заявлено против показано» и технической спецификации - проектные значения, и число становится результатом только при наличии измерения в репозитории.'
   type: method
   polarity: positive
   scope_en: Reading rule the study applies to itself
@@ -893,10 +893,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -930,10 +930,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -975,10 +975,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -998,7 +998,7 @@
   evidence:
   - source: qtdsa-spec-archive-2026-11
     locator: guide/STUDY.md:31
-    quote: The README names no downstream consumer.
+    quote: The README names no downstream consumer. It states no patent, product, course, publication or other study that uses
     relation: supports
   independence:
     independent_sources: 0
@@ -1012,10 +1012,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1042,6 +1042,10 @@
     quote: '- **No ASRP study or patent** is named as a dependency.'
     relation: supports
   - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:38
+    quote: '- **Commercial oscillator types**: quartz resonators, TCXO and OCXO.'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
     locator: guide/DESIGN.md:30
     quote: '- Quartz resonators, 32 kHz to 50 MHz'
     relation: supports
@@ -1061,10 +1065,10 @@
   assumptions_ru:
   - Коммерческие генераторы обеспечивают нужную проекту стабильность.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1072,8 +1076,8 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-not-tied-to-kazpatent-filings
-  claim_en: The study states that QTDSA is a hardware and metrology concept not tied to any existing ASRP Kazpatent filing and that no patent basis is asserted.
-  claim_ru: Исследование заявляет, что QTDSA - аппаратная и метрологическая концепция, не связанная ни с одной существующей заявкой ASRP в Казпатент; патентная основа не утверждается.
+  claim_en: The study states that QTDSA is not tied to any existing ASRP Kazpatent filing and that no patent basis is asserted.
+  claim_ru: 'Исследование заявляет, что QTDSA не связана ни с одной существующей заявкой ASRP в Казпатент и что патентная основа не утверждается.'
   type: observation
   polarity: negative
   scope_en: Legal/patent statement as made by the study; for owner review
@@ -1106,10 +1110,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1147,10 +1151,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1180,6 +1184,10 @@
     locator: guide/ECOSYSTEM.md:42
     quote: The GFS and ASRP.art rows are not QTDSA dependencies. No row here is a granted patent.
     relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:32
+    quote: 'The "Application" column is the README''s own text. The status of each application is not established by this'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1192,10 +1200,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1215,7 +1223,7 @@
   evidence:
   - source: qtdsa-guide-ecosystem
     locator: guide/ECOSYSTEM.md:71
-    quote: It does not state that the organization holds the
+    quote: The README names the organization in its contact table only. It does not state that the organization holds the
     relation: supports
   independence:
     independent_sources: 0
@@ -1229,10 +1237,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1266,10 +1274,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1303,10 +1311,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1344,10 +1352,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1381,10 +1389,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1410,6 +1418,14 @@
     locator: guide/DESIGN.md:151
     quote: '- Synchronous acquisition'
     relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:149
+    quote: '- Support ≥ 8 channels'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:150
+    quote: '- Phase resolution ≤ 50 ps'
+    relation: supports
   - source: qtdsa-guide-evidence
     locator: guide/EVIDENCE.md:34
     quote: Requirement, not result
@@ -1430,10 +1446,10 @@
   assumptions_ru:
   - Разветвитель сигнала вносит пренебрежимо малый перекос.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1456,6 +1472,10 @@
     quote: whose title, "QTDSA — Quantum Time Deviation Sensor Array", has no "Grade"
     relation: supports
   - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:53
+    quote: 'On 2026-07-18 a pull request (`fix/template-alignment`) aligned the README to the house template, renamed the title'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
     locator: guide/STUDY.md:54
     quote: to "Quantum-Grade", and removed the planned repository name. The prior specification text was reduced
     relation: supports
@@ -1473,10 +1493,10 @@
   assumptions_ru:
   - Хеши и даты коммитов в исследовании совпадают с репозиторием.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1510,10 +1530,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
