@@ -1,0 +1,206 @@
+standard: asrp-knowledge/1.0
+corner: qtdsa
+thesis:
+  id: t-main
+  claim_en: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector of instability, not a clock, and all its numbers are design targets, not results.'
+  claim_ru: 'QTDSA — только концепция и спецификация, без оборудования, прошивки и данных: прибор, выводящий отклонение времени из нестабильности фазы и частоты разнородного массива генераторов с компенсацией задержек. Это детектор нестабильности, а не часы, и все его числа — проектные цели, а не результаты.'
+  source_locator: README.md:63
+premises:
+- id: p-principle
+  claim_en: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators, so the instrument is an instability detector and not a clock.
+  claim_ru: Отклонение времени можно выводить косвенно из нестабильности фазы и частоты, измеренной на независимых осцилляторах, поэтому прибор является детектором нестабильности, а не часами.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-spec-principle-indirect
+    relation: supports
+  - finding: f-spec-not-a-clock
+    relation: supports
+  - finding: f-guides-quantum-grade-undefined
+    relation: qualifies
+  - finding: f-guides-purpose-no-hypothesis
+    relation: qualifies
+  falsifiable_by_en: A design review or prototype showing that the planned TDC chain yields an absolute time value that cannot be reduced to phase or frequency differences between the oscillators; or an analysis showing that "time deviation" without a defined reference carries no information beyond ordinary phase-difference metrology.
+  falsifiable_by_ru: Анализ проекта или прототип, показывающий, что цепочка TDC выдаёт абсолютное значение времени, не сводимое к разностям фазы и частоты осцилляторов; либо анализ, показывающий, что «отклонение времени» без заданного эталона не несёт информации сверх обычной метрологии разностей фаз.
+  assumptions_en:
+  - Phase and frequency differences between independent oscillators carry usable information about time deviation.
+  - '"Time deviation" is measured against a reference that the study has not yet defined.'
+  - The term "Quantum-Grade" in the title does not add a technical claim.
+  assumptions_ru:
+  - Разности фазы и частоты независимых осцилляторов несут пригодную информацию об отклонении времени.
+  - «Отклонение времени» измеряется относительно эталона, который исследование пока не определило.
+  - Термин «Quantum-Grade» в названии не добавляет технического утверждения.
+- id: p-heterogeneous-array
+  claim_en: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
+  claim_ru: Разнородный массив кварцевых, TCXO, OCXO и экспериментальных МК-генераторов, не менее 8 каналов и цель 16-64 канала, даёт независимые данные о нестабильности, из которых можно вывести отклонение времени.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-spec-heterogeneous-array
+    relation: supports
+  - finding: f-spec-quartz-range
+    relation: supports
+  - finding: f-spec-channels-min8-target16-64
+    relation: supports
+  - finding: f-spec-mcu-auxiliary
+    relation: qualifies
+  - finding: f-spec-quartz-wireless-limits
+    relation: qualifies
+  - finding: f-spec-inconsistency-phase1-vs-min8
+    relation: undermines
+  falsifiable_by_en: 'A bench test of the array in which oscillators of different types show common-mode drift (for example shared temperature or supply sensitivity) so that the channels are not independent, or in which the MCU auxiliary channel adds noise without information. Also: Phase 1 with 4 channels, as the roadmap allows, failing to meet the stated minimum of 8.'
+  falsifiable_by_ru: 'Стендовое испытание массива, где генераторы разных типов показывают общий дрейф (например, общую чувствительность к температуре или питанию), так что каналы не независимы, или где вспомогательный МК-канал добавляет шум без информации. Также: Фаза 1 на 4 каналах, допускаемая дорожной картой, не достигает заявленного минимума в 8.'
+  assumptions_en:
+  - Oscillators of different types fail independently enough that cross-comparison separates the instability of each.
+  - The MCU-based clock is used only as an auxiliary channel, as the study states.
+  - The Phase 1 roadmap entry (4-8 channels) is a planning shorthand and not the design minimum.
+  assumptions_ru:
+  - Генераторы разных типов нестабильны достаточно независимо, чтобы взаимное сравнение разделяло нестабильность каждого.
+  - МК-генератор используется только как вспомогательный канал, как заявляет исследование.
+  - Запись дорожной карты для Фазы 1 (4-8 каналов) — условное обозначение плана, а не проектный минимум.
+- id: p-delay-compensation
+  claim_en: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator instability.
+  claim_ru: Задержки кабелей, оборудования и связи можно вычесть из измеренного времени, так что остаток отражает нестабильность генераторов.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-spec-delay-model
+    relation: supports
+  - finding: f-guides-delay-model-unvalidated
+    relation: qualifies
+  - finding: f-spec-inconsistency-delay-sources-vs-terms
+    relation: undermines
+  - finding: f-spec-delay-comp-phase2
+    relation: qualifies
+  falsifiable_by_en: 'A calibration on built hardware in which the residual delay after subtracting T_cable, T_hw and T_comm is larger than the instability being measured, or varies with temperature faster than it can be calibrated. Also: a list of delay sources (four, including connectors and FPGA latency) that cannot be mapped to the three subtracted terms.'
+  falsifiable_by_ru: 'Калибровка на собранном оборудовании, где остаточная задержка после вычитания T_cable, T_hw и T_comm превышает измеряемую нестабильность или меняется с температурой быстрее, чем её можно откалибровать. Также: перечень источников задержки (четыре, включая разъёмы и задержку FPGA), не сопоставимый с тремя вычитаемыми членами.'
+  assumptions_en:
+  - Each delay is stable and measurable to better than the target resolution.
+  - Connector and FPGA latency are included in T_cable or T_hw, which the specification does not say.
+  - Delay compensation, scheduled for Phase 2, can be added without redesigning the Phase 1 measurement core.
+  assumptions_ru:
+  - Каждая задержка стабильна и измерима точнее целевого разрешения.
+  - Задержки разъёмов и FPGA входят в T_cable или T_hw, чего спецификация не уточняет.
+  - Компенсацию задержек, запланированную на Фазу 2, можно добавить без перепроектирования измерительного ядра Фазы 1.
+- id: p-measurement-core
+  claim_en: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution of 10-50 ps and report standard stability metrics.
+  claim_ru: FPGA с преобразователем время-код и синхронной многоканальной обработкой может достичь целевого разрешения 10-50 пс и выдавать стандартные метрики стабильности.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-spec-fpga-tdc-core
+    relation: supports
+  - finding: f-spec-resolution-10-50ps
+    relation: supports
+  - finding: f-spec-metrics-allan
+    relation: supports
+  - finding: f-guides-validation-by-identical-signal
+    relation: supports
+  - finding: f-spec-inconsistency-resolution-wording
+    relation: undermines
+  - finding: f-spec-environmental-factors
+    relation: undermines
+  - finding: f-spec-ui-scale-nanoseconds
+    relation: qualifies
+  falsifiable_by_en: 'A built TDC core fed with an identical signal on all channels whose measured spread exceeds 50 ps; or a temperature, vibration or electromagnetic test in which the resolution degrades beyond the target. Also: a decision that the requirement is "<= 50 ps" and not "10-50 ps", which would change what counts as reaching it.'
+  falsifiable_by_ru: 'Собранное ядро TDC, на все каналы которого подан одинаковый сигнал, а измеренный разброс превышает 50 пс; либо испытание на температуру, вибрацию или электромагнитные поля, при котором разрешение хуже цели. Также: решение, что требование — «<= 50 пс», а не «10-50 пс», что изменило бы критерий достижения.'
+  assumptions_en:
+  - The target of 10-50 ps is achievable with commercially available FPGA and TDC components.
+  - Environmental factors (temperature, vibration, electromagnetic fields) can be controlled or compensated, although the specification gives no values for them.
+  - An identical-signal test is a sufficient validation of channel consistency.
+  assumptions_ru:
+  - Цель 10-50 пс достижима на серийных компонентах FPGA и TDC.
+  - Внешние факторы (температуру, вибрацию, электромагнитные поля) можно контролировать или компенсировать, хотя спецификация не задаёт для них значений.
+  - Испытание одинаковым сигналом достаточно для проверки согласованности каналов.
+- id: p-concept-stage
+  claim_en: 'QTDSA is at concept stage: no hardware, firmware or measurement data exist, and every number in the specification is a design target and not a result.'
+  claim_ru: 'QTDSA находится на стадии концепции: оборудования, прошивки и данных измерений нет, а все числа спецификации — проектные цели, а не результаты.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-spec-concept-stage-no-hardware
+    relation: supports
+  - finding: f-spec-structure-only-readme
+    relation: supports
+  - finding: f-spec-no-validated-result
+    relation: supports
+  - finding: f-guides-not-a-measured-result
+    relation: supports
+  - finding: f-spec-roadmap-none-started
+    relation: supports
+  - finding: f-guides-no-binary-files-in-history
+    relation: supports
+  - finding: f-guides-roadmap-four-phases-plan
+    relation: supports
+  falsifiable_by_en: Any hardware design file, firmware, measurement record or results table found in the repository or its history that the study cites as a measured result. The tagged state shows one tracked file (README.md).
+  falsifiable_by_ru: Любой файл проекта оборудования, прошивка, запись измерений или таблица результатов в репозитории или его истории, которую исследование приводит как измеренный результат. На помеченном состоянии отслеживается один файл (README.md).
+  assumptions_en:
+  - The tag pre-showcase-2026-11 and the archived README represent the whole repository state.
+  - No work exists outside the repository that the study counts as a result.
+  assumptions_ru:
+  - Тег pre-showcase-2026-11 и архивный README отражают всё состояние репозитория.
+  - Вне репозитория нет работ, которые исследование считает результатом.
+- id: p-reference-system
+  claim_en: A reference system (GPSDO and rubidium standard, with an OCXO as fallback) anchors the array so that deviations can be expressed against a reference.
+  claim_ru: Эталонная система (GPSDO и рубидиевый стандарт, OCXO как резерв) привязывает массив, так что отклонения можно выражать относительно эталона.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-spec-reference-system
+    relation: supports
+  - finding: f-guides-depends-on-external-references
+    relation: supports
+  - finding: f-spec-inconsistency-rubidium-vs-phase4
+    relation: undermines
+  - finding: f-guides-fpga-required-wireless-ui-only
+    relation: qualifies
+- id: p-metrics
+  claim_en: The software reports fractional frequency deviation, phase deviation and Allan deviation, which makes the inferred instability comparable with standard practice.
+  claim_ru: Программа выдаёт относительное отклонение частоты, отклонение фазы и девиацию Аллана, что делает выводимую нестабильность сопоставимой со стандартной практикой.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-spec-metrics-allan
+    relation: supports
+  - finding: f-spec-issue-template-core
+    relation: supports
+- id: p-no-external-claims
+  claim_en: The study asserts no patent basis, no downstream consumer and no dependency on other ASRP studies, and its ecosystem patent applications are context only.
+  claim_ru: Исследование не заявляет патентной основы, потребителя результатов и зависимости от других исследований ASRP; патентные заявки экосистемы — только контекст.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-spec-no-qtdsa-patent
+    relation: supports
+  - finding: f-spec-ecosystem-patents-not-basis
+    relation: supports
+  - finding: f-guides-patent-applications-not-granted
+    relation: supports
+  - finding: f-guides-no-downstream-consumer
+    relation: supports
+  - finding: f-guides-related-repositories-no-dependency
+    relation: supports
+  - finding: f-guides-organization-not-stated-as-holder
+    relation: supports
+  - finding: f-guides-seven-patron-tiers
+    relation: qualifies
+  - finding: f-guides-open-investment-contact-pending
+    relation: qualifies
+- id: p-record-incomplete
+  claim_en: 'The record is incomplete in places: the team roster is TBD, planned files do not exist, the status date differs from the archive date, and security levels are unassigned.'
+  claim_ru: 'Запись местами неполна: состав команды TBD, запланированных файлов нет, дата статуса отличается от даты архива, уровни безопасности не назначены.'
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-guides-team-roster-tbd
+    relation: supports
+  - finding: f-guides-open-planned-files-missing
+    relation: supports
+  - finding: f-spec-status-line-last-updated
+    relation: supports
+  - finding: f-guides-last-updated-july-2026
+    relation: supports
+  - finding: f-guides-open-security-level-unassigned
+    relation: supports
+  - finding: f-guides-history-title-changed
+    relation: qualifies

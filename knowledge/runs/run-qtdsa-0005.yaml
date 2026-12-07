@@ -1,0 +1,13 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0005
+date: 2026-12-07
+corner: qtdsa
+step: spot-check
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-spot-check/1.0
+inputs:
+  - {path: "knowledge/findings.yaml", sha256: "5d08f92c3ca23c97accdda8acb727eadf86463b8caf001acaa4bc1bd55670bd4"}
+outputs:
+  - {path: "knowledge/spot-check.md", sha256: "e23f339d8d218d7ac4cdd5acfd0651b10a3c4433cdf8d5c7abb30997f0b25001"}
+  - {path: "knowledge/signoff-queue.md", sha256: "23f5698f12f030e0df449f921b008e131c5f5ec2850301082dbb4b650940c7c8"}
+notes: "Checker 0 errors 0 warnings. Sample of 5 from 49 semantic-pass findings. No sign-off candidates."

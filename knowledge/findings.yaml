@@ -1,3 +1,6 @@
+standard: asrp-knowledge/1.0
+corner: qtdsa
+findings:
 - id: f-spec-principle-indirect
   claim_en: 'QTDSA infers time deviation indirectly: it measures phase, frequency and their fluctuations, not time directly.'
   claim_ru: 'QTDSA определяет отклонение времени косвенно: измеряются фаза, частота и их флуктуации, а не время напрямую.'
@@ -16,6 +19,14 @@
   - source: qtdsa-readme
     locator: README.md:68
     quote: '**Key principle:** the system does not measure time directly. It measures phase, frequency and their'
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:22
+    quote: The principle is phase and frequency instability, not direct time measurement (a description of the concept)
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:16
+    quote: The system measures phase, frequency and their fluctuations; it does not read time directly (archive line 68).
     relation: supports
   independence:
     independent_sources: 0
@@ -69,6 +80,10 @@
     locator: README.md:69
     quote: '**This system is not a clock — it is a detector of instability.**'
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:33
+    quote: '"This system is not a clock — it is a detector of instability."'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -79,12 +94,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: &id001 []
-  alternatives_ru: &id002 []
-  assumptions_en: &id003 []
-  assumptions_ru: &id004 []
+  falsifiable_by_en: A design document or data in the study that presents QTDSA as producing an absolute time scale (timekeeping output), which would contradict the sentence that it is a detector of instability.
+  falsifiable_by_ru: Документ или данные исследования, представляющие QTDSA как источник абсолютной шкалы времени (выдачу хода часов), противоречили бы утверждению, что это детектор нестабильности.
+  alternatives_en:
+  - The sentence is a positioning statement; the reference system (GPSDO, rubidium) still supplies a time scale, so the system as a whole may act as a clock.
+  alternatives_ru:
+  - Фраза — позиционирование; эталонная система (GPSDO, рубидий) всё же задаёт шкалу времени, так что система в целом может выступать как часы.
+  assumptions_en:
+  - The statement in the README is the study's final wording of its positioning.
+  assumptions_ru:
+  - Фраза в README — окончательная формулировка позиционирования исследования.
   verification:
     mechanical: pass
     semantic: pass
@@ -119,6 +138,14 @@
     locator: README.md:75
     quote: '**Status: concept / design stage.** This repository defines the specification, the architecture and the'
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:19
+    quote: The document says that no hardware has been built, no firmware written and no measurement data collected
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:71
+    quote: Concept and technical specification defined; no hardware built, no firmware written, no measurement data collected.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -131,10 +158,14 @@
     p: null
   falsifiable_by_en: A repository commit containing hardware design files, firmware or measurement data would contradict the statement for the state after that commit.
   falsifiable_by_ru: Коммит с файлами проекта оборудования, прошивкой или измерительными данными противоречил бы утверждению для состояния после этого коммита.
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  alternatives_en:
+  - The archive may omit hardware, firmware or data that exist outside the repository (for example in private storage).
+  alternatives_ru:
+  - В архиве могут отсутствовать оборудование, прошивка или данные, существующие вне репозитория (например, в закрытом хранилище).
+  assumptions_en:
+  - The archived README states the whole project status at that date.
+  assumptions_ru:
+  - Архивный README описывает весь статус проекта на эту дату.
   verification:
     mechanical: pass
     semantic: pass
@@ -169,6 +200,14 @@
     locator: README.md:25
     quote: '> **Reading guide.** Badges and numbers describe the design, not measurements. Nothing here is a validated result.'
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:67
+    quote: A number here is a design value; it becomes a result only when a measurement is in the repository.
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:7
+    quote: Every value on this page is a design value from the README unless it says otherwise. No value is measured.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -179,12 +218,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  falsifiable_by_en: A table, plot or measurement record in the repository that the study presents as a result with a measured value would contradict the statement that all numbers are design targets.
+  falsifiable_by_ru: Таблица, график или запись измерений в репозитории, поданные как результат с измеренным значением, противоречили бы утверждению, что все числа — проектные цели.
+  alternatives_en:
+  - Some numbers (for example the quartz range 32 kHz - 50 MHz) are component facts and not design targets.
+  alternatives_ru:
+  - Часть чисел (например, диапазон кварца 32 кГц - 50 МГц) — справочные свойства компонентов, а не проектные цели.
+  assumptions_en:
+  - The disclaimer applies to every number in the specification and not only to some sections.
+  assumptions_ru:
+  - Оговорка относится ко всем числам спецификации, а не только к отдельным разделам.
   verification:
     mechanical: pass
     semantic: pass
@@ -225,14 +268,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A design change, or a bench test, showing that the array uses only one oscillator type, or that the four types share a common frequency source, would contradict the claim of independent heterogeneous oscillators.
+  falsifiable_by_ru: Изменение проекта или стендовое испытание, показывающее, что массив использует один тип генераторов или что четыре типа имеют общий источник частоты, противоречило бы заявлению о независимых разнородных генераторах.
   alternatives_en:
   - Oscillators of different types share environmental disturbances (temperature, vibration), so they may not be fully independent.
   alternatives_ru:
   - Осцилляторы разных типов подвержены общим внешним воздействиям (температура, вибрация), поэтому могут быть не полностью независимыми.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - The four oscillator types are available as parts with the stability classes the design expects.
+  assumptions_ru:
+  - Четыре типа генераторов доступны как компоненты с классами стабильности, которых ожидает проект.
   verification:
     mechanical: pass
     semantic: pass
@@ -273,8 +318,8 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A part selection or test showing that quartz resonators across 32 kHz - 50 MHz cannot be read by the planned measurement core would contradict the claimed support range.
+  falsifiable_by_ru: Выбор компонентов или испытание, показывающее, что кварцевые резонаторы в диапазоне 32 кГц - 50 МГц нельзя считывать планируемым ядром, противоречило бы заявленному диапазону поддержки.
   alternatives_en:
   - A 50 MHz input has a 20 ns period; ps-level resolution of its edges depends on jitter and TDC range, which the specification does not state.
   alternatives_ru:
@@ -317,6 +362,14 @@
     locator: README.md:89
     quote: MCU clocks are experimental and only an auxiliary channel.
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:30
+    quote: MCU clocks are experimental and only an auxiliary channel
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:35
+    quote: '> **Limitation:** an MCU is not a precise time source. It is used only as an auxiliary channel.'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -327,14 +380,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A test in which the MCU clock channel measurably improves the inferred time deviation as a primary channel would contradict the claim that it serves only as an auxiliary channel.
+  falsifiable_by_ru: Испытание, в котором канал МК-генератора заметно улучшает выводимое отклонение времени как основной, противоречило бы утверждению, что он только вспомогательный.
   alternatives_en:
   - Counting MCU clocks as one of four 'sensor types' while treating them as auxiliary leaves unclear whether they enter the main channel count.
   alternatives_ru:
   - Учёт MCU-часов как одного из четырёх «типов датчиков» при их вспомогательной роли оставляет неясным, входят ли они в основной счёт каналов.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - The study's classification of the MCU clock as experimental stays valid until it is measured.
+  assumptions_ru:
+  - Классификация МК-генератора как экспериментального остаётся верной, пока его не измерили.
   verification:
     mechanical: pass
     semantic: pass
@@ -377,10 +432,14 @@
     p: null
   falsifiable_by_en: A measurement over a wireless link that meets the stated ps-level resolution would contradict the statement.
   falsifiable_by_ru: Измерение по беспроводному каналу с заявленным разрешением на уровне пс противоречило бы утверждению.
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  alternatives_en:
+  - Quartz is commonly used as a stable time source; the study's limit may reflect only the absence of a reference calibration, not an inherent property.
+  alternatives_ru:
+  - Кварц обычно применяют как стабильный источник времени; ограничение исследования может отражать лишь отсутствие калибровки по эталону, а не свойство кварца.
+  assumptions_en:
+  - The two limits are meant as general physical limits of quartz and of wireless links in this design.
+  assumptions_ru:
+  - Оба ограничения понимаются как общие физические ограничения кварца и беспроводной связи в этом проекте.
   verification:
     mechanical: pass
     semantic: pass
@@ -414,6 +473,18 @@
   - source: qtdsa-readme
     locator: README.md:87
     quote: 'hardware blocks and limitations. Headline values: a minimum of 8 channels with a 16–64 channel target;'
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:28
+    quote: Minimum 8 channels, target 16–64
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:39
+    quote: '- Minimum: 8 channels'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:40
+    quote: '- Target: 16–64 channels'
     relation: supports
   independence:
     independent_sources: 0
@@ -465,6 +536,18 @@
     locator: archive/README_2026-11-19_pre-showcase.md:126
     quote: '- Minimum / Минимум: 8 channels / каналов'
     relation: qualifies
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:50
+    quote: '**Minimum channel count.** The specification says a minimum of 8 channels (line 126). Phase 1 of the roadmap'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:108
+    quote: '| Phase 1 | 4–8 channels |'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:149
+    quote: '- Support ≥ 8 channels'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -533,10 +616,10 @@
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  alternatives_en: &id003 []
+  alternatives_ru: &id004 []
+  assumptions_en: &id001 []
+  assumptions_ru: &id002 []
   verification:
     mechanical: pass
     semantic: pass
@@ -577,12 +660,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  falsifiable_by_en: Any commit, issue or file in the repository showing work on Phase 1 (hardware, firmware or measurement core) would contradict the claim that no phase has started.
+  falsifiable_by_ru: Любой коммит, задача или файл в репозитории, показывающий работу над Фазой 1 (оборудование, прошивка или измерительное ядро), противоречил бы утверждению, что ни одна фаза не начата.
+  alternatives_en:
+  - Preparatory work such as component selection may have happened outside the repository and not count as a started phase.
+  alternatives_ru:
+  - Подготовительная работа (например, выбор компонентов) могла идти вне репозитория и не считаться начатой фазой.
+  assumptions_en:
+  - The roadmap status in the README is current at the archive date.
+  assumptions_ru:
+  - Статус дорожной карты в README актуален на дату архива.
   verification:
     mechanical: pass
     semantic: pass
@@ -613,6 +700,14 @@
     locator: archive/README_2026-11-19_pre-showcase.md:221
     quote: '| **Phase 4 / Фаза 4** | Atomic clock integration / Интеграция атомных часов |'
     relation: qualifies
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:55
+    quote: '**Atomic clock.** Phase 4 is atomic clock integration (line 221). The reference system lists GPSDO, rubidium and'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:111
+    quote: '| Phase 4 | Atomic clock integration |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -662,6 +757,14 @@
   - source: qtdsa-readme
     locator: README.md:88
     quote: a resolution of 10–50 ps; quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:29
+    quote: Resolution 10–50 ps
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:47
+    quote: '- Resolution: ≤ 10–50 ps (design target)'
     relation: supports
   independence:
     independent_sources: 0
@@ -719,6 +822,14 @@
     locator: README.md:87
     quote: 'hardware blocks and limitations. Headline values: a minimum of 8 channels with a 16–64 channel target;'
     relation: qualifies
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:53
+    quote: '**Resolution wording.** The specification gives "≤ 10–50 ps" (line 134); the issue template gives "≤ 50 ps"'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:150
+    quote: '- Phase resolution ≤ 50 ps'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -783,14 +894,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A design analysis showing that an FPGA TDC with synchronous multi-channel processing cannot meet the stated channel count and resolution together would contradict the requirement as feasible.
+  falsifiable_by_ru: Анализ проекта, показывающий, что TDC на FPGA с синхронной многоканальной обработкой не может одновременно обеспечить заявленные число каналов и разрешение, опроверг бы выполнимость требования.
   alternatives_en:
   - A dedicated TDC ASIC plus FPGA control could meet the same resolution target with a different architecture.
   alternatives_ru:
   - Специализированная микросхема TDC плюс управляющая FPGA могла бы достичь той же цели иной архитектурой.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - A TDC implemented in FPGA fabric or in a companion converter chip can serve all channels synchronously.
+  assumptions_ru:
+  - TDC в логике FPGA или во внешней микросхеме может обслуживать все каналы синхронно.
   verification:
     mechanical: pass
     semantic: pass
@@ -837,8 +950,8 @@
   - A GPSDO depends on satellite reception; its holdover and stability when the signal is lost are not stated.
   alternatives_ru:
   - GPSDO зависит от приёма спутникового сигнала; стабильность и удержание при его потере не указаны.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en: *id001
+  assumptions_ru: *id002
   verification:
     mechanical: pass
     semantic: pass
@@ -1025,6 +1138,10 @@
     locator: archive/README_2026-11-19_pre-showcase.md:177
     quote: '- Allan deviation σ_y(τ)'
     relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:77
+    quote: '**Metrics:** Δf / f, Δφ(t), Allan deviation σ_y(τ).'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1035,14 +1152,16 @@
     ci: null
     n: null
     p: null
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
+  falsifiable_by_en: A review showing that Allan deviation cannot be computed from the measured phase data for these oscillators (for example because the data are not stationary) would contradict the metric choice.
+  falsifiable_by_ru: Анализ, показывающий, что девиацию Аллана нельзя вычислить из измеренных данных фазы для этих генераторов (например, из-за нестационарности), противоречил бы выбору метрики.
   alternatives_en:
   - Allan deviation alone does not separate all noise types; Hadamard or time deviation (TDEV) may be needed, and TDEV is not listed.
   alternatives_ru:
   - Девиация Аллана одна не разделяет все типы шумов; могут понадобиться девиация Адамара или TDEV, а TDEV не указан.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - Phase records are long and regular enough for Allan deviation at the intended averaging times.
+  assumptions_ru:
+  - Записи фазы достаточно длинны и регулярны для девиации Аллана на предполагаемых временах усреднения.
   verification:
     mechanical: pass
     semantic: pass
@@ -1089,8 +1208,10 @@
   - '''Scale down to nanoseconds'' means a coarsest display step; finer steps are allowed.'
   alternatives_ru:
   - «Масштаб до наносекунд» означает самый грубый шаг отображения; более мелкие шаги допускаются.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - The nanosecond UI scale is a display setting and does not limit stored data resolution.
+  assumptions_ru:
+  - Шкала интерфейса в наносекундах — настройка отображения и не ограничивает разрешение хранимых данных.
   verification:
     mechanical: pass
     semantic: pass
@@ -1141,8 +1262,10 @@
   - The factors are listed as study subjects (things to be measured), not as disturbances to be rejected.
   alternatives_ru:
   - Факторы перечислены как предметы изучения (что измерять), а не как помехи, которые нужно подавлять.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en:
+  - The factors named (temperature, vibration, electromagnetic fields) are the main environmental limits on oscillator stability in this design.
+  assumptions_ru:
+  - Названные факторы (температура, вибрация, электромагнитные поля) — основные внешние ограничения стабильности генераторов в этом проекте.
   verification:
     mechanical: pass
     semantic: pass
@@ -1231,6 +1354,22 @@
     locator: README.md:104
     quote: 'At tag `pre-showcase-2026-11` the repository held only this `README.md` (archive line 230:'
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:18
+    quote: At tag `pre-showcase-2026-11` the repository tracked one file, `README.md`; there was no code, data, hardware or firmware file
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:56
+    quote: At tag `pre-showcase-2026-11` only `main` and `origin/main` existed. No binary files are in the history.
+    relation: qualifies
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:42
+    quote: The planned layout (hardware, firmware, software, docs) is not created
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:118
+    quote: Nothing below exists yet; `metadata.yaml` is not created.
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1243,10 +1382,14 @@
     p: null
   falsifiable_by_en: Listing the tree at tag pre-showcase-2026-11 and finding files other than README.md would refute it.
   falsifiable_by_ru: Просмотр дерева на теге pre-showcase-2026-11 с обнаружением файлов, кроме README.md, опроверг бы утверждение.
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  alternatives_en:
+  - Other branches or private repositories may hold files that this archived state does not show.
+  alternatives_ru:
+  - Другие ветки или закрытые репозитории могут содержать файлы, которых нет в архивном состоянии.
+  assumptions_en:
+  - The archive file represents the default branch at the tagged date.
+  assumptions_ru:
+  - Архивный файл отражает основную ветку на дату тега.
   verification:
     mechanical: pass
     semantic: pass
@@ -1277,6 +1420,26 @@
     locator: README.md:132
     quote: '**No QTDSA patent application exists.** The study is exploratory and does not tie to any existing ASRP Kazpatent'
     relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:21
+    quote: No QTDSA patent filing exists; the README says the study is exploratory
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:9
+    quote: '**No QTDSA patent application exists.** The README says the study is exploratory.'
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:10
+    quote: is not tied to any existing ASRP Kazpatent
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:11
+    quote: filing. The README claims no patent basis for it, so none is asserted here.
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:32
+    quote: explicitly says that QTDSA does not tie to any existing ASRP Kazpatent filing and that no patent basis is
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1289,8 +1452,8 @@
     p: null
   falsifiable_by_en: A patent register entry naming QTDSA or its subject matter would contradict the statement.
   falsifiable_by_ru: Запись патентного реестра с QTDSA или его предметом противоречила бы утверждению.
-  alternatives_en: *id001
-  alternatives_ru: *id002
+  alternatives_en: *id003
+  alternatives_ru: *id004
   assumptions_en:
   - The study's statement reflects the complete filing record of the organisation.
   assumptions_ru:
@@ -1337,10 +1500,10 @@
     p: null
   falsifiable_by_en: null
   falsifiable_by_ru: null
-  alternatives_en: *id001
-  alternatives_ru: *id002
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  alternatives_en: *id003
+  alternatives_ru: *id004
+  assumptions_en: *id001
+  assumptions_ru: *id002
   verification:
     mechanical: pass
     semantic: pass
@@ -1387,8 +1550,8 @@
   - The archive date is the archiving date, not the content date.
   alternatives_ru:
   - Дата архива - это дата архивации, а не дата содержимого.
-  assumptions_en: *id003
-  assumptions_ru: *id004
+  assumptions_en: *id001
+  assumptions_ru: *id002
   verification:
     mechanical: pass
     semantic: pass
@@ -1400,3 +1563,914 @@
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
+- id: f-guides-quantum-grade-undefined
+  claim_en: The study reports that the title uses the term "Quantum-Grade" and the text does not define it.
+  claim_ru: Исследование сообщает, что в названии использован термин «Quantum-Grade», а в тексте он не определён.
+  type: observation
+  polarity: negative
+  scope_en: Study's own pre-showcase README state (tag pre-showcase-2026-11); one document, no external review
+  scope_ru: Собственное состояние README исследования до витрины (тег pre-showcase-2026-11); один документ, без внешней проверки
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:20
+    quote: The title uses the term "Quantum-Grade"; the text does not define it
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A definition of "Quantum-Grade" anywhere in the specification text would refute the statement.
+  falsifiable_by_ru: Определение «Quantum-Grade» в тексте спецификации опровергло бы утверждение.
+  alternatives_en:
+  - The term is a marketing label with no technical meaning.
+  alternatives_ru:
+  - Термин - маркетинговая метка без технического смысла.
+  assumptions_en:
+  - The title term is a positioning label and not a technical claim.
+  assumptions_ru:
+  - Термин в названии — позиционирование, а не техническое утверждение.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-delay-model-unvalidated
+  claim_en: The study states the delay model T_corrected = T_measured - T_cable - T_hw - T_comm and says it is a formula in the specification that has not been validated.
+  claim_ru: Исследование приводит модель задержки T_corrected = T_measured - T_cable - T_hw - T_comm и сообщает, что это формула спецификации, не прошедшая валидацию.
+  type: mechanism
+  polarity: positive
+  scope_en: Additive model; unvalidated
+  scope_ru: Аддитивная модель; не валидирована
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:31
+    quote: Delay model `T_corrected = T_measured − T_cable − T_hw − T_comm`
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:31
+    quote: A formula in the specification; not validated
+    relation: qualifies
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:61
+    quote: T_corrected = T_measured − T_cable − T_hw − T_comm
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:65
+    quote: and has not been validated.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A calibration showing residual delay not explained by the sum of cable, hardware and communication terms would refute the additive model.
+  falsifiable_by_ru: Калибровка с остаточной задержкой, не объясняемой суммой кабельной, аппаратной и коммуникационной составляющих, опровергла бы аддитивную модель.
+  alternatives_en:
+  - Delays may be temperature-, frequency- or channel-dependent and non-additive.
+  alternatives_ru:
+  - Задержки могут зависеть от температуры, частоты и канала и не быть аддитивными.
+  assumptions_en:
+  - Each delay term can be measured independently and is stable in time.
+  assumptions_ru:
+  - Каждая составляющая задержки измеряется независимо и стабильна во времени.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-roadmap-four-phases-plan
+  claim_en: The study states a four-phase roadmap ending with atomic clock integration and says it is a plan only; none of the phases has started.
+  claim_ru: Исследование приводит дорожную карту из четырёх фаз с интеграцией атомных часов в конце и говорит, что это только план; ни одна фаза не начата.
+  type: observation
+  polarity: positive
+  scope_en: Plan, not schedule
+  scope_ru: План, не расписание
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:32
+    quote: Four phases, atomic clock integration last
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:41
+    quote: None of the four roadmap phases has started
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:113
+    quote: '**None of these phases have started yet.** The phases are a plan, not a schedule.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Evidence of work done in any phase (code, boards, data) would refute that none has started.
+  falsifiable_by_ru: Свидетельство выполненной работы по любой фазе (код, платы, данные) опровергло бы утверждение, что ни одна не начата.
+  alternatives_en:
+  - The study may later start Phase 1 and the statement would then be out of date; it describes only the archived state.
+  alternatives_ru:
+  - Исследование может позже начать Фазу 1, и утверждение устареет; оно описывает только архивное состояние.
+  assumptions_en:
+  - The guide pages and the archived README describe the same state.
+  assumptions_ru:
+  - Страницы руководства и архивный README описывают одно состояние.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-team-roster-tbd
+  claim_en: The study reports that its team roster is not published and is marked TBD.
+  claim_ru: Исследование сообщает, что список команды не опубликован и помечен TBD.
+  type: observation
+  polarity: negative
+  scope_en: Statement about the document; no personal data recorded
+  scope_ru: Утверждение о документе; персональные данные не записываются
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:43
+    quote: The team roster is not published
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:61
+    quote: The README marks the roster "TBD".
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A named team roster in the README would refute it.
+  falsifiable_by_ru: Именной список команды в README опроверг бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-last-updated-july-2026
+  claim_en: The study reports that the README's "Last Updated" date is July 2026.
+  claim_ru: Исследование сообщает, что дата «Last Updated» в README - июль 2026.
+  type: observation
+  polarity: positive
+  scope_en: Study's own pre-showcase README state (tag pre-showcase-2026-11); one document, no external review
+  scope_ru: Собственное состояние README исследования до витрины (тег pre-showcase-2026-11); один документ, без внешней проверки
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:44
+    quote: The "Last Updated" date is July 2026
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:72
+    quote: 'The README states: "Last Updated: July 2026".'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-open-security-level-unassigned
+  claim_en: The study reports that it defines four data classification levels (PUBLIC, RESEARCH, RESTRICTED, INTERNAL) and assigns none to the README or any planned file.
+  claim_ru: Исследование сообщает, что определяет четыре уровня классификации данных (PUBLIC, RESEARCH, RESTRICTED, INTERNAL) и ни один не назначает README или планируемым файлам.
+  type: observation
+  polarity: negative
+  scope_en: Open question; not fixed in the source
+  scope_ru: Открытый вопрос; в источнике не исправлено
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:57
+    quote: '**Security level.** Four data classification levels are defined (lines 322–327). None is assigned to this README'
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:46
+    quote: The README defines four levels. It does not assign one to this repository.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A classification label on the README or in metadata.yaml would resolve it.
+  falsifiable_by_ru: Метка классификации на README или в metadata.yaml сняла бы вопрос.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-open-planned-files-missing
+  claim_en: The study reports that the planned metadata.yaml and three docs files do not exist and have no creation date.
+  claim_ru: Исследование сообщает, что планируемые metadata.yaml и три файла docs не существуют и без даты создания.
+  type: observation
+  polarity: negative
+  scope_en: Open question
+  scope_ru: Открытый вопрос
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:59
+    quote: '**Planned files.** The planned tree includes `metadata.yaml` and three `docs/` files (lines 243, 258–261). None exists'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Existence of those files in the repository would refute it.
+  falsifiable_by_ru: Наличие этих файлов в репозитории опровергло бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-open-investment-contact-pending
+  claim_en: The study reports that the "Investment inquiries" contact is marked pending, with no URL.
+  claim_ru: Исследование сообщает, что контакт «Investment inquiries» помечен как ожидающий, без URL.
+  type: observation
+  polarity: negative
+  scope_en: Statement about the document
+  scope_ru: Утверждение о документе
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:62
+    quote: '**Investment contact.** "Investment inquiries" is marked "pending" (line 29), with no URL.'
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:60
+    quote: 'Investment inquiries are pending: the URL has not been provided.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A URL for investment inquiries in the README would refute it.
+  falsifiable_by_ru: URL для инвестиционных запросов в README опроверг бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-not-a-measured-result
+  claim_en: The study states that nothing on the claimed-vs-shown page is a measured result.
+  claim_ru: Исследование заявляет, что ничто на странице «заявлено против показано» не является измеренным результатом.
+  type: observation
+  polarity: 'null'
+  scope_en: Self-audit page
+  scope_ru: Страница самоаудита
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:10
+    quote: Nothing here is a measured result.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A measured dataset in the repository would show the statement incomplete.
+  falsifiable_by_ru: Набор измерений в репозитории показал бы неполноту утверждения.
+  alternatives_en:
+  - The page may exclude from 'measured results' some quantities that were measured elsewhere, so the statement is limited to that page.
+  alternatives_ru:
+  - Страница может не относить к «измеренным результатам» величины, измеренные в другом месте, поэтому утверждение ограничено этой страницей.
+  assumptions_en:
+  - The claimed-vs-shown page lists all numbers the study uses.
+  assumptions_ru:
+  - Страница «заявлено и показано» перечисляет все числа, которые использует исследование.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-purpose-no-hypothesis
+  claim_en: The study reports that no scientific hypothesis or research question is stated; the purpose is engineering (an instrument that detects instability between oscillators).
+  claim_ru: Исследование сообщает, что научная гипотеза или исследовательский вопрос не сформулированы; цель инженерная (прибор, обнаруживающий нестабильность между генераторами).
+  type: observation
+  polarity: 'null'
+  scope_en: Reading of the README by the study; the study marks the design-question framing as its own interpretation
+  scope_ru: Прочтение README самим исследованием; рамку проектного вопроса исследование называет своей интерпретацией
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:20
+    quote: The repository gives no scientific hypothesis; the "why" is engineering
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:25
+    quote: No research question or hypothesis is stated in the repository.
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:27
+    quote: interpretation of the document, not a claim made by it.
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A hypothesis or research question in the README would refute it.
+  falsifiable_by_ru: Гипотеза или исследовательский вопрос в README опровергли бы утверждение.
+  alternatives_en:
+  - The engineering purpose may carry an implicit hypothesis (that instability detection yields time deviation) that the study did not write out.
+  alternatives_ru:
+  - Инженерная цель может содержать неявную гипотезу (что обнаружение нестабильности даёт отклонение времени), которую исследование не записало.
+  assumptions_en:
+  - The study's guide pages list all questions and hypotheses the study has.
+  assumptions_ru:
+  - Страницы руководства перечисляют все вопросы и гипотезы исследования.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-no-downstream-consumer
+  claim_en: 'The study reports that the README names no downstream consumer: no patent, product, course, publication or other study uses QTDSA.'
+  claim_ru: 'Исследование сообщает, что README не называет потребителей результата: ни патента, ни продукта, курса, публикации или другого исследования, использующих QTDSA.'
+  type: observation
+  polarity: negative
+  scope_en: Statement about the README
+  scope_ru: Утверждение о README
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:31
+    quote: The README names no downstream consumer. It states no patent, product, course, publication or other study that uses
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A named downstream consumer in the README would refute it.
+  falsifiable_by_ru: Названный в README потребитель результата опроверг бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-depends-on-external-references
+  claim_en: 'The study states its dependencies: external reference standards (GPSDO, rubidium, OCXO as fallback) and commercial oscillator types (quartz, TCXO, OCXO); no ASRP study or patent is a dependency.'
+  claim_ru: 'Исследование перечисляет зависимости: внешние эталоны (GPSDO, рубидий, OCXO как резерв) и коммерческие типы генераторов (кварц, TCXO, OCXO); ни одно исследование или патент ASRP не является зависимостью.'
+  type: observation
+  polarity: positive
+  scope_en: Dependencies as stated by the study
+  scope_ru: Зависимости по заявлению исследования
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:37
+    quote: '- **External reference standards**: GPSDO, a rubidium standard, and an OCXO as fallback'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:39
+    quote: '- **No ASRP study or patent** is named as a dependency.'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:38
+    quote: '- **Commercial oscillator types**: quartz resonators, TCXO and OCXO.'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:30
+    quote: '- Quartz resonators, 32 kHz to 50 MHz'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A README passage naming an ASRP study or patent as an input would refute the last part.
+  falsifiable_by_ru: Фрагмент README, называющий исследование или патент ASRP входными данными, опроверг бы последнюю часть.
+  alternatives_en:
+  - GPSDO depends on satellite signals available at the site.
+  alternatives_ru:
+  - GPSDO зависит от спутниковых сигналов, доступных на месте.
+  assumptions_en:
+  - Commercial oscillators meet the stability the design needs.
+  assumptions_ru:
+  - Коммерческие генераторы обеспечивают нужную проекту стабильность.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-related-repositories-no-dependency
+  claim_en: The study lists six related ASRP repositories and states that the README names no dependency on any of them.
+  claim_ru: Исследование перечисляет шесть связанных репозиториев ASRP и заявляет, что README не называет зависимости ни от одного из них.
+  type: observation
+  polarity: 'null'
+  scope_en: Ecosystem context
+  scope_ru: Контекст экосистемы
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:27
+    quote: These are listed as related repositories. The README names no dependency on them.
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:43
+    quote: The README lists three hyperbolic-field studies, ASRP.art, a UAP study and PLFM RADAR as related repositories.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A README sentence declaring a dependency on one of them would refute it.
+  falsifiable_by_ru: Предложение в README о зависимости от одного из них опровергло бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-patent-applications-not-granted
+  claim_en: The study states that the patent rows on its ecosystem page are applications, not granted patents, that their status is not established by the repository, and that none is the IP basis for QTDSA.
+  claim_ru: Исследование заявляет, что патентные строки на странице экосистемы - заявки, а не выданные патенты, их статус репозиторием не установлен, и ни одна не является IP-основой QTDSA.
+  type: observation
+  polarity: 'null'
+  scope_en: Legal-status statement as made by the study; not verified against a register; for owner review
+  scope_ru: Заявление о правовом статусе самого исследования; по реестру не проверено; для проверки владельцем
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:13
+    quote: '**An application is not a granted patent.** The patent rows below are applications listed for ecosystem context'
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:33
+    quote: repository. The repository does not name the applicants; an application is not a granted patent.
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:42
+    quote: The GFS and ASRP.art rows are not QTDSA dependencies. No row here is a granted patent.
+    relation: supports
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:32
+    quote: The "Application" column is the README's own text. The status of each application is not established by this
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A register entry showing a grant for a listed application, or a README line making one the QTDSA basis, would refute parts of it.
+  falsifiable_by_ru: Запись реестра о выдаче по перечисленной заявке или строка README, делающая её основой QTDSA, опровергла бы часть утверждения.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-organization-not-stated-as-holder
+  claim_en: The study states that the README names the organization in its contact table only and does not state that the organization holds the listed patent applications.
+  claim_ru: Исследование заявляет, что README называет организацию только в таблице контактов и не утверждает, что она владеет перечисленными патентными заявками.
+  type: observation
+  polarity: negative
+  scope_en: Legal statement as made by the study; for owner review
+  scope_ru: Правовое заявление самого исследования; для проверки владельцем
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:71
+    quote: The README names the organization in its contact table only. It does not state that the organization holds the
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A README sentence naming the organization as applicant would refute it.
+  falsifiable_by_ru: Предложение README, называющее организацию заявителем, опровергло бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-seven-patron-tiers
+  claim_en: The study states there are 7 patron tiers, from Principal Philanthropist to Individual Contributor.
+  claim_ru: Исследование заявляет, что существует 7 уровней патронов, от Principal Philanthropist до Individual Contributor.
+  type: observation
+  polarity: positive
+  scope_en: Funding statement as made by the study; for owner review
+  scope_ru: Заявление о финансировании самого исследования; для проверки владельцем
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-guide-ecosystem
+    locator: guide/ECOSYSTEM.md:59
+    quote: There are 7 patron tiers, from Principal Philanthropist to
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The patrons page listing a different number of tiers would refute it.
+  falsifiable_by_ru: Страница патронов с иным числом уровней опровергла бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-limitations-quartz-mcu-wireless
+  claim_en: 'The study states three limitations: quartz is not absolute time, an MCU is not a precision time source, and a wireless link is not precise measurement.'
+  claim_ru: 'Исследование заявляет три ограничения: кварц не есть абсолютное время, МК не точный источник времени, беспроводная связь не есть точное измерение.'
+  type: review-statement
+  polarity: positive
+  scope_en: Stated limitations; untested
+  scope_ru: Заявленные ограничения; не проверены
+  record_status: stated
+  evidence_level: E1
+  design: expert-opinion
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:102
+    quote: '- Quartz is not absolute time. An MCU is not a precision time source. A wireless link is not precise measurement.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Measurements showing a wireless link carries timing data at picosecond fidelity would refute the third limitation.
+  falsifiable_by_ru: Измерения, показывающие передачу временных данных по беспроводной связи с пикосекундной точностью, опровергли бы третье ограничение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-fpga-required-wireless-ui-only
+  claim_en: The study specifies an FPGA as required for the measurement core and limits Wi-Fi and Bluetooth to the user interface.
+  claim_ru: Исследование требует ПЛИС для измерительного ядра и ограничивает Wi-Fi и Bluetooth пользовательским интерфейсом.
+  type: method
+  polarity: positive
+  scope_en: Design requirement; unbuilt
+  scope_ru: Проектное требование; не построено
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:45
+    quote: '- FPGA (required)'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:71
+    quote: '- Wi-Fi and Bluetooth: user interface only'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A built core meeting the resolution target without an FPGA would show the requirement unnecessary.
+  falsifiable_by_ru: Построенное ядро, достигающее целевого разрешения без ПЛИС, показало бы требование излишним.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-validation-by-identical-signal
+  claim_en: The study's issue template plans to validate the measurement core by feeding identical signal input and requires at least 8 channels, phase resolution of 50 ps or better and synchronous acquisition; these are requirements, not results.
+  claim_ru: Шаблон задачи исследования планирует валидацию измерительного ядра подачей идентичного сигнала и требует не менее 8 каналов, фазового разрешения 50 пс или лучше и синхронного сбора; это требования, не результаты.
+  type: method
+  polarity: positive
+  scope_en: Requirement in the issue template
+  scope_ru: Требование в шаблоне задачи
+  record_status: open
+  evidence_level: E0
+  design: theoretical
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:159
+    quote: '- Validate with identical signal input'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:151
+    quote: '- Synchronous acquisition'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:149
+    quote: '- Support ≥ 8 channels'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/DESIGN.md:150
+    quote: '- Phase resolution ≤ 50 ps'
+    relation: supports
+  - source: qtdsa-guide-evidence
+    locator: guide/EVIDENCE.md:34
+    quote: Requirement, not result
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Identical-input tests showing inter-channel offsets above 50 ps would show the requirement not met.
+  falsifiable_by_ru: Тесты с идентичным входом, показывающие межканальные смещения выше 50 пс, показали бы невыполнение требования.
+  alternatives_en:
+  - Identical input still carries splitter and routing skew that mimics a time deviation.
+  alternatives_ru:
+  - Идентичный вход всё равно несёт перекос разветвителя и трассировки, имитирующий отклонение времени.
+  assumptions_en:
+  - The signal splitter adds negligible skew.
+  assumptions_ru:
+  - Разветвитель сигнала вносит пренебрежимо малый перекос.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-history-title-changed
+  claim_en: The study reports that the README title changed from "Quantum Time Deviation Sensor Array" (no "Grade") to "Quantum-Grade" in a 2026-07-18 pull request that aligned the README to the house template and reduced the prior specification text.
+  claim_ru: Исследование сообщает, что название README изменилось с «Quantum Time Deviation Sensor Array» (без «Grade») на «Quantum-Grade» в pull request от 2026-07-18, приведшем README к шаблону и сократившем прежний текст спецификации.
+  type: observation
+  polarity: positive
+  scope_en: Repository history as summarised by the study
+  scope_ru: История репозитория в изложении исследования
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:51
+    quote: whose title, "QTDSA — Quantum Time Deviation Sensor Array", has no "Grade"
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:53
+    quote: On 2026-07-18 a pull request (`fix/template-alignment`) aligned the README to the house template, renamed the title
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:54
+    quote: to "Quantum-Grade", and removed the planned repository name. The prior specification text was reduced
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: git log showing the title "Quantum-Grade" present in the early commits would refute it.
+  falsifiable_by_ru: git log с названием «Quantum-Grade» в ранних коммитах опроверг бы утверждение.
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en:
+  - The commit hashes and dates in the study match the repository.
+  assumptions_ru:
+  - Хеши и даты коммитов в исследовании совпадают с репозиторием.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
+- id: f-guides-no-binary-files-in-history
+  claim_en: The study reports that at tag pre-showcase-2026-11 only main and origin/main existed and no binary files are in the history.
+  claim_ru: Исследование сообщает, что на теге pre-showcase-2026-11 существовали только main и origin/main, а бинарных файлов в истории нет.
+  type: observation
+  polarity: negative
+  scope_en: Study's own pre-showcase README state (tag pre-showcase-2026-11); one document, no external review
+  scope_ru: Собственное состояние README исследования до витрины (тег pre-showcase-2026-11); один документ, без внешней проверки
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: qtdsa-spec-archive-2026-11
+    locator: guide/STUDY.md:56
+    quote: At tag `pre-showcase-2026-11` only `main` and `origin/main` existed. No binary files are in the history.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A binary blob found in the git history at the tag would refute it.
+  falsifiable_by_ru: Бинарный файл в истории git на теге опроверг бы утверждение.
+  alternatives_en:
+  - Binary files may have been removed by history rewriting before the tag, so absence in history does not prove none ever existed.
+  alternatives_ru:
+  - Двоичные файлы могли быть удалены перезаписью истории до тега, так что отсутствие в истории не доказывает, что их не было.
+  assumptions_en:
+  - The history check at the tag lists all refs of the repository.
+  assumptions_ru:
+  - Проверка истории на теге охватывает все ссылки репозитория.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_at: '2026-12-07'
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-qtdsa-0102
