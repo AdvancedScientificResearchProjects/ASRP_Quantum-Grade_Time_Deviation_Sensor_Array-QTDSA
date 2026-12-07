@@ -40,10 +40,10 @@
   - Разности фазы и частоты независимых осцилляторов несут пригодную информацию об отклонении времени.
   - Отклонение времени определяется относительно эталона, который исследование пока не определяет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -86,10 +86,10 @@
   assumptions_en: &id003 []
   assumptions_ru: &id004 []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -136,10 +136,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -186,10 +186,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -234,10 +234,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -284,10 +284,10 @@
   assumptions_ru:
   - Одно измерительное ядро способно обрабатывать входные частоты во всём этом диапазоне.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -336,10 +336,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -364,7 +364,7 @@
   - source: qtdsa-spec-archive-2026-11
     locator: archive/README_2026-11-19_pre-showcase.md:162
     quote: '- Wi-Fi / Bluetooth (UI only / только интерфейс)'
-    relation: supports
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -382,10 +382,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -436,10 +436,10 @@
   assumptions_ru:
   - Перекос между каналами остаётся в пределах пикосекундного бюджета при росте числа каналов с 8 до 64.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -488,10 +488,10 @@
   assumptions_ru:
   - Оба утверждения описывают одну и ту же систему.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -538,10 +538,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -584,10 +584,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -634,10 +634,10 @@
   assumptions_ru:
   - Эталон и дорожная карта используют «атомные часы» в одном смысле.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -686,10 +686,10 @@
   - TDC на FPGA с калибровкой способен достичь десятков пикосекунд.
   - Джиттер эталонных часов и дрейф задержки кабелей меньше заявленного разрешения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -740,10 +740,10 @@
   assumptions_ru:
   - Три формулировки относятся к одной и той же величине.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -792,10 +792,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -840,10 +840,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -855,8 +855,8 @@
   claim_ru: 'Модель задержек корректирует измеренное время вычитанием задержек кабеля, аппаратуры и связи: T_corrected = T_measured - T_cable - T_hw - T_comm.'
   type: mechanism
   polarity: positive
-  scope_en: Additive model; the study gives no way to measure or calibrate the three terms.
-  scope_ru: Аддитивная модель; способ измерения или калибровки трёх слагаемых не приведён.
+  scope_en: Additive model; the study gives no method to measure the three terms; only a generic 'Add calibration routine' task appears in the issue template.
+  scope_ru: Аддитивная модель; метод измерения трёх слагаемых не приведён, в шаблоне задачи есть лишь общий пункт «Add calibration routine».
   record_status: stated
   evidence_level: E0
   design: theoretical
@@ -888,10 +888,10 @@
   - Каждое слагаемое задержки можно измерить точнее целевого разрешения.
   - Задержки постоянны на интервале измерения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -942,10 +942,10 @@
   assumptions_ru:
   - Четыре перечисленных источника - полный набор.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -953,12 +953,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-delay-comp-phase2
-  claim_en: Delay compensation is scheduled for Phase 2 of the roadmap, although the first-phase measurement core already depends on a reference clock and channel synchronisation.
-  claim_ru: Компенсация задержек запланирована на фазу 2 дорожной карты, хотя ядро измерения первой фазы уже зависит от эталона и синхронизации каналов.
+  claim_en: Delay compensation is scheduled for Phase 2 of the roadmap, although the reference task for the measurement core already requires synchronous acquisition and reference-clock integration.
+  claim_ru: Компенсация задержек запланирована на фазу 2 дорожной карты, хотя референсная задача на ядро измерения уже требует синхронного сбора и интеграции с эталонными часами.
   type: observation
   polarity: negative
-  scope_en: Possible sequencing gap in the roadmap.
-  scope_ru: Возможный пробел в последовательности дорожной карты.
+  scope_en: Possible sequencing gap in the roadmap; the specification does not link the reference task to a roadmap phase.
+  scope_ru: Возможный пробел в последовательности дорожной карты; спецификация не связывает референсную задачу с фазой дорожной карты.
   record_status: open
   evidence_level: E1
   design: n/a
@@ -992,10 +992,10 @@
   assumptions_ru:
   - Результаты фазы 1 не зависят от абсолютной задержки.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1044,10 +1044,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1092,10 +1092,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1144,10 +1144,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1198,10 +1198,10 @@
   assumptions_ru:
   - Разветвление одинакового сигнала не добавляет перекос выше целевого разрешения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1248,10 +1248,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1296,10 +1296,10 @@
   assumptions_ru:
   - Заявление исследования отражает полный список заявок организации.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1342,10 +1342,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1390,10 +1390,10 @@
   assumptions_en: *id003
   assumptions_ru: *id004
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
