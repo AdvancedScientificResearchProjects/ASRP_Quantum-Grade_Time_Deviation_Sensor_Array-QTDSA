@@ -5,6 +5,21 @@ thesis:
   claim_en: 'QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector of instability, not a clock, and all its numbers are design targets, not results.'
   claim_ru: 'QTDSA — только концепция и спецификация, без оборудования, прошивки и данных: прибор, выводящий отклонение времени из нестабильности фазы и частоты разнородного массива генераторов с компенсацией задержек. Это детектор нестабильности, а не часы, и все его числа — проектные цели, а не результаты.'
   source_locator: README.md:63
+  context:
+    for:
+      - {title: "Characterization of the individual short-term frequency stability of Cryogenic Sapphire Oscillators at the 1e-16 level", doi: "10.48550/arXiv.1512.03208", year: 2015, relation: supports}
+      - {title: "Frequency Stability Measurement of Cryogenic Sapphire Oscillators with a Multichannel Tracking DDS and the Two-Sample Covariance", doi: "10.48550/arXiv.1808.09843", year: 2018, relation: supports}
+      - {title: "A 26 ps RMS time-to-digital converter core for Spartan-6 FPGAs", doi: "10.48550/arXiv.1303.6840", year: 2013, relation: supports}
+      - {title: "High-Resolution, Multi-Channel FPGA-Based Time-to-Digital Converter", doi: "10.48550/arXiv.2406.17798", year: 2024, relation: supports}
+      - {title: "Delay Time Characterization on FPGA: A Low Nonlinearity, Picosecond Resolution Time-to-Digital Converter on 16-nm FPGA using Bin Sequence Calibration", doi: "10.48550/arXiv.2511.05583", year: 2025, relation: supports}
+    against:
+      - {title: "Three-Cornered Hat and Groslambert Covariance: A first attempt to assess the uncertainty domains", doi: "10.48550/arXiv.1810.01530", year: 2018, relation: critiques}
+      - {title: "KLTS: A rigorous method to compute the confidence intervals for the Three-Cornered Hat and for Groslambert Covariance", doi: "10.48550/arXiv.1904.05849", year: 2019, relation: critiques}
+      - {title: "Explicit Ensemble Mean Synchronization for Time Scale Generation with Mixed Atomic Clock Ensembles", doi: "10.48550/arXiv.2605.24419", year: 2026, relation: critiques}
+    summary_en: "No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review."
+    summary_ru: "Независимой литературы, проверяющей сам QTDSA или его утверждения, нет: это концепция без оборудования. Независимые работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми местами этих блоков (нет строгих доверительных интервалов метода «трёх шапок» на больших временах усреднения, расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают. Литература найдена по ключевым словам в arXiv (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический обзор."
+    checked_by: "agent:sonnet:run-qtdsa-0801"
+    checked_at: 2026-12-07
 premises:
 - id: p-principle
   claim_en: Time deviation can be inferred indirectly from phase and frequency instability measured across independent oscillators, so the instrument is an instability detector and not a clock.

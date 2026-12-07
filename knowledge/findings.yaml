@@ -2,19 +2,25 @@ standard: asrp-knowledge/1.0
 corner: qtdsa
 findings:
 - id: f-spec-principle-indirect
+  tier: core
+  basis: source-text
   claim_en: 'QTDSA infers time deviation indirectly: it measures phase, frequency and their fluctuations, not time directly.'
   claim_ru: 'QTDSA определяет отклонение времени косвенно: измеряются фаза, частота и их флуктуации, а не время напрямую.'
   type: definition
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
   - source: qtdsa-spec-archive-2026-11
     locator: archive/README_2026-11-19_pre-showcase.md:68
     quote: '**Key principle:** the system does not measure time directly — it measures phase,'
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:69
+    quote: 'frequency, and their fluctuations, and infers time deviation from that.'
     relation: supports
   - source: qtdsa-readme
     locator: README.md:68
@@ -60,13 +66,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-not-a-clock
+  tier: core
+  basis: source-text
   claim_en: The study states that the system is not a clock but a detector of instability.
   claim_ru: Исследование заявляет, что система не является часами, а является детектором нестабильности.
   type: definition
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -118,13 +126,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-concept-stage-no-hardware
+  tier: core
+  basis: source-text
   claim_en: 'At the archived state, the repository defined only specification, architecture and roadmap: no hardware was built, no firmware written, no measurement data collected.'
   claim_ru: 'В архивном состоянии репозиторий содержал только спецификацию, архитектуру и дорожную карту: оборудование не построено, прошивка не написана, измерительные данные не собраны.'
   type: observation
   polarity: negative
   scope_en: Self-declared status as of the archive (19 Nov 2026) and the current README.
   scope_ru: Самооценка статуса на момент архива (19.11.2026) и в текущем README.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -135,6 +145,10 @@ findings:
   - source: qtdsa-spec-archive-2026-11
     locator: archive/README_2026-11-19_pre-showcase.md:63
     quote: specification, architecture, and roadmap only — no hardware has been built, no firmware
+    relation: supports
+  - source: qtdsa-spec-archive-2026-11
+    locator: archive/README_2026-11-19_pre-showcase.md:64
+    quote: 'written, and no measurement data collected yet. Nothing below should be read as a'
     relation: supports
   - source: qtdsa-readme
     locator: README.md:75
@@ -180,13 +194,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-no-validated-result
+  tier: core
+  basis: source-text
   claim_en: The study states that nothing in the specification should be read as a validated result; numbers are design targets.
   claim_ru: Исследование заявляет, что ничего в спецификации не следует воспринимать как подтверждённый результат; числа - проектные цели.
   type: observation
   polarity: negative
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -242,13 +258,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-heterogeneous-array
+  tier: core
+  basis: source-text
   claim_en: 'The planned array combines independent oscillators of four types: quartz, TCXO, OCXO and experimental MCU-based clocks.'
   claim_ru: 'Планируемый массив объединяет независимые осцилляторы четырёх типов: кварц, TCXO, OCXO и экспериментальные MCU-часы.'
   type: definition
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -296,13 +314,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-quartz-range
+  tier: core
+  basis: source-text
   claim_en: The specification supports quartz resonators from 32 kHz to 50 MHz.
   claim_ru: Спецификация поддерживает кварцевые резонаторы от 32 кГц до 50 МГц.
   type: definition
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -350,13 +370,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-mcu-auxiliary
+  tier: core
+  basis: source-text
   claim_en: MCU-based clocks are experimental and are not a precise time source; they serve only as an auxiliary channel.
   claim_ru: MCU-часы экспериментальны и не являются точным источником времени; они используются только как вспомогательный канал.
   type: definition
   polarity: negative
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -412,13 +434,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-quartz-wireless-limits
+  tier: core
+  basis: source-text
   claim_en: The specification states that quartz is not absolute time and that a wireless link is not precise measurement.
   claim_ru: Спецификация утверждает, что кварц не является абсолютным временем, а беспроводная связь не даёт точных измерений.
   type: definition
   polarity: negative
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -536,6 +560,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-inconsistency-phase1-vs-min8
+  tier: core
+  basis: source-text
   claim_en: Roadmap Phase 1 plans 4-8 channels while the topology section sets a minimum of 8 channels, so the first phase may fall below the stated minimum.
   claim_ru: Фаза 1 дорожной карты планирует 4-8 каналов, тогда как раздел топологии задаёт минимум 8 каналов, поэтому первая фаза может оказаться ниже заявленного минимума.
   type: observation
@@ -644,13 +670,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-roadmap-none-started
+  tier: core
+  basis: source-text
   claim_en: None of the four roadmap phases has started.
   claim_ru: Ни одна из четырёх фаз дорожной карты не начата.
   type: observation
   polarity: negative
   scope_en: Self-declared status.
   scope_ru: Самооценка статуса.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -756,13 +784,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-resolution-10-50ps
+  tier: core
+  basis: source-text
   claim_en: The measurement core targets a time resolution of 10-50 ps, written as '<= 10-50 ps'.
   claim_ru: Измерительное ядро нацелено на разрешение по времени 10-50 пс, записанное как «≤ 10-50 пс».
   type: prediction
   polarity: positive
   scope_en: Design target; no TDC has been built or characterised.
   scope_ru: Проектная цель; TDC не построен и не охарактеризован.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -986,13 +1016,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-delay-model
+  tier: core
+  basis: source-text
   claim_en: 'The delay model corrects a measured time by subtracting cable, hardware and communication delays: T_corrected = T_measured - T_cable - T_hw - T_comm.'
   claim_ru: 'Модель задержек корректирует измеренное время вычитанием задержек кабеля, аппаратуры и связи: T_corrected = T_measured - T_cable - T_hw - T_comm.'
   type: mechanism
   polarity: positive
   scope_en: Additive model; the study gives no method to measure the three terms; only a generic 'Add calibration routine' task appears in the issue template.
   scope_ru: Аддитивная модель; метод измерения трёх слагаемых не приведён, в шаблоне задачи есть лишь общий пункт «Add calibration routine».
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -1148,13 +1180,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-metrics-allan
+  tier: core
+  basis: source-text
   claim_en: The software is specified to report fractional frequency deviation (delta f / f), phase deviation delta phi(t) and Allan deviation sigma_y(tau).
   claim_ru: ПО должно выдавать относительное отклонение частоты (Δf/f), отклонение фазы Δφ(t) и девиацию Аллана σ_y(τ).
   type: definition
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -1206,6 +1240,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-ui-scale-nanoseconds
+  tier: core
+  basis: source-text
   claim_en: The UI is specified to scale down to nanoseconds, although the measurement core targets picosecond resolution.
   claim_ru: Интерфейс должен масштабироваться до наносекунд, хотя измерительное ядро нацелено на разрешение в пикосекундах.
   type: observation
@@ -1260,6 +1296,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-environmental-factors
+  tier: core
+  basis: study-text
   claim_en: The specification names temperature, vibration and electromagnetic fields as external factors, but gives no values, limits or mitigation for them.
   claim_ru: Спецификация называет температуру, вибрации и электромагнитные поля внешними факторами, но не даёт для них значений, пределов или мер защиты.
   type: observation
@@ -1372,13 +1410,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-spec-structure-only-readme
+  tier: core
+  basis: source-text
   claim_en: At the archived state the repository contained only README.md; the planned tree (hardware, firmware, software, docs, metadata.yaml) was not created.
   claim_ru: В архивном состоянии репозиторий содержал только README.md; планируемое дерево (hardware, firmware, software, docs, metadata.yaml) не создано.
   type: observation
   polarity: negative
   scope_en: State at tag pre-showcase-2026-11.
   scope_ru: Состояние на теге pre-showcase-2026-11.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1600,6 +1640,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0101
 - id: f-guides-quantum-grade-undefined
+  tier: core
+  basis: study-text
   claim_en: The study reports that the title uses the term "Quantum-Grade" and the text does not define it.
   claim_ru: Исследование сообщает, что в названии использован термин «Quantum-Grade», а в тексте он не определён.
   type: observation
@@ -1645,6 +1687,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-delay-model-unvalidated
+  tier: core
+  basis: study-text
   claim_en: The study states the delay model T_corrected = T_measured - T_cable - T_hw - T_comm and says it is a formula in the specification that has not been validated.
   claim_ru: Исследование приводит модель задержки T_corrected = T_measured - T_cable - T_hw - T_comm и сообщает, что это формула спецификации, не прошедшая валидацию.
   type: mechanism
@@ -1694,6 +1738,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-roadmap-four-phases-plan
+  tier: core
+  basis: study-text
   claim_en: The study states a four-phase roadmap ending with atomic clock integration and says it is a plan only; none of the phases has started.
   claim_ru: Исследование приводит дорожную карту из четырёх фаз с интеграцией атомных часов в конце и говорит, что это только план; ни одна фаза не начата.
   type: observation
@@ -1944,6 +1990,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-qtdsa-0102
 - id: f-guides-not-a-measured-result
+  tier: core
+  basis: study-text
   claim_en: The study states that nothing on the claimed-vs-shown page is a measured result.
   claim_ru: Исследование заявляет, что ничто на странице «заявлено против показано» не является измеренным результатом.
   type: observation
