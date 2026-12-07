@@ -24,10 +24,6 @@ findings:
     locator: guide/EVIDENCE.md:22
     quote: The principle is phase and frequency instability, not direct time measurement (a description of the concept)
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:16
-    quote: The system measures phase, frequency and their fluctuations; it does not read time directly (archive line 68).
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -38,22 +34,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A design review or prototype showing that the planned TDC chain reports an absolute time value that cannot be reduced to phase or frequency differences between the oscillators would contradict this description of the measurement principle.
-  falsifiable_by_ru: Анализ проекта или прототип, показывающий, что запланированная цепочка TDC выдаёт абсолютное значение времени, не сводимое к разностям фазы или частоты осцилляторов, противоречил бы этому описанию принципа.
+  falsifiable_by_en: A schematic or firmware description in the study showing that the TDC chain outputs one absolute timestamp per channel, with no phase-difference or frequency-difference step before the time-deviation value, would contradict the statement that time deviation is only inferred from phase, frequency and their fluctuations.
+  falsifiable_by_ru: Схема или описание прошивки в исследовании, где цепочка TDC выдаёт один абсолютный отсчёт времени на канал без шага разности фаз или частот перед значением отклонения времени, противоречили бы утверждению, что отклонение времени только выводится из фазы, частоты и их флуктуаций.
   alternatives_en:
-  - Any time-interval counter also measures phase differences; 'inferred time deviation' may be a relabelling of standard phase-difference metrology rather than a distinct principle.
+  - Every time-interval counter measures phase differences; "inferred time deviation" may be standard phase-difference metrology under a new name, not a distinct principle.
+  - The reference system (GPSDO, rubidium) supplies a time scale, so the full chain may still measure time against that scale.
   alternatives_ru:
-  - Любой счётчик интервалов времени тоже измеряет разности фаз; «выводимое отклонение времени» может быть переименованием стандартной метрологии разностей фаз, а не отдельным принципом.
+  - Любой счётчик интервалов измеряет разности фаз; «выводимое отклонение времени» может быть стандартной метрологией разностей фаз под новым названием, а не отдельным принципом.
+  - Эталон (GPSDO, рубидий) задаёт шкалу времени, поэтому вся цепочка всё же может измерять время относительно этой шкалы.
   assumptions_en:
-  - The phase and frequency differences of independent oscillators carry usable information about time deviation.
-  - A deviation of time is defined relative to a reference that the study does not yet define.
+  - Phase and frequency differences of independent oscillators carry usable information about time deviation.
+  - '"Time deviation" is defined against a reference that the specification does not yet define.'
   assumptions_ru:
   - Разности фазы и частоты независимых осцилляторов несут пригодную информацию об отклонении времени.
-  - Отклонение времени определяется относительно эталона, который исследование пока не определяет.
+  - «Отклонение времени» определено относительно эталона, который спецификация пока не определяет.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -94,20 +92,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A design document or data in the study that presents QTDSA as producing an absolute time scale (timekeeping output), which would contradict the sentence that it is a detector of instability.
-  falsifiable_by_ru: Документ или данные исследования, представляющие QTDSA как источник абсолютной шкалы времени (выдачу хода часов), противоречили бы утверждению, что это детектор нестабильности.
+  falsifiable_by_en: A study document that lists an absolute time output (a timestamp or time-scale service) as a product feature of QTDSA would contradict the sentence that the system is a detector of instability and not a clock.
+  falsifiable_by_ru: Документ исследования, где абсолютный выход времени (отметка времени или служба шкалы времени) указан как функция QTDSA, противоречил бы фразе, что система является детектором нестабильности, а не часами.
   alternatives_en:
-  - The sentence is a positioning statement; the reference system (GPSDO, rubidium) still supplies a time scale, so the system as a whole may act as a clock.
+  - The sentence is positioning wording; with a GPSDO or rubidium reference in the design, the whole system may behave as a clock.
+  - '"Detector of instability" may be a narrower description of one mode (Differential Mode) and not of all modes.'
   alternatives_ru:
-  - Фраза — позиционирование; эталонная система (GPSDO, рубидий) всё же задаёт шкалу времени, так что система в целом может выступать как часы.
+  - Фраза носит позиционирующий характер; при эталоне GPSDO или рубидии в проекте вся система может вести себя как часы.
+  - «Детектор нестабильности» может описывать только один режим (Differential Mode), а не все режимы.
   assumptions_en:
-  - The statement in the README is the study's final wording of its positioning.
+  - The README sentence is the final wording of the positioning, not a draft.
+  - The word "clock" means a timekeeping output and not any device with an oscillator.
   assumptions_ru:
-  - Фраза в README — окончательная формулировка позиционирования исследования.
+  - Фраза в README является окончательной формулировкой позиционирования, а не черновиком.
+  - Слово «часы» означает выход хранения времени, а не любое устройство с осциллятором.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -142,10 +144,6 @@ findings:
     locator: guide/EVIDENCE.md:19
     quote: The document says that no hardware has been built, no firmware written and no measurement data collected
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/STUDY.md:71
-    quote: Concept and technical specification defined; no hardware built, no firmware written, no measurement data collected.
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -156,20 +154,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A repository commit containing hardware design files, firmware or measurement data would contradict the statement for the state after that commit.
-  falsifiable_by_ru: Коммит с файлами проекта оборудования, прошивкой или измерительными данными противоречил бы утверждению для состояния после этого коммита.
+  falsifiable_by_en: A commit with hardware design files, firmware or measurement data dated before the archive date would contradict the statement of the status at that date.
+  falsifiable_by_ru: Коммит с файлами проекта оборудования, прошивкой или данными измерений, датированный до даты архива, противоречил бы утверждению о статусе на эту дату.
   alternatives_en:
-  - The archive may omit hardware, firmware or data that exist outside the repository (for example in private storage).
+  - Hardware, firmware or data may exist outside the repository (private storage) and the README speaks only about the repository.
+  - '"Concept stage" is the owner self-assessment and may be out of date at the archive date.'
   alternatives_ru:
-  - В архиве могут отсутствовать оборудование, прошивка или данные, существующие вне репозитория (например, в закрытом хранилище).
+  - Оборудование, прошивка или данные могут существовать вне репозитория (закрытое хранилище), а README говорит только о репозитории.
+  - «Стадия концепции» является самооценкой владельца и на дату архива могла устареть.
   assumptions_en:
   - The archived README states the whole project status at that date.
+  - '"This repository" means the whole QTDSA project and not one repository of several.'
   assumptions_ru:
   - Архивный README описывает весь статус проекта на эту дату.
+  - «Этот репозиторий» означает весь проект QTDSA, а не один из нескольких репозиториев.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -204,10 +206,6 @@ findings:
     locator: guide/EVIDENCE.md:67
     quote: A number here is a design value; it becomes a result only when a measurement is in the repository.
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:7
-    quote: Every value on this page is a design value from the README unless it says otherwise. No value is measured.
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -218,20 +216,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A table, plot or measurement record in the repository that the study presents as a result with a measured value would contradict the statement that all numbers are design targets.
-  falsifiable_by_ru: Таблица, график или запись измерений в репозитории, поданные как результат с измеренным значением, противоречили бы утверждению, что все числа — проектные цели.
+  falsifiable_by_en: A table, plot or measurement record in the repository presented as a result with a measured value would contradict the statement that all numbers are design targets.
+  falsifiable_by_ru: Таблица, график или запись измерения в репозитории, представленные как результат с измеренным значением, противоречили бы утверждению, что все числа являются проектными целями.
   alternatives_en:
-  - Some numbers (for example the quartz range 32 kHz - 50 MHz) are component facts and not design targets.
+  - Some numbers (the quartz range 32 kHz - 50 MHz) are component facts and not design targets.
+  - The disclaimer is a general caution and may not hold for each line of the specification.
   alternatives_ru:
-  - Часть чисел (например, диапазон кварца 32 кГц - 50 МГц) — справочные свойства компонентов, а не проектные цели.
+  - Некоторые числа (диапазон кварца 32 кГц - 50 МГц) являются фактами о компонентах, а не проектными целями.
+  - Оговорка является общим предостережением и может не относиться к каждой строке спецификации.
   assumptions_en:
-  - The disclaimer applies to every number in the specification and not only to some sections.
+  - The disclaimer covers every number in the specification and not only some sections.
+  - No number in the README comes from a measurement made outside the repository.
   assumptions_ru:
-  - Оговорка относится ко всем числам спецификации, а не только к отдельным разделам.
+  - Оговорка охватывает каждое число в спецификации, а не только некоторые разделы.
+  - Ни одно число в README не взято из измерения, сделанного вне репозитория.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -268,20 +270,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A design change, or a bench test, showing that the array uses only one oscillator type, or that the four types share a common frequency source, would contradict the claim of independent heterogeneous oscillators.
-  falsifiable_by_ru: Изменение проекта или стендовое испытание, показывающее, что массив использует один тип генераторов или что четыре типа имеют общий источник частоты, противоречило бы заявлению о независимых разнородных генераторах.
+  falsifiable_by_en: A later design file or bench note stating that the array uses one oscillator type only, or that the four types are locked to one common frequency source, would contradict the claim of four independent oscillator types.
+  falsifiable_by_ru: Более поздний файл проекта или запись стенда, где массив использует один тип осциллятора либо четыре типа синхронизированы от одного общего источника частоты, противоречили бы утверждению о четырёх независимых типах осцилляторов.
   alternatives_en:
-  - Oscillators of different types share environmental disturbances (temperature, vibration), so they may not be fully independent.
+  - Oscillators of four types share temperature, vibration and supply noise on one board, so they may not be fully independent.
+  - '"Independent" may only mean separate packages and not separate error sources.'
   alternatives_ru:
-  - Осцилляторы разных типов подвержены общим внешним воздействиям (температура, вибрация), поэтому могут быть не полностью независимыми.
+  - Осцилляторы четырёх типов на одной плате имеют общие температуру, вибрацию и шумы питания, поэтому могут быть не полностью независимы.
+  - «Независимые» может означать лишь отдельные корпуса, а не отдельные источники ошибок.
   assumptions_en:
-  - The four oscillator types are available as parts with the stability classes the design expects.
+  - All four oscillator types can be bought with the stability classes the design expects.
+  - The plan for the four types is current and not replaced by a later narrower choice.
   assumptions_ru:
-  - Четыре типа генераторов доступны как компоненты с классами стабильности, которых ожидает проект.
+  - Все четыре типа осцилляторов можно получить с классами стабильности, которых ждёт проект.
+  - План по четырём типам актуален и не заменён более узким выбором.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -318,20 +324,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A part selection or test showing that quartz resonators across 32 kHz - 50 MHz cannot be read by the planned measurement core would contradict the claimed support range.
-  falsifiable_by_ru: Выбор компонентов или испытание, показывающее, что кварцевые резонаторы в диапазоне 32 кГц - 50 МГц нельзя считывать планируемым ядром, противоречило бы заявленному диапазону поддержки.
+  falsifiable_by_en: A part survey or channel test showing that a quartz resonator at 32 kHz or at 50 MHz cannot be taken by the planned input stage and TDC would contradict the stated support range.
+  falsifiable_by_ru: Обзор компонентов или испытание канала, показывающие, что кварцевый резонатор на 32 кГц или на 50 МГц не принимается планируемым входным каскадом и TDC, противоречили бы заявленному диапазону.
   alternatives_en:
-  - A 50 MHz input has a 20 ns period; ps-level resolution of its edges depends on jitter and TDC range, which the specification does not state.
+  - A 50 MHz signal has a 20 ns period; edge resolution at the ps level then depends on jitter and TDC range, which the text does not state.
+  - '"Supported" may mean only "listed as a candidate part" and not "tested".'
   alternatives_ru:
-  - Входу 50 МГц соответствует период 20 нс; разрешение его фронтов на уровне пс зависит от джиттера и диапазона TDC, которые спецификация не указывает.
+  - Сигнал 50 МГц имеет период 20 нс; разрешение фронтов на уровне пс тогда зависит от джиттера и диапазона TDC, которых текст не называет.
+  - «Поддерживаются» может означать лишь «указаны как кандидаты», а не «проверены».
   assumptions_en:
-  - One measurement core can handle input frequencies across this whole range.
+  - One measurement core can handle input frequencies over the whole 32 kHz - 50 MHz range.
+  - The range in the list is a design aim and not a part list already chosen.
   assumptions_ru:
-  - Одно измерительное ядро способно обрабатывать входные частоты во всём этом диапазоне.
+  - Одно измерительное ядро справляется с входными частотами во всём диапазоне 32 кГц - 50 МГц.
+  - Диапазон в списке является проектной целью, а не уже выбранным перечнем компонентов.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -366,10 +376,6 @@ findings:
     locator: guide/EVIDENCE.md:30
     quote: MCU clocks are experimental and only an auxiliary channel
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:35
-    quote: '> **Limitation:** an MCU is not a precise time source. It is used only as an auxiliary channel.'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -380,20 +386,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A test in which the MCU clock channel measurably improves the inferred time deviation as a primary channel would contradict the claim that it serves only as an auxiliary channel.
-  falsifiable_by_ru: Испытание, в котором канал МК-генератора заметно улучшает выводимое отклонение времени как основной, противоречило бы утверждению, что он только вспомогательный.
+  falsifiable_by_en: A test in which the MCU clock channel, used alone as a primary channel, gives time-deviation values as stable as the quartz channels would contradict the limitation that it is not a precise source.
+  falsifiable_by_ru: Испытание, в котором канал MCU-часов, используемый единственным основным каналом, даёт значения отклонения времени так же стабильные, как кварцевые каналы, противоречило бы ограничению, что он не является точным источником.
   alternatives_en:
-  - Counting MCU clocks as one of four 'sensor types' while treating them as auxiliary leaves unclear whether they enter the main channel count.
+  - Four "sensor types" are listed while MCU is auxiliary, so it stays unclear whether MCU channels count in the 8-channel minimum.
+  - A temperature-compensated MCU clock may be precise enough for some uses; the limit may be too broad.
   alternatives_ru:
-  - Учёт MCU-часов как одного из четырёх «типов датчиков» при их вспомогательной роли оставляет неясным, входят ли они в основной счёт каналов.
+  - Перечислены четыре «типа датчиков», а MCU вспомогательный, поэтому неясно, входят ли каналы MCU в минимум 8 каналов.
+  - MCU-часы с температурной компенсацией могут быть достаточно точны для части задач; ограничение может быть слишком общим.
   assumptions_en:
-  - The study's classification of the MCU clock as experimental stays valid until it is measured.
+  - The MCU classification as experimental stays valid until it is measured.
+  - '"Auxiliary" means the MCU channel is not used for the primary time-deviation value.'
   assumptions_ru:
-  - Классификация МК-генератора как экспериментального остаётся верной, пока его не измерили.
+  - Классификация MCU как экспериментального действует, пока её не измерят.
+  - «Вспомогательный» означает, что канал MCU не используется для основного значения отклонения времени.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -430,20 +440,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A measurement over a wireless link that meets the stated ps-level resolution would contradict the statement.
-  falsifiable_by_ru: Измерение по беспроводному каналу с заявленным разрешением на уровне пс противоречило бы утверждению.
+  falsifiable_by_en: A measurement over Wi-Fi or Bluetooth that keeps the stated 10-50 ps resolution, or a calibration showing quartz alone holds absolute time within the target, would contradict the stated limits.
+  falsifiable_by_ru: Измерение по Wi-Fi или Bluetooth, сохраняющее заявленное разрешение 10-50 пс, либо калибровка, показывающая, что один кварц держит абсолютное время в пределах цели, противоречили бы заявленным ограничениям.
   alternatives_en:
-  - Quartz is commonly used as a stable time source; the study's limit may reflect only the absence of a reference calibration, not an inherent property.
+  - Quartz is a stable source over short times; the limit may mean only that it has no absolute reference without GPSDO or rubidium.
+  - The wireless limit may reflect the design choice of using Wi-Fi/Bluetooth only for the UI and not a physical limit.
   alternatives_ru:
-  - Кварц обычно применяют как стабильный источник времени; ограничение исследования может отражать лишь отсутствие калибровки по эталону, а не свойство кварца.
+  - Кварц стабилен на коротких интервалах; ограничение может означать лишь отсутствие абсолютного эталона без GPSDO или рубидия.
+  - Ограничение по беспроводной связи может отражать проектный выбор (Wi-Fi/Bluetooth только для интерфейса), а не физический предел.
   assumptions_en:
-  - The two limits are meant as general physical limits of quartz and of wireless links in this design.
+  - The limits are written as general statements about quartz and wireless links in this design.
+  - '"Precise measurement" means the picosecond-level measurement of the core.'
   assumptions_ru:
-  - Оба ограничения понимаются как общие физические ограничения кварца и беспроводной связи в этом проекте.
+  - Ограничения записаны как общие утверждения о кварце и беспроводных линиях в этом проекте.
+  - «Точное измерение» означает измерение ядра на уровне пикосекунд.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -458,7 +472,7 @@ findings:
   polarity: positive
   scope_en: Design target; no channel count has been built or tested.
   scope_ru: Проектная цель; ни одно число каналов не построено и не проверено.
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -496,20 +510,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A published analysis showing that the chosen FPGA/TDC architecture cannot support synchronous acquisition above a given channel count would refute the upper end of the target.
-  falsifiable_by_ru: Опубликованный анализ, показывающий, что выбранная архитектура FPGA/TDC не поддерживает синхронный сбор выше некоторого числа каналов, опроверг бы верхнюю границу цели.
+  falsifiable_by_en: An analysis showing that the planned FPGA and TDC cannot keep synchronous acquisition above a given channel count (for example 32) would refute the upper end of the 16-64 target.
+  falsifiable_by_ru: Анализ, показывающий, что планируемые FPGA и TDC не удерживают синхронный сбор выше заданного числа каналов (например, 32), опроверг бы верхнюю границу цели 16-64.
   alternatives_en:
-  - Phase 2 states 16+ channels and Phase 1 states 4-8; the target may be reached only by staged phases, not by one design.
+  - Phase 1 says 4-8 and Phase 2 says 16+, so the target may be reached only by staged builds and not by one design.
+  - '"Minimum 8" may apply to the final system and not to the first build.'
   alternatives_ru:
-  - Фаза 2 говорит о 16+ каналах, а фаза 1 - о 4-8; цель может достигаться только поэтапно, а не одним проектом.
+  - Фаза 1 даёт 4-8, а Фаза 2 даёт 16+, поэтому цель может достигаться только поэтапными сборками, а не одним проектом.
+  - «Минимум 8» может относиться к итоговой системе, а не к первой сборке.
   assumptions_en:
-  - Inter-channel skew stays within the picosecond budget as channels scale from 8 to 64.
+  - Skew between channels stays inside the picosecond budget when channels grow from 8 to 64.
+  - The three topology lines (minimum, target, distributed support) describe the same system.
   assumptions_ru:
-  - Перекос между каналами остаётся в пределах пикосекундного бюджета при росте числа каналов с 8 до 64.
+  - Расхождение между каналами остаётся в пикосекундном бюджете при росте числа каналов с 8 до 64.
+  - Три строки топологии (минимум, цель, распределённые датчики) описывают одну систему.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -540,14 +558,6 @@ findings:
     locator: guide/EVIDENCE.md:50
     quote: '**Minimum channel count.** The specification says a minimum of 8 channels (line 126). Phase 1 of the roadmap'
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:108
-    quote: '| Phase 1 | 4–8 channels |'
-    relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:149
-    quote: '- Support ≥ 8 channels'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -558,22 +568,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: An owner clarification that 'minimum 8' applies only to the final system and not to Phase 1 would resolve it; the text as written gives no such scoping.
-  falsifiable_by_ru: Пояснение владельца, что «минимум 8» относится только к конечной системе, а не к фазе 1, сняло бы противоречие; в тексте такого ограничения нет.
+  falsifiable_by_en: An owner statement that "minimum 8" applies only to the final system, or a corrected Phase 1 row of 8 or more channels, would resolve the inconsistency; the text as written gives neither.
+  falsifiable_by_ru: Заявление владельца, что «минимум 8» относится только к итоговой системе, либо исправленная строка Фазы 1 с 8 и более каналами, сняли бы противоречие; текст в нынешнем виде не даёт ни того, ни другого.
   alternatives_en:
   - Phase 1 is a pilot below the system minimum by intent.
-  - 'Typographic slip: Phase 1 was meant to be 8 or more channels.'
+  - 'A typing slip: Phase 1 was meant to read 8 or more channels.'
   alternatives_ru:
-  - Фаза 1 - пилот ниже минимума системы по замыслу.
-  - 'Опечатка: подразумевалось 8 и более каналов в фазе 1.'
+  - Фаза 1 является пилотом ниже минимума системы по замыслу.
+  - 'Опечатка: в Фазе 1 имелось в виду 8 и более каналов.'
   assumptions_en:
-  - Both statements describe the same system.
+  - The topology section and the roadmap describe the same system.
+  - The roadmap row "4-8 channels" counts sensor channels in the same way as the topology section.
   assumptions_ru:
-  - Оба утверждения описывают одну и ту же систему.
+  - Раздел топологии и дорожная карта описывают одну систему.
+  - Строка дорожной карты «4-8 каналов» считает каналы датчиков так же, как раздел топологии.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -623,7 +635,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -660,20 +672,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: Any commit, issue or file in the repository showing work on Phase 1 (hardware, firmware or measurement core) would contradict the claim that no phase has started.
-  falsifiable_by_ru: Любой коммит, задача или файл в репозитории, показывающий работу над Фазой 1 (оборудование, прошивка или измерительное ядро), противоречил бы утверждению, что ни одна фаза не начата.
+  falsifiable_by_en: A commit, issue or file showing hardware, firmware or measurement-core work for Phase 1 would contradict the statement that none of the four phases has started.
+  falsifiable_by_ru: Коммит, задача или файл, показывающие работу над оборудованием, прошивкой или измерительным ядром для Фазы 1, противоречили бы утверждению, что ни одна из четырёх фаз не начата.
   alternatives_en:
-  - Preparatory work such as component selection may have happened outside the repository and not count as a started phase.
+  - Preparatory work (part selection) may have happened outside the repository and not count as a started phase.
+  - '"Started" has no definition in the roadmap, so the statement is hard to test.'
   alternatives_ru:
-  - Подготовительная работа (например, выбор компонентов) могла идти вне репозитория и не считаться начатой фазой.
+  - Подготовительная работа (выбор компонентов) могла идти вне репозитория и не считаться началом фазы.
+  - Слово «начата» в дорожной карте не определено, поэтому утверждение трудно проверить.
   assumptions_en:
   - The roadmap status in the README is current at the archive date.
+  - A phase is "started" only when a design artifact exists in the repository.
   assumptions_ru:
   - Статус дорожной карты в README актуален на дату архива.
+  - Фаза «начата» только когда в репозитории есть артефакт проекта.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -762,10 +778,6 @@ findings:
     locator: guide/EVIDENCE.md:29
     quote: Resolution 10–50 ps
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:47
-    quote: '- Resolution: ≤ 10–50 ps (design target)'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -776,22 +788,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A built FPGA TDC channel whose measured single-shot resolution (RMS) on identical input exceeds 50 ps would refute the target for that implementation.
-  falsifiable_by_ru: Построенный канал TDC на FPGA, у которого измеренное однократное разрешение (СКО) на одинаковом входе превышает 50 пс, опроверг бы цель для этой реализации.
+  falsifiable_by_en: A built FPGA TDC channel whose single-shot RMS resolution on identical input exceeds 50 ps would refute the target for that implementation.
+  falsifiable_by_ru: Собранный канал TDC на FPGA, у которого среднеквадратичное разрешение одиночного измерения на одинаковом входе превышает 50 пс, опроверг бы цель для этой реализации.
   alternatives_en:
-  - Resolution (LSB bin width) may reach 10 ps while single-shot precision stays worse because of jitter and clock-tree skew; the text does not say which is meant.
+  - Bin width (LSB) may reach 10 ps while single-shot precision stays worse because of jitter and clock-tree skew; the text does not say which is meant.
+  - '"10-50 ps" is a range, so no value in it is committed to.'
   alternatives_ru:
-  - Разрешение (ширина кванта) может достигать 10 пс, тогда как однократная точность остаётся хуже из-за джиттера и перекоса тактового дерева; текст не говорит, что имеется в виду.
+  - Ширина ячейки (LSB) может достигать 10 пс, тогда как точность одиночного измерения хуже из-за джиттера и перекоса тактового дерева; текст не говорит, что имеется в виду.
+  - «10-50 пс» является диапазоном, поэтому ни на какое значение в нём обязательств нет.
   assumptions_en:
-  - An FPGA-based TDC with calibration can reach tens of picoseconds.
-  - Reference-clock jitter and cable delay drift are smaller than the quoted resolution.
+  - An FPGA TDC with calibration can reach tens of picoseconds.
+  - Reference-clock jitter and cable-delay drift stay smaller than the quoted resolution.
   assumptions_ru:
-  - TDC на FPGA с калибровкой способен достичь десятков пикосекунд.
-  - Джиттер эталонных часов и дрейф задержки кабелей меньше заявленного разрешения.
+  - TDC на FPGA с калибровкой достигает десятков пикосекунд.
+  - Джиттер опорного тактового сигнала и дрейф задержки кабеля остаются меньше заявленного разрешения.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -840,20 +854,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: An owner statement fixing one threshold (for example 50 ps acceptance, 10 ps goal) would resolve it.
-  falsifiable_by_ru: Заявление владельца, фиксирующее один порог (например, приёмка 50 пс, цель 10 пс), сняло бы расхождение.
+  falsifiable_by_en: An owner statement fixing one threshold (for example 50 ps acceptance and 10 ps goal) would resolve the three wordings; a line-by-line check showing README line 88 differs in value would refute the claim of equal values.
+  falsifiable_by_ru: Заявление владельца, фиксирующее один порог (например, 50 пс приёмка и 10 пс цель), сняло бы три формулировки; построчная проверка, показывающая различие значения в строке 88 README, опровергла бы утверждение о равных значениях.
   alternatives_en:
-  - 10 ps is the long-term goal and 50 ps the acceptance bound for the first implementation.
+  - 10 ps is the long-term goal and 50 ps the acceptance bound for the first build.
+  - The issue template states a requirement ("phase resolution") and the spec states a TDC property ("resolution"), which are different quantities.
   alternatives_ru:
-  - 10 пс - долгосрочная цель, 50 пс - порог приёмки первой реализации.
+  - 10 пс является долгосрочной целью, а 50 пс границей приёмки первой сборки.
+  - Шаблон задачи задаёт требование («разрешение по фазе»), а спецификация свойство TDC («разрешение»), то есть разные величины.
   assumptions_en:
   - The three wordings refer to the same quantity.
+  - The README restatement (line 88) copies the spec value and adds no new value.
   assumptions_ru:
-  - Три формулировки относятся к одной и той же величине.
+  - Три формулировки относятся к одной величине.
+  - Повтор в README (строка 88) копирует значение спецификации и не добавляет нового.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -868,7 +886,7 @@ findings:
   polarity: positive
   scope_en: Specification text of a concept-stage study; no hardware, firmware or data exist.
   scope_ru: Текст спецификации исследования на стадии концепции; оборудования, прошивки и данных нет.
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -894,20 +912,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A design analysis showing that an FPGA TDC with synchronous multi-channel processing cannot meet the stated channel count and resolution together would contradict the requirement as feasible.
-  falsifiable_by_ru: Анализ проекта, показывающий, что TDC на FPGA с синхронной многоканальной обработкой не может одновременно обеспечить заявленные число каналов и разрешение, опроверг бы выполнимость требования.
+  falsifiable_by_en: A design analysis showing that an FPGA-fabric TDC cannot give synchronous multi-channel capture at the stated channel count and resolution together would contradict the core as specified.
+  falsifiable_by_ru: Анализ проекта, показывающий, что TDC в ячейках FPGA не обеспечивает синхронный многоканальный захват при заявленных числе каналов и разрешении одновременно, противоречил бы ядру в том виде, как оно описано.
   alternatives_en:
-  - A dedicated TDC ASIC plus FPGA control could meet the same resolution target with a different architecture.
+  - A dedicated TDC chip next to an FPGA could reach the same resolution with another architecture.
+  - Only "FPGA" is marked required in the list; TDC and synchronous processing are listed as parts, so the word "requires" may be too strong for them.
   alternatives_ru:
-  - Специализированная микросхема TDC плюс управляющая FPGA могла бы достичь той же цели иной архитектурой.
+  - Отдельная микросхема TDC рядом с FPGA могла бы достичь того же разрешения при другой архитектуре.
+  - В списке «обязательно» отмечено только FPGA; TDC и синхронная обработка названы составными частями, поэтому слово «требует» для них может быть слишком сильным.
   assumptions_en:
-  - A TDC implemented in FPGA fabric or in a companion converter chip can serve all channels synchronously.
+  - A TDC in FPGA fabric or in a companion chip can serve all channels synchronously.
+  - The list under "Measurement Core" is the complete core definition.
   assumptions_ru:
-  - TDC в логике FPGA или во внешней микросхеме может обслуживать все каналы синхронно.
+  - TDC в ячейках FPGA или во внешней микросхеме может обслуживать все каналы синхронно.
+  - Список под «Measurement Core» является полным определением ядра.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -988,22 +1010,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A characterisation of a built channel showing a residual delay not captured by the three terms (for example temperature- or amplitude-dependent skew) would refute the completeness of the model.
-  falsifiable_by_ru: Характеризация построенного канала, показывающая остаточную задержку, не учтённую тремя слагаемыми (например, перекос, зависящий от температуры или амплитуды), опровергла бы полноту модели.
+  falsifiable_by_en: A characterisation of a built channel showing residual delay not captured by T_cable, T_hw and T_comm (for example temperature- or amplitude-dependent skew) would refute the completeness of the additive model.
+  falsifiable_by_ru: Характеризация собранного канала, показывающая остаточную задержку, не учтённую T_cable, T_hw и T_comm (например, перекос, зависящий от температуры или амплитуды), опровергла бы полноту аддитивной модели.
   alternatives_en:
-  - 'Delays are not purely additive and constant: temperature drift and trigger-level walk make them state-dependent.'
+  - Delays are not purely additive and constant; temperature drift and trigger-level walk make them state-dependent.
+  - Connector delay (listed as a source) has no term of its own in the formula.
   alternatives_ru:
-  - 'Задержки не являются чисто аддитивными и постоянными: температурный дрейф и уход по порогу делают их зависимыми от состояния.'
+  - Задержки не являются чисто аддитивными и постоянными; температурный дрейф и дрейф порога срабатывания делают их зависящими от состояния.
+  - Задержка разъёмов (названа источником) не имеет собственного члена в формуле.
   assumptions_en:
   - Each delay term can be measured to better than the target resolution.
-  - Delays are constant over the measurement interval.
+  - The delays stay constant over the measurement interval.
   assumptions_ru:
-  - Каждое слагаемое задержки можно измерить точнее целевого разрешения.
-  - Задержки постоянны на интервале измерения.
+  - Каждый член задержки можно измерить лучше целевого разрешения.
+  - Задержки остаются постоянными в течение интервала измерения.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1044,20 +1068,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A stated mapping (for example connectors counted in T_cable, FPGA latency in T_hw) would resolve it.
-  falsifiable_by_ru: Указанное соответствие (например, разъёмы входят в T_cable, задержка FPGA - в T_hw) сняло бы вопрос.
+  falsifiable_by_en: A stated mapping (for example connectors counted in T_cable and FPGA latency in T_hw) in the specification or an owner note would resolve it; a fourth term in the formula would make it moot.
+  falsifiable_by_ru: Заданное соответствие (например, разъёмы входят в T_cable, а задержка FPGA в T_hw) в спецификации или в заметке владельца сняло бы вопрос; четвёртый член в формуле сделал бы его неактуальным.
   alternatives_en:
   - Connectors fall under T_cable and FPGA latency under T_hw by convention.
+  - The four-item list is a checklist of effects, and the formula groups them into three classes.
   alternatives_ru:
-  - Разъёмы по умолчанию входят в T_cable, а задержка FPGA - в T_hw.
+  - Разъёмы относятся к T_cable, а задержка FPGA к T_hw по соглашению.
+  - Список из четырёх пунктов является перечнем эффектов, а формула группирует их в три класса.
   assumptions_en:
-  - The four listed sources are the complete set.
+  - The four listed sources are the complete set of delays.
+  - The subscripts hw and comm in the formula mean hardware and communication.
   assumptions_ru:
-  - Четыре перечисленных источника - полный набор.
+  - Четыре перечисленных источника образуют полный набор задержек.
+  - Индексы hw и comm в формуле означают оборудование и связь.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1094,20 +1122,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A statement that Phase 1 measures raw T_measured only, with no claim on absolute delay, would resolve it.
-  falsifiable_by_ru: Указание, что фаза 1 измеряет только T_measured без претензий на абсолютную задержку, сняло бы вопрос.
+  falsifiable_by_en: A statement that Phase 1 reports raw T_measured only, with no claim on absolute delay, or a roadmap row that places a delay step in Phase 1, would resolve the sequencing gap.
+  falsifiable_by_ru: Заявление, что Фаза 1 даёт только сырое T_measured без утверждений об абсолютной задержке, либо строка дорожной карты с шагом по задержкам в Фазе 1, сняли бы разрыв в последовательности.
   alternatives_en:
   - Phase 1 needs only relative channel comparison, where common delays cancel.
+  - The issue template is a task list for the core in general and not for Phase 1.
   alternatives_ru:
-  - Фазе 1 достаточно относительного сравнения каналов, где общие задержки сокращаются.
+  - Фазе 1 нужно лишь относительное сравнение каналов, где общие задержки сокращаются.
+  - Шаблон задачи является списком задач для ядра вообще, а не для Фазы 1.
   assumptions_en:
   - Phase 1 results do not depend on absolute delay.
+  - The issue template belongs to the same measurement core that the roadmap phases build.
   assumptions_ru:
-  - Результаты фазы 1 не зависят от абсолютной задержки.
+  - Результаты Фазы 1 не зависят от абсолютной задержки.
+  - Шаблон задачи относится к тому же ядру, которое строят фазы дорожной карты.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1138,10 +1170,6 @@ findings:
     locator: archive/README_2026-11-19_pre-showcase.md:177
     quote: '- Allan deviation σ_y(τ)'
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:77
-    quote: '**Metrics:** Δf / f, Δφ(t), Allan deviation σ_y(τ).'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1152,20 +1180,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A review showing that Allan deviation cannot be computed from the measured phase data for these oscillators (for example because the data are not stationary) would contradict the metric choice.
-  falsifiable_by_ru: Анализ, показывающий, что девиацию Аллана нельзя вычислить из измеренных данных фазы для этих генераторов (например, из-за нестационарности), противоречил бы выбору метрики.
+  falsifiable_by_en: A review showing that Allan deviation cannot be computed from the planned phase records of these oscillators (for example non-stationary data or a too short record) would contradict the metric choice.
+  falsifiable_by_ru: Обзор, показывающий, что девиацию Аллана нельзя вычислить из планируемых записей фазы этих осцилляторов (например, из-за нестационарности данных или короткой записи), противоречил бы выбору метрики.
   alternatives_en:
-  - Allan deviation alone does not separate all noise types; Hadamard or time deviation (TDEV) may be needed, and TDEV is not listed.
+  - Allan deviation alone does not separate every noise type; time deviation (TDEV) or Hadamard may be needed and are not listed.
+  - The list names the symbol only; how sigma_y(tau) is computed is not specified.
   alternatives_ru:
-  - Девиация Аллана одна не разделяет все типы шумов; могут понадобиться девиация Адамара или TDEV, а TDEV не указан.
+  - Девиация Аллана одна не разделяет все типы шума; могут понадобиться временное отклонение (TDEV) или Адамар, которых в списке нет.
+  - В списке назван лишь символ; способ вычисления sigma_y(tau) не указан.
   assumptions_en:
   - Phase records are long and regular enough for Allan deviation at the intended averaging times.
+  - Reading the symbols as fractional frequency deviation and phase deviation is the intended meaning.
   assumptions_ru:
   - Записи фазы достаточно длинны и регулярны для девиации Аллана на предполагаемых временах усреднения.
+  - Чтение символов как относительного отклонения частоты и отклонения фазы соответствует замыслу.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1202,20 +1234,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A UI specification allowing picosecond display scales would resolve it.
-  falsifiable_by_ru: Спецификация интерфейса, допускающая масштабы отображения в пс, сняла бы вопрос.
+  falsifiable_by_en: A UI specification allowing picosecond display scales, or a statement that "scale down to nanoseconds" means a coarse step only, would resolve it.
+  falsifiable_by_ru: Спецификация интерфейса, допускающая пикосекундные масштабы отображения, либо заявление, что «масштаб до наносекунд» означает только грубый шаг, сняли бы вопрос.
   alternatives_en:
-  - '''Scale down to nanoseconds'' means a coarsest display step; finer steps are allowed.'
+  - '"Scale down to nanoseconds" names the coarsest display step, and finer steps stay allowed.'
+  - The nanosecond scale is for plotting long traces and does not limit the stored data.
   alternatives_ru:
-  - «Масштаб до наносекунд» означает самый грубый шаг отображения; более мелкие шаги допускаются.
+  - «Масштаб до наносекунд» называет самый грубый шаг отображения, а более мелкие шаги остаются допустимыми.
+  - Наносекундный масштаб служит для построения длинных графиков и не ограничивает сохраняемые данные.
   assumptions_en:
-  - The nanosecond UI scale is a display setting and does not limit stored data resolution.
+  - The UI line describes the display scale and not the resolution of recorded data.
+  - The ps resolution and the ns UI scale refer to the same measurement chain.
   assumptions_ru:
-  - Шкала интерфейса в наносекундах — настройка отображения и не ограничивает разрешение хранимых данных.
+  - Строка об интерфейсе описывает масштаб отображения, а не разрешение записанных данных.
+  - Разрешение в пс и масштаб интерфейса в нс относятся к одной цепочке измерения.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1256,20 +1292,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: A budget in later documents that assigns numeric limits to these factors would show the gap was closed.
-  falsifiable_by_ru: Бюджет в более поздних документах с числовыми пределами для этих факторов показал бы, что пробел закрыт.
+  falsifiable_by_en: A later budget or table that gives numeric limits or mitigation (shielding, temperature control) for temperature, vibration or electromagnetic fields would show the gap closed.
+  falsifiable_by_ru: Более поздний бюджет или таблица с числовыми пределами или мерами (экранирование, термостатирование) для температуры, вибрации или электромагнитных полей показали бы, что пробел закрыт.
   alternatives_en:
-  - The factors are listed as study subjects (things to be measured), not as disturbances to be rejected.
+  - The three factors are listed as subjects of study (to be measured) and not as disturbances to reject.
+  - The list is a placeholder for a later section, so the absence of values is an unfinished draft and not a gap in design.
   alternatives_ru:
-  - Факторы перечислены как предметы изучения (что измерять), а не как помехи, которые нужно подавлять.
+  - Три фактора перечислены как предмет изучения (то, что измеряется), а не как помехи для подавления.
+  - Список служит заглушкой для будущего раздела, поэтому отсутствие значений означает неоконченный черновик, а не пробел проекта.
   assumptions_en:
-  - The factors named (temperature, vibration, electromagnetic fields) are the main environmental limits on oscillator stability in this design.
+  - The three factors are the main environmental limits on oscillator stability in this design.
+  - The README text contains no further passage on environment outside the list.
   assumptions_ru:
-  - Названные факторы (температура, вибрация, электромагнитные поля) — основные внешние ограничения стабильности генераторов в этом проекте.
+  - Три фактора являются главными внешними ограничениями стабильности осцилляторов в этом проекте.
+  - Текст README не содержит других мест об окружающей среде вне списка.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1358,17 +1398,9 @@ findings:
     locator: guide/EVIDENCE.md:18
     quote: At tag `pre-showcase-2026-11` the repository tracked one file, `README.md`; there was no code, data, hardware or firmware file
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/STUDY.md:56
-    quote: At tag `pre-showcase-2026-11` only `main` and `origin/main` existed. No binary files are in the history.
-    relation: qualifies
   - source: qtdsa-guide-evidence
     locator: guide/EVIDENCE.md:42
     quote: The planned layout (hardware, firmware, software, docs) is not created
-    relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:118
-    quote: Nothing below exists yet; `metadata.yaml` is not created.
     relation: supports
   independence:
     independent_sources: 0
@@ -1380,20 +1412,24 @@ findings:
     ci: null
     n: null
     p: null
-  falsifiable_by_en: Listing the tree at tag pre-showcase-2026-11 and finding files other than README.md would refute it.
-  falsifiable_by_ru: Просмотр дерева на теге pre-showcase-2026-11 с обнаружением файлов, кроме README.md, опроверг бы утверждение.
+  falsifiable_by_en: A listing of the tree at tag pre-showcase-2026-11 that shows any file other than README.md would refute the statement.
+  falsifiable_by_ru: Список дерева на теге pre-showcase-2026-11, показывающий любой файл кроме README.md, опроверг бы утверждение.
   alternatives_en:
-  - Other branches or private repositories may hold files that this archived state does not show.
+  - Other branches or private repositories may hold files that the tagged state does not show.
+  - The statement comes from the README itself, so it may lag behind the real tree at the tag.
   alternatives_ru:
-  - Другие ветки или закрытые репозитории могут содержать файлы, которых нет в архивном состоянии.
+  - Другие ветки или закрытые репозитории могут содержать файлы, которых тег не показывает.
+  - Утверждение взято из самого README, поэтому может отставать от реального дерева на теге.
   assumptions_en:
-  - The archive file represents the default branch at the tagged date.
+  - The archive file represents the default branch at the tag date.
+  - The README tree (hardware, firmware, software, docs, metadata.yaml) is the complete planned layout.
   assumptions_ru:
-  - Архивный файл отражает основную ветку на дату тега.
+  - Архивный файл представляет основную ветку на дату тега.
+  - Дерево в README (hardware, firmware, software, docs, metadata.yaml) является полной планируемой структурой.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0201
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1583,20 +1619,24 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A definition of "Quantum-Grade" anywhere in the specification text would refute the statement.
-  falsifiable_by_ru: Определение «Quantum-Grade» в тексте спецификации опровергло бы утверждение.
+  falsifiable_by_en: A definition or criterion for "Quantum-Grade" (a stability figure, a quantum reference, a standard) found anywhere in the README text would refute the statement that the text does not define the term.
+  falsifiable_by_ru: Определение или критерий «Quantum-Grade» (значение стабильности, квантовый эталон, стандарт), найденные где-либо в тексте README, опровергли бы утверждение, что текст не определяет термин.
   alternatives_en:
-  - The term is a marketing label with no technical meaning.
+  - The term may be a branding label and not a technical claim, so a missing definition is expected.
+  - The atomic-clock phase (Phase 4) may be the intended meaning of "quantum", which the text implies without stating.
   alternatives_ru:
-  - Термин - маркетинговая метка без технического смысла.
+  - Термин может быть брендинговой меткой, а не техническим утверждением, поэтому отсутствие определения ожидаемо.
+  - Под «quantum» может подразумеваться фаза атомных часов (Фаза 4), что текст подразумевает, но не говорит.
   assumptions_en:
-  - The title term is a positioning label and not a technical claim.
+  - The only place that could define the term is the title and the specification text of the archived README.
+  - The evidence page reads the README completely and misses no definition.
   assumptions_ru:
-  - Термин в названии — позиционирование, а не техническое утверждение.
+  - Определить термин могли бы только заголовок и текст спецификации в архивном README.
+  - Страница доказательств читает README полностью и не пропускает определения.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1623,33 +1663,29 @@ findings:
     locator: guide/EVIDENCE.md:31
     quote: A formula in the specification; not validated
     relation: qualifies
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:61
-    quote: T_corrected = T_measured − T_cable − T_hw − T_comm
-    relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:65
-    quote: and has not been validated.
-    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A calibration showing residual delay not explained by the sum of cable, hardware and communication terms would refute the additive model.
-  falsifiable_by_ru: Калибровка с остаточной задержкой, не объясняемой суммой кабельной, аппаратной и коммуникационной составляющих, опровергла бы аддитивную модель.
+  falsifiable_by_en: A calibration run showing residual delay not explained by the sum of cable, hardware and communication terms would refute the additive model; a validation record would refute "not validated".
+  falsifiable_by_ru: Калибровочный прогон, показывающий остаточную задержку, не объяснённую суммой членов кабеля, оборудования и связи, опроверг бы аддитивную модель; запись о валидации опровергла бы «не проверена».
   alternatives_en:
-  - Delays may be temperature-, frequency- or channel-dependent and non-additive.
+  - Delays may depend on temperature, frequency or channel and need not add.
+  - '"Not validated" may only mean "no document shows validation" and not that validation failed.'
   alternatives_ru:
-  - Задержки могут зависеть от температуры, частоты и канала и не быть аддитивными.
+  - Задержки могут зависеть от температуры, частоты или канала и не обязаны складываться.
+  - «Не проверена» может означать лишь «нет документа о проверке», а не неудачную проверку.
   assumptions_en:
   - Each delay term can be measured independently and is stable in time.
+  - The evidence page cell "not validated" refers to the formula in the specification and to nothing else.
   assumptions_ru:
-  - Каждая составляющая задержки измеряется независимо и стабильна во времени.
+  - Каждый член задержки можно измерить независимо, и он стабилен во времени.
+  - Ячейка «не проверена» на странице доказательств относится к формуле спецификации и ни к чему другому.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1676,29 +1712,29 @@ findings:
     locator: guide/EVIDENCE.md:41
     quote: None of the four roadmap phases has started
     relation: supports
-  - source: qtdsa-spec-archive-2026-11
-    locator: guide/DESIGN.md:113
-    quote: '**None of these phases have started yet.** The phases are a plan, not a schedule.'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: Evidence of work done in any phase (code, boards, data) would refute that none has started.
-  falsifiable_by_ru: Свидетельство выполненной работы по любой фазе (код, платы, данные) опровергло бы утверждение, что ни одна не начата.
+  falsifiable_by_en: Evidence of work in any phase (code, boards, data) would refute that none has started; a dated schedule would refute "plan only".
+  falsifiable_by_ru: Свидетельство работы в любой фазе (код, платы, данные) опровергло бы утверждение, что ни одна не начата; датированный график опроверг бы «только план».
   alternatives_en:
-  - The study may later start Phase 1 and the statement would then be out of date; it describes only the archived state.
+  - The statement describes the archived state only; the study may start Phase 1 later and the page then ages.
+  - '"Atomic clock integration last" may be a wish and not a commitment to the order.'
   alternatives_ru:
-  - Исследование может позже начать Фазу 1, и утверждение устареет; оно описывает только архивное состояние.
+  - Утверждение описывает только архивное состояние; исследование может начать Фазу 1 позже, и страница устареет.
+  - «Интеграция атомных часов последней» может быть пожеланием, а не обязательством по порядку.
   assumptions_en:
   - The guide pages and the archived README describe the same state.
+  - The order of phases in the table is the intended order.
   assumptions_ru:
   - Страницы руководства и архивный README описывают одно состояние.
+  - Порядок фаз в таблице является предполагаемым порядком.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1927,20 +1963,24 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A measured dataset in the repository would show the statement incomplete.
-  falsifiable_by_ru: Набор измерений в репозитории показал бы неполноту утверждения.
+  falsifiable_by_en: A measured dataset in the repository, or a number on the claimed-vs-shown page that the study marks as measured, would show the statement wrong.
+  falsifiable_by_ru: Набор измеренных данных в репозитории либо число на странице «заявлено и показано», помеченное исследованием как измеренное, показали бы ошибочность утверждения.
   alternatives_en:
-  - The page may exclude from 'measured results' some quantities that were measured elsewhere, so the statement is limited to that page.
+  - The page may leave out quantities that were measured elsewhere, so the statement is limited to this page.
+  - The sentence is a self-description by the guide author and may differ from the README.
   alternatives_ru:
-  - Страница может не относить к «измеренным результатам» величины, измеренные в другом месте, поэтому утверждение ограничено этой страницей.
+  - Страница может не включать величины, измеренные в другом месте, поэтому утверждение ограничено этой страницей.
+  - Фраза является самоописанием автора руководства и может отличаться от README.
   assumptions_en:
-  - The claimed-vs-shown page lists all numbers the study uses.
+  - The claimed-vs-shown page lists all numbers that the study uses.
+  - '"Measured result" means a value from a real instrument and not from simulation.'
   assumptions_ru:
   - Страница «заявлено и показано» перечисляет все числа, которые использует исследование.
+  - «Измеренный результат» означает значение с реального прибора, а не из моделирования.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1955,7 +1995,7 @@ findings:
   polarity: 'null'
   scope_en: Reading of the README by the study; the study marks the design-question framing as its own interpretation
   scope_ru: Прочтение README самим исследованием; рамку проектного вопроса исследование называет своей интерпретацией
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -1976,20 +2016,24 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A hypothesis or research question in the README would refute it.
-  falsifiable_by_ru: Гипотеза или исследовательский вопрос в README опровергли бы утверждение.
+  falsifiable_by_en: A hypothesis or research question stated in the README text would refute the claim; this record then cannot be kept as worded.
+  falsifiable_by_ru: Гипотеза или исследовательский вопрос, сформулированные в тексте README, опровергли бы утверждение; тогда запись нельзя сохранить в нынешней формулировке.
   alternatives_en:
-  - The engineering purpose may carry an implicit hypothesis (that instability detection yields time deviation) that the study did not write out.
+  - The engineering purpose carries an implicit hypothesis (instability detection yields time deviation) that the study did not write out.
+  - The statement is a reading by the guide author and not a claim made by the README.
   alternatives_ru:
-  - Инженерная цель может содержать неявную гипотезу (что обнаружение нестабильности даёт отклонение времени), которую исследование не записало.
+  - Инженерная цель несёт неявную гипотезу (обнаружение нестабильности даёт отклонение времени), которую исследование не записало.
+  - Утверждение является прочтением автора руководства, а не утверждением самого README.
   assumptions_en:
-  - The study's guide pages list all questions and hypotheses the study has.
+  - The guide pages list all questions and hypotheses that the study has.
+  - The README text is the only place where a hypothesis could be stated.
   assumptions_ru:
   - Страницы руководства перечисляют все вопросы и гипотезы исследования.
+  - Текст README является единственным местом, где могла быть сформулирована гипотеза.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2365,20 +2409,24 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: Identical-input tests showing inter-channel offsets above 50 ps would show the requirement not met.
-  falsifiable_by_ru: Тесты с идентичным входом, показывающие межканальные смещения выше 50 пс, показали бы невыполнение требования.
+  falsifiable_by_en: Identical-input tests showing inter-channel offsets above 50 ps would show the requirement not met; an issue template without these lines would show the record wrong.
+  falsifiable_by_ru: Испытания на одинаковом входном сигнале с межканальными сдвигами выше 50 пс показали бы, что требование не выполнено; шаблон задачи без этих строк показал бы ошибочность записи.
   alternatives_en:
-  - Identical input still carries splitter and routing skew that mimics a time deviation.
+  - Identical input still carries splitter and routing skew that mimics time deviation.
+  - The requirement list is generic issue-template wording and not a validation plan.
   alternatives_ru:
-  - Идентичный вход всё равно несёт перекос разветвителя и трассировки, имитирующий отклонение времени.
+  - Одинаковый вход всё же несёт перекос делителя и трассировки, имитирующий отклонение времени.
+  - Список требований является общей формулировкой шаблона задачи, а не планом валидации.
   assumptions_en:
   - The signal splitter adds negligible skew.
+  - The issue template reflects the real plan for the core.
   assumptions_ru:
-  - Разветвитель сигнала вносит пренебрежимо малый перекос.
+  - Делитель сигнала вносит пренебрежимо малый перекос.
+  - Шаблон задачи отражает реальный план по ядру.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2440,7 +2488,7 @@ findings:
   polarity: negative
   scope_en: Study's own pre-showcase README state (tag pre-showcase-2026-11); one document, no external review
   scope_ru: Собственное состояние README исследования до витрины (тег pre-showcase-2026-11); один документ, без внешней проверки
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -2453,20 +2501,24 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A binary blob found in the git history at the tag would refute it.
-  falsifiable_by_ru: Бинарный файл в истории git на теге опроверг бы утверждение.
+  falsifiable_by_en: A binary blob found in the git history at tag pre-showcase-2026-11 would refute it; a ref other than main and origin/main at the tag would refute the ref list.
+  falsifiable_by_ru: Двоичный файл, найденный в истории git на теге pre-showcase-2026-11, опроверг бы утверждение; ссылка, кроме main и origin/main на теге, опровергла бы список ссылок.
   alternatives_en:
   - Binary files may have been removed by history rewriting before the tag, so absence in history does not prove none ever existed.
+  - The statement comes from a git check by the guide author and not from the README.
   alternatives_ru:
-  - Двоичные файлы могли быть удалены перезаписью истории до тега, так что отсутствие в истории не доказывает, что их не было.
+  - Двоичные файлы могли быть удалены переписыванием истории до тега, поэтому их отсутствие в истории не доказывает, что их никогда не было.
+  - Утверждение взято из проверки git автором руководства, а не из README.
   assumptions_en:
   - The history check at the tag lists all refs of the repository.
+  - '"Binary" means any non-text file, including images.'
   assumptions_ru:
   - Проверка истории на теге охватывает все ссылки репозитория.
+  - «Двоичный» означает любой нетекстовый файл, включая изображения.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-qtdsa-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-qtdsa-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
