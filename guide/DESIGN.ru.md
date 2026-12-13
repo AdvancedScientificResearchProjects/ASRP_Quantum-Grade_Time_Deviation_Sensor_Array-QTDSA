@@ -7,7 +7,13 @@
 Каждое значение на этой странице — проектное значение из README, если не сказано иное. Ни одно значение не измерено.
 Номера строк относятся к [архивной версии README](../archive/README_2026-11-19_pre-showcase.md), побайтно совпадающей с `README.md` до реструктуризации.
 
-![Цепочка измерения](assets/diagrams/measurement-chain.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/measurement-chain-mobile.ru.svg"><img src="assets/diagrams/measurement-chain.ru.svg" alt="Цепочка измерения"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Цепочка измерения: осцилляторы, ядро FPGA и TDC, компенсация задержек, метрики; эталоны питают ядро.
+
+</details>
 
 ## 1. Концепция системы
 

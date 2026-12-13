@@ -8,7 +8,13 @@ Every value on this page is a design value from the README unless it says otherw
 Source lines refer to [the archived README](../archive/README_2026-11-19_pre-showcase.md), byte-identical to the
 pre-restructure `README.md`.
 
-![Measurement chain](assets/diagrams/measurement-chain.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/measurement-chain-mobile.en.svg"><img src="assets/diagrams/measurement-chain.en.svg" alt="Measurement chain"></picture>
+
+<details><summary>Figure description</summary>
+
+Measurement chain: oscillators, FPGA and TDC core, delay compensation, metrics; reference clocks feed the core.
+
+</details>
 
 ## 1. System concept
 

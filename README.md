@@ -4,7 +4,13 @@
 
 # QTDSA — Quantum-Grade Time Deviation Sensor Array
 
-![QTDSA: concept stage, sensor types, channels and roadmap](guide/assets/banner/hero-banner.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/banner/hero-banner-mobile.en.svg"><img src="guide/assets/banner/hero-banner.en.svg" alt="QTDSA: concept stage, sensor types, channels and roadmap"></picture>
+
+<details><summary>Figure description</summary>
+
+Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap phases, none started.
+
+</details>
 
 <div align="center">
 
@@ -42,19 +48,19 @@
 
 ## Quick navigation
 
-| | Section | Status | Full page |
-|---|---|---|---|
-| 🧭 | [Overview](#overview) | What is measured and how, why it exists | Concept defined | [guide/STUDY.md](guide/STUDY.md) |
-| 🔬 | [Claimed vs shown](#claimed-vs-shown) | Each claim, its source line, its state; open questions | Read this first | [guide/EVIDENCE.md](guide/EVIDENCE.md) |
-| ⚙️ | [Technical specification](#technical-specification) | Architecture, sensors, measurement core, delay model | Defined, no hardware built | [guide/DESIGN.md](guide/DESIGN.md) |
-| 🗺️ | [Roadmap](#roadmap) | Four phases | 0 of 4 started | [guide/DESIGN.md](guide/DESIGN.md#roadmap) |
-| 📁 | [Structure](#structure) | Planned repository layout | Planned, not created | [guide/DESIGN.md](guide/DESIGN.md#planned-structure) |
-| 🧩 | [Issue templates](#issue-templates) | Reference task for the measurement core | Defined | [guide/DESIGN.md](guide/DESIGN.md#issue-template) |
-| 👥 | [Research team](#research-team) | Contributors | Not yet published | [guide/STUDY.md](guide/STUDY.md#research-team) |
-| 🔒 | [Security](#security) | Data classification levels | Standard, applies | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#data-classification) |
-| 📜 | [Patent connection](#patent-connection) | IP basis, if any | No QTDSA filing | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#patent-connection) |
-| 🌐 | [ASRP ecosystem](#asrp-ecosystem) | Sibling repositories and patent applications | Current | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md) |
-| ✉️ | [Contact](#contact) | Organization contact | Current | [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#contact) |
+| Section | What it covers · Status · Full page |
+|---|---|
+| 🧭 [Overview](#overview) | What is measured and how, why it exists · Concept defined · [guide/STUDY.md](guide/STUDY.md) |
+| 🔬 [Claimed vs shown](#claimed-vs-shown) | Each claim, its source line, its state; open questions · Read this first · [guide/EVIDENCE.md](guide/EVIDENCE.md) |
+| ⚙️ [Technical specification](#technical-specification) | Architecture, sensors, measurement core, delay model · Defined, no hardware built · [guide/DESIGN.md](guide/DESIGN.md) |
+| 🗺️ [Roadmap](#roadmap) | Four phases · 0 of 4 started · [guide/DESIGN.md](guide/DESIGN.md#roadmap) |
+| 📁 [Structure](#structure) | Planned repository layout · Planned, not created · [guide/DESIGN.md](guide/DESIGN.md#planned-structure) |
+| 🧩 [Issue templates](#issue-templates) | Reference task for the measurement core · Defined · [guide/DESIGN.md](guide/DESIGN.md#issue-template) |
+| 👥 [Research team](#research-team) | Contributors · Not yet published · [guide/STUDY.md](guide/STUDY.md#research-team) |
+| 🔒 [Security](#security) | Data classification levels · Standard, applies · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#data-classification) |
+| 📜 [Patent connection](#patent-connection) | IP basis, if any · No QTDSA filing · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#patent-connection) |
+| 🌐 [ASRP ecosystem](#asrp-ecosystem) | Sibling repositories and patent applications · Current · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md) |
+| ✉️ [Contact](#contact) | Organization contact · Current · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#contact) |
 
 ---
 
@@ -76,7 +82,13 @@ Full page: [guide/STUDY.md](guide/STUDY.md) (what the study is, why it exists, w
 roadmap only. No hardware has been built, no firmware written and no measurement data collected. The
 table below separates what the README states from what the repository shows.
 
-![Claimed versus shown: five design claims and their state](guide/assets/diagrams/claimed-vs-shown.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" alt="Claimed versus shown: five design claims and their state"></picture>
+
+<details><summary>Figure description</summary>
+
+Five design claims of the README and their state in the repository: design targets, a formula, a plan and an unasserted patent basis; nothing is measured or built.
+
+</details>
 
 Full page: [guide/EVIDENCE.md](guide/EVIDENCE.md) (every row with its source line, and the open questions).
 
@@ -88,7 +100,13 @@ hardware blocks and limitations. Headline values: a minimum of 8 channels with a
 a resolution of 10–50 ps; quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.
 MCU clocks are experimental and only an auxiliary channel.
 
-![Measurement chain: oscillators, measurement core, delay compensation, metrics](guide/assets/diagrams/measurement-chain.en.svg)
+<picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/measurement-chain-mobile.en.svg"><img src="guide/assets/diagrams/measurement-chain.en.svg" alt="Measurement chain: oscillators, measurement core, delay compensation, metrics"></picture>
+
+<details><summary>Figure description</summary>
+
+Measurement chain: oscillators, FPGA and TDC core, delay compensation, metrics; reference clocks feed the core.
+
+</details>
 
 Full page: [guide/DESIGN.md](guide/DESIGN.md).
 
