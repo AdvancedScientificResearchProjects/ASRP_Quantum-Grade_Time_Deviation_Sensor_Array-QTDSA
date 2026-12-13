@@ -45,12 +45,12 @@ The GFS and ASRP.art rows are not QTDSA dependencies. No row here is a granted p
 
 The README defines four levels. It does not assign one to this repository.
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team only | YELLOW | Research data |
-| **RESTRICTED** | Core team | RED | Sensitive analysis |
-| **INTERNAL** | Director only | BLACK | Director-level review only |
+| Level | Access · Marking · Description |
+|---|---|
+| **PUBLIC** | Open · GREEN · General information |
+| **RESEARCH** | Team only · YELLOW · Research data |
+| **RESTRICTED** | Core team · RED · Sensitive analysis |
+| **INTERNAL** | Director only · BLACK · Director-level review only |
 
 Which level applies to this README is an open question (see [EVIDENCE](EVIDENCE.md#open-questions), item 4).
 
