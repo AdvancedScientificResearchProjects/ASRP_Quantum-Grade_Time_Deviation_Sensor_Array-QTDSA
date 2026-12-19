@@ -1,0 +1,25 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0201
+date: '2026-12-07'
+corner: qtdsa
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/spec.yaml
+  sha256: 2bdbb6e5971bedfc39a7bd6207bae9bb7d324c660241849a24da4e5b3dd87713
+outputs:
+- path: knowledge/_parts/spec.yaml
+  sha256: af85adc63203ecd2e1469ab7d543f2ce9dd7b0ac6e1730e77d7fabd5c6c5de46
+counts:
+  findings: 28
+  pass: 28
+  fail: 0
+  mechanical_fail: 0
+  contested: 0
+notes: 'Part spec. 28 pass. Edits: delay-comp-phase2 claim reworded (quote was from
+  the issue template, not tied to Phase 1); delay-model scope corrected (a generic
+  calibration task exists); quartz-wireless-limits second quote relation set to qualifies.
+  record_status not raised to proven: sources have no stored files under knowledge/files/.
+  evidence_level kept E0/E1 (no data shown).'

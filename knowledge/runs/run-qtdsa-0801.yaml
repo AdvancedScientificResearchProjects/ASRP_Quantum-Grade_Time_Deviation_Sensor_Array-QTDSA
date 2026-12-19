@@ -1,0 +1,22 @@
+standard: asrp-knowledge/1.1
+run_id: run-qtdsa-0801
+date: 2026-12-07
+corner: qtdsa
+step: sources
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-source-appraisal/1.0
+inputs:
+  - {path: "knowledge/sources.yaml"}
+  - {path: "knowledge/findings.yaml"}
+  - {path: "knowledge/argument.yaml"}
+outputs:
+  - {path: "knowledge/sources.yaml"}
+  - {path: "knowledge/findings.yaml"}
+  - {path: "knowledge/argument.yaml"}
+counts: {appraised: 3, full_text: 3, abstract: 0, metadata_only: 0, followups: 0, findings_upgraded_to_source_text: 15, thesis_context: true, context_for: 5, context_against: 3}
+notes: >-
+  All three sources used by core findings are own publications (archive README, current README, claimed-vs-shown page); they were read from the repository files. All appraised E0 (specification text, no data); citation fidelity matches; coi yes (self-published by the organisation that solicits patronage).
+  Fifteen core findings with verbatim quotes from the archive or README text were set to basis source-text (two received one extra quote each); f-spec-environmental-factors stays study-text because its claim contains an absence ("no values") that a quote cannot show.
+  Level 2 follow-up not written: no external source holds up a critical premise.
+  Level 3: OpenAlex refused requests (free daily budget used up; no API key was requested because that needs a personal e-mail). Context taken from arXiv keyword search, abstracts read; 5 for, 3 against; the against works only show limits of building blocks.
+  record_status was not changed.

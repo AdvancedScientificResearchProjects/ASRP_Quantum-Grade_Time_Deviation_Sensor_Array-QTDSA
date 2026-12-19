@@ -1,0 +1,35 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0601
+date: 2026-12-07
+corner: qtdsa
+step: semantic
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-semantic-strict/1.0
+inputs:
+  - {path: "archive/README_2026-11-19_pre-showcase.md", sha256: "d132a9daf97f0cfad2e3cc8f74011c42da042d28d065444781ee20d4f4bbe48c"}
+  - {path: "README.md", sha256: "36783c2ec849b6f8d9b220fb25842173fc929e5474f2d7044e90d1e0e35ace28"}
+  - {path: "guide/EVIDENCE.md", sha256: "e113786acb6c1d4ea0cd9ced5ca2e90d16e4a67d76265cd6477bb07ca94a28af"}
+  - {path: "guide/STUDY.md", sha256: "45d159bbd007002029a5fd6de3248e96c3e851d0fa36ab3e75889402e18e4e74"}
+  - {path: "guide/DESIGN.md", sha256: "a3949453ab504c5fe92fe47eca0feb866820f194f397bc75f6fff3cd59ec8fff"}
+  - {path: "knowledge/argument.yaml", sha256: "74b8a5354c0f7b816d46923e38ebba7af9e115929dd0ff1ce010961cefee9a31"}
+  - {path: "knowledge/sources.yaml", sha256: "26c8edeaf63167ed15dd1134c24987a630864a3f8f028c200ee6304212188909"}
+outputs:
+  - {path: "knowledge/findings.yaml", sha256: "7eb3595749c994d021ab2fa15edb8c3e8fafab8a4b966c58d5c3585371e7c437"}
+counts: {findings_total: 49, checked: 29, core: 28, sample: 1, core_pass: 20, core_fail: 8, sample_pass: 1, sample_fail: 0, k8_rewritten: 28, locators_fixed: 0, checker_errors: 0, sample_error_rate: 0.0, unchecked_findings: 20}
+notes: >-
+  Sample error rate 0 of 1 (too small to estimate the 20 other non-core findings; core fail rate is 8 of 28, 28.6 percent, so assume non-zero).
+  Failed ids and reasons:
+  f-guides-no-binary-files-in-history: The only quote is guide/STUDY.md:56, attributed to the archive source. A git-history check by the guide author is not a statement of the README, so "the study reports" is not shown by a source quote.
+  f-guides-purpose-no-hypothesis: All quotes are from guide/STUDY.md (the corner's own reading, which says it is an interpretation) but are attributed to source qtdsa-spec-archive-2026-11. No quote from the README shows the absence of a hypothesis.
+  f-guides-validation-by-identical-signal: All supporting quotes are from guide/DESIGN.md but are attributed to the archive source. The archive text (lines 273-278) is not quoted. Only EVIDENCE.md:34 is a correct-source quote and it covers only "<= 50 ps".
+  f-spec-channels-min8-target16-64: Quotes do not cover part of the claim: "support for distributed sensors" (archive line 128) is in no quote.
+  f-spec-delay-comp-phase2: Claim says the reference task requires reference-clock integration; quotes show only "Synchronous acquisition". "Integration with reference clock" (line 278) is not quoted.
+  f-spec-fpga-tdc-core: Overstated: "requires" is shown only for FPGA ("required"). TDC and synchronous processing are listed as parts, not marked required.
+  f-spec-inconsistency-delay-sources-vs-terms: Claim says the list has four entries; quotes show only two (Cables, Connectors). FPGA latency and Communication are not quoted.
+  f-spec-inconsistency-resolution-wording: README evidence quote (README.md:87) is the channel-count sentence; the README restatement "10-50 ps" is on line 88 and is not in the quote.
+  Strict default-reject re-check of 29 of 49 findings (core 28 = all findings used by critical premises; no finding is E2+ or external;
+  sample 1 = every 20th of the 21 non-core ids). 8 core findings failed: semantic fail, record_status open, evidence_level E1 or lower, external no.
+  No finding is proven because no full text is stored (every source has file: null). 13 evidence entries in passing findings quoted
+  guide/DESIGN.md or guide/STUDY.md under the archive source id and were removed (the guide pages are derived text, not the source).
+  The same defect remains in 10 non-core findings that were not re-checked. falsifiable_by, alternatives and assumptions were rewritten for all 28 core findings.
+  Premises p-principle, p-heterogeneous-array, p-delay-compensation, p-measurement-core and p-concept-stage each rest on at least one failed finding.

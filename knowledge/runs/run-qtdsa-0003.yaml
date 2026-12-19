@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.0
+run_id: run-qtdsa-0003
+date: 2026-12-07
+corner: qtdsa
+step: argument
+models: {main: claude-sonnet-5-5}
+prompt_version: knowledge-argument/1.0
+inputs:
+  - {path: "knowledge/sources.yaml", sha256: "26c8edeaf63167ed15dd1134c24987a630864a3f8f028c200ee6304212188909"}
+outputs:
+  - {path: "knowledge/findings.yaml", sha256: "5d08f92c3ca23c97accdda8acb727eadf86463b8caf001acaa4bc1bd55670bd4"}
+  - {path: "knowledge/argument.yaml", sha256: "74b8a5354c0f7b816d46923e38ebba7af9e115929dd0ff1ce010961cefee9a31"}
+counts: {findings: 49, premises: 9, critical_premises: 5}
+notes: "Merged spec (28) and guides (36) parts into 49 findings; 15 duplicate guides findings folded into spec findings with evidence combined. K8 fields filled for findings under critical premises. Part files deleted."

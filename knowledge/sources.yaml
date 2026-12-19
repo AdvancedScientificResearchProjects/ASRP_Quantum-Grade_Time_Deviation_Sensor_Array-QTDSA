@@ -1,0 +1,128 @@
+standard: asrp-knowledge/1.0
+corner: qtdsa
+sources:
+  - id: qtdsa-spec-archive-2026-11
+    kind: own-publication
+    title: "Quantum-Grade Time Deviation Sensor Array (QTDSA): specification README, pre-showcase state"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/archive/README_2026-11-19_pre-showcase.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: ["guide/EVIDENCE.md:12", "guide/DESIGN.md:5"]
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "The study's own specification text (byte-identical to README.md at tag pre-showcase-2026-11). Primary basis of all design claims; no external literature is cited in it."
+    notes_ru: "Собственный текст спецификации исследования (побайтово совпадает с README.md на теге pre-showcase-2026-11). Первичная основа всех проектных утверждений; внешняя литература в нём не цитируется."
+    appraisal:
+      basis: full-text
+      design: n/a
+      n: null
+      control: n/a
+      blinding: n/a
+      preregistered: no
+      coi: "yes"
+      effect: {size: null, ci: null, p: null}
+      level: E0
+      citation_fidelity: matches
+      notes_en: "The archived specification README (409 lines) was read in full. It is a design document: a verbal specification, a roadmap and a planned file tree, with no measurement, simulation or external citation. It shows what the study intends and what state the repository was in; it cannot show that any design number is achievable."
+      notes_ru: "Прочитан полностью архивный README со спецификацией (409 строк). Это проектный документ: словесная спецификация, дорожная карта и планируемое дерево файлов; измерений, моделирования и внешних ссылок нет. Он показывает, что исследование задумало и в каком состоянии был репозиторий, но не показывает достижимость проектных чисел."
+      appraised_by: "agent:sonnet:run-qtdsa-0801"
+      appraised_at: 2026-12-07
+  - id: qtdsa-readme
+    kind: own-publication
+    title: "QTDSA README (showcase version)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/README.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "Current README; restates the specification and the claimed-vs-shown status."
+    notes_ru: "Текущий README; повторяет спецификацию и статус «заявлено против показано»."
+    appraisal:
+      basis: full-text
+      design: n/a
+      n: null
+      control: n/a
+      blinding: n/a
+      preregistered: no
+      coi: "yes"
+      effect: {size: null, ci: null, p: null}
+      level: E0
+      citation_fidelity: matches
+      notes_en: "The current showcase README was read in full. It restates the specification of the archived README in shorter form and adds a claimed-versus-shown reading guide; it contains no new measurement or external reference. Its statements on status and design targets match the archive text; the limits are the same: self-published, no data."
+      notes_ru: "Прочитан полностью текущий README (витрина). Он кратко повторяет спецификацию архивного README и добавляет памятку «заявлено против показано»; новых измерений и внешних ссылок в нём нет. Утверждения о статусе и проектных целях совпадают с архивным текстом; ограничения те же: самоопубликовано, данных нет."
+      appraised_by: "agent:sonnet:run-qtdsa-0801"
+      appraised_at: 2026-12-07
+  - id: qtdsa-guide-evidence
+    kind: own-publication
+    title: "Claimed vs shown (QTDSA evidence page)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/EVIDENCE.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "The study's own audit of which statements are shown and which only claimed."
+    notes_ru: "Собственный аудит исследования: какие утверждения показаны, а какие только заявлены."
+    appraisal:
+      basis: full-text
+      design: n/a
+      n: null
+      control: n/a
+      blinding: n/a
+      preregistered: no
+      coi: "yes"
+      effect: {size: null, ci: null, p: null}
+      level: E0
+      citation_fidelity: matches
+      notes_en: "The study's own audit page (67 lines) was read in full and its cited archive lines (1, 63, 68, 71, 121, 126, 134, 148, 218, 221, 223, 230, 232, 243, 276, 307, 333, 396, 398) were checked against the archive text; each cited line says what the page attributes to it. It is a derived reading by the study itself, not evidence about the instrument, so its level is E0."
+      notes_ru: "Прочитана полностью страница собственного аудита исследования (67 строк); указанные в ней строки архива (1, 63, 68, 71, 121, 126, 134, 148, 218, 221, 223, 230, 232, 243, 276, 307, 333, 396, 398) сверены с архивным текстом: каждая говорит то, что ей приписывает страница. Это производное прочтение самого исследования, а не свидетельство о приборе, поэтому уровень E0."
+      appraised_by: "agent:sonnet:run-qtdsa-0801"
+      appraised_at: 2026-12-07
+  - id: qtdsa-guide-ecosystem
+    kind: own-publication
+    title: "ASRP ecosystem, patents, security and contact (QTDSA guide page)"
+    authors: ["ASRP"]
+    year: 2026
+    venue: "ASRP QTDSA repository"
+    ids: {doi: null, url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/main/guide/ECOSYSTEM.md"}
+    peer_review: no
+    publisher_affiliation: asrp-affiliated
+    retracted: no
+    access: open
+    license: unknown
+    file: null
+    sha256: null
+    cited_in: []
+    as_of: 2026-12-07
+    checked: 2026-12-07
+    origin: "agent:2026-12-07:run-qtdsa-0001"
+    notes_en: "Lists related repositories and patent applications for context only; the study states none is a dependency. Patent rows are not recorded as sources."
+    notes_ru: "Перечисляет связанные репозитории и патентные заявки только для контекста; исследование прямо указывает, что ни одна из них не является зависимостью. Патентные строки не записаны как источники."
