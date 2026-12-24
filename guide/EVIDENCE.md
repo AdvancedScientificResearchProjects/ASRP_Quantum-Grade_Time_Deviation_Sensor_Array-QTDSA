@@ -17,7 +17,7 @@ Five design claims of the README and their state in the repository: design targe
 
 </details>
 
-## Proven by the repository
+## Documented in the repository
 
 | Statement | Source |
 |---|---|
