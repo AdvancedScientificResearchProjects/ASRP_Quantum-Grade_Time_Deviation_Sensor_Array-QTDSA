@@ -4,7 +4,7 @@
 
 # Claimed vs shown
 
-This page sorts what the repository states into three groups: what it **proves** (the repository's own content),
+This page sorts what the repository states into three groups: what it **documents** (the repository's own content),
 what it **claims but does not prove**, and what is **not yet done**. Every row names its source line in
 [the archived README](../archive/README_2026-11-19_pre-showcase.md) (the same bytes as the repository's `README.md`
 at tag `pre-showcase-2026-11`). Nothing here is a measured result.
@@ -17,7 +17,7 @@ Five design claims of the README and their state in the repository: design targe
 
 </details>
 
-## Proven by the repository
+## Documented in the repository
 
 | Statement | Source |
 |---|---|
