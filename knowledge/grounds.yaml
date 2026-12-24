@@ -1,0 +1,225 @@
+# What the statements of this study rest on (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4, section 15).
+# README.md copies sections of guide/, so marks stand in guide/; README.md is marked only outside the copied sections.
+# Memory facts and journal articles written from this study are its retellings: such links are circular and are not written.
+standard: asrp-knowledge/1.4
+corner: qtdsa
+enforce: warn
+marks:
+- id: f-spec-no-validated-result
+  at: README.md
+  sha: {en: 'h1:c6c8e8b203486b2c9f04a5eac22bb9948aa17ce3423d036be5b85b72e000fd44', ru: 'h1:093da6f7d2411f0d6b319bc4d72944405c4e677230d9683912194a14564d7c39'}
+- id: f-guides-team-roster-tbd
+  at: README.md
+  sha: {en: 'h1:ff790f2c1fe65bac18895097abee71e3d889b91da09ef94da9da450484a2f5f8', ru: 'h1:7bd387aefededab7b3f22bc27246942880c92ff226d71884bb72c58cc51bd390'}
+- id: f-spec-principle-indirect
+  at: README.md
+  sha: {en: 'h1:57cd6efbd163183bb7a5bbbb51e1127250a8f790a1f945f4246fe7ce33fdb203', ru: 'h1:4485c2c24de1a47216c1febb7568bef23b2f1cfd2f2520d304616dd0969b3960'}
+- id: f-spec-heterogeneous-array
+  at: README.md
+  sha: {en: 'h1:463b38914b7c467fd25fdec191d65491cccda43a8f2f07b801e5ade52958420c', ru: 'h1:5c883846f03ef56b54757c4fe81b1706183329ed12dfb712041e855fb66f30cc'}
+- id: f-spec-not-a-clock
+  at: README.md
+  sha: {en: 'h1:cef71d8a495c79dc8994c3436fd223d9979ec1fe070f507ee3f8b1784df61171', ru: 'h1:b55f1b731ef25d90ad451c6be1fe329a422d636067bebd6f372d277b09b9fb13'}
+- id: f-spec-concept-stage-no-hardware
+  at: README.md
+  sha: {en: 'h1:a95a8ede176b55defd81571ca780289e32d4c5aee2cb68977c5d6f1c7df0101f', ru: 'h1:dc97eec3958e0623dfe2c94f67b302116abdb803caf847241c22fd4b86bc2d1f'}
+- id: f-spec-channels-min8-target16-64
+  at: README.md
+  sha: {en: 'h1:df1446e84b94859abeb967f06da20e35b9a865f5564b5b07aa8b5629a3c358e7', ru: 'h1:677636716ea8d088cfef096188c14660ac6a0bf0093ac12b01138144b8bf3529'}
+- id: f-spec-resolution-10-50ps
+  at: README.md
+  sha: {en: 'h1:f677bc959679276fbe8a954421fea1d840c7bcf52b039395482fb090c7abdaca', ru: 'h1:f43b809aed8b4605af7a1c3f2aeb3a270a85452a93c0c3413d9cb85bcc0ecfcf'}
+- id: f-spec-mcu-auxiliary
+  at: README.md
+  sha: {en: 'h1:a2416e9ab4393a7e8dadbb5944b617ff5393b35c8dddf1e1c2db61d62b9bbfce', ru: 'h1:1ab19fc62990af176acf8c00cd9ac6dff2c2da3454fbf57804eaa00c9e470d98'}
+- id: f-spec-roadmap-four-phases
+  at: README.md
+  sha: {en: 'h1:03bd53bb548ac0b56034656d2e52e4ef3e9f0bbc175aabc94cd670c397e5b9cf', ru: 'h1:b3f71a3ffe8ee24cb7230400101e0f15158b3aed27b73329e17893c7c4cd4cac'}
+- id: f-spec-roadmap-none-started
+  at: README.md
+  sha: {en: 'h1:29e5a8b9bcc149abc59a3c8264f6c5711c6434cc856f98226feec5d71c84899e', ru: 'h1:7ffdfb56928b5c4b68b3d6ec6e7be6106caa51cf1060ede4088b0cdaf2825e34'}
+- id: f-spec-structure-only-readme
+  at: README.md
+  sha: {en: 'h1:a208987c76f9f2e4fcda8aa5e2de920054441783a5147a2261e9d9ff05347a80', ru: 'h1:95be199d4c60ebf7316fe3cf8af76b52713a301ab83b985aa66f96ddb36d36a0'}
+- id: f-spec-issue-template-core
+  at: README.md
+  sha: {en: 'h1:69a2655784293acd6a9a04b25a0312267f18b7c2e760becb0724867ae6cc9ea2', ru: 'h1:4c6c4bfe882db1733458b097624c125eb84813c88d9fa6d481eb1c9e97ec220d'}
+- id: f-guides-open-security-level-unassigned
+  at: README.md
+  sha: {en: 'h1:11dcdf57b4b04e0d60ca9fcb2a36c3c1688e246243a497a840521f24ad0c9c43', ru: 'h1:a9c8672a2960156e66cb477be41152a070ae2825610a53907c7edf1cdd9c6a11'}
+- id: f-spec-no-qtdsa-patent
+  at: README.md
+  sha: {en: 'h1:138776b1ab3ff90434268b4255beb547645abeed85ffe02c9be77b7c29be7acd', ru: 'h1:475cbc36b2cef8fd486abc3fbc4913f0fc3ef2f4030409d44bc133e98de5bbb6'}
+- id: f-guides-last-updated-july-2026
+  at: README.md
+  sha: {en: 'h1:8ab62a4b2dc2f40f994dfaf4d9ded7756bfa944ead2c959f7ef5c867479912e1', ru: 'h1:eededaf7cb08e7ae26c9fe9d6704d74dea11781ad93ce846bf24454fa9fec16a'}
+- id: f-guides-open-investment-contact-pending
+  at: README.md
+  sha: {en: 'h1:57bf1d325adc59dce518cccdff639c603c57eca099747949509d218d2aeb5627', ru: 'h1:2e3a498c8585c491a6ead97f2ebf21847fc459812145d93c78c63430183a209d'}
+- id: f-spec-ecosystem-patents-not-basis
+  at: README.md
+  sha: {en: 'h1:16fe1e59c36a11be0f9dcfb34ca111d6a4af2baae3f384768fbb7ab6c71b75a5', ru: 'h1:fbdf7dc8e429845d37b5d763c38f5945e4f32d8dbfaf1f1df91f1a7a4a010d0d'}
+- id: f-guides-delay-model-unvalidated
+  at: guide/DESIGN.md
+  sha: {en: 'h1:95fe11227d676346c0735be221279251f6518a81414758d54bb1d5d79b70756a', ru: 'h1:febfb142291d23919d974cf03243736b1366f5fcbc2c9d3f5c3d0fd298e6cc49'}
+- id: f-guides-fpga-required-wireless-ui-only
+  at: guide/DESIGN.md
+  sha: {en: 'h1:9e9f5d1f5bb5f6d4e6bb740ef26dab972b14537d57793ea639b136d0ed136dfb', ru: 'h1:12d4fc9f8cf6f9ce95842dc585a90d66b97d4c5fbd4ebf57d6eea6001d7ff292'}
+- id: f-spec-metrics-allan
+  at: guide/DESIGN.md
+  sha: {en: 'h1:08f497078379f9aa8af1fafdb67ae8f45026929aef70946881bbc74c3d3b05f1', ru: 'h1:a3fd2a12a56d639165e75341d601442e55fa9dffb465da6248a0277c6ad6d176'}
+- id: f-spec-environmental-factors
+  at: guide/DESIGN.md
+  sha: {en: 'h1:5a4eb6b6acbd7a083d3a6a474c09050d1a102f9ad4a0b8523f5903b028cbe610', ru: 'h1:e8c1ac26478510735b22ad7e9c246d5edd971e080f8ce1688d1f60359453a03d'}
+- id: f-guides-limitations-quartz-mcu-wireless
+  at: guide/DESIGN.md
+  sha: {en: 'h1:8ebe980cc308c5aa544ed692416af828540c2046471b112ddf071bf5f00dc5f8', ru: 'h1:e6c3b6dfc747dad642ef3c8caf2b1bd6b8730185ff240ea4c8666563a7e8b2a3'}
+- id: f-guides-validation-by-identical-signal
+  at: guide/DESIGN.md
+  sha: {en: 'h1:2fc4856be04c16777c9bf7feedf552d868d3cdbfc9057b5da7baebb7bf032414', ru: 'h1:a9b63544385b3f2eb069aa082148992933ad6372d3f2ceace862f1606abc1d59'}
+- id: f-guides-patent-applications-not-granted
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:e3653134ca41cb4350a12f2671fe1aac0062f92cc887762e7db4b86547245982', ru: 'h1:e6392a5a5fdbc71c6f8305a12b1e12fb6b93a1e875b3ef933f1fb4239a01af26'}
+- id: f-guides-organization-not-stated-as-holder
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:7bb105a8cc8a13bd72b3964d69c147b98b25b5ff0cf7957e648799db3914cbf6', ru: 'h1:47706ef3c42f2e0decbc4c8af4b2845222b00d68bc2e4f42629c2ab38b8f4c0d'}
+- id: f-guides-quantum-grade-undefined
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:588ee30a222e993b1c5f0dd602a423c18942fa8cf0d65c4136e7306e0b58f661', ru: 'h1:6c39efb19bc9f809055b041222a9ca1fbec2649e8deb2e77c213823bfe273862'}
+- id: f-spec-inconsistency-phase1-vs-min8
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:03d6c83be6d51af25d6ad2c332f53a3c186e9532b52497f1806cd36c604d99fe', ru: 'h1:56d8a48a71539a7839053edd87204e9f1b50e7fa58c6cf14503c594ddbb6a772'}
+- id: f-spec-inconsistency-resolution-wording
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:30af5d1155f76235bed86c6ce5082576954e9153bd3fa847e9b027f151492cc2', ru: 'h1:52a15f4125f01dd5a4fc73b20d8f135de8daee4d3d8509d23ebcac408652e001'}
+- id: f-guides-purpose-no-hypothesis
+  at: guide/STUDY.md
+  sha: {en: 'h1:eedca0802c39ca38487efca7f8c318dd76bb696e16a2af6b771ec5c723c1c9e3', ru: 'h1:fcd98af40bf8f7cae7eff6591ef943bb1053b102979fb415c1c0b37ca5244f89'}
+- id: f-guides-no-downstream-consumer
+  at: guide/STUDY.md
+  sha: {en: 'h1:f3b5af787aec95945d659ae65d7f0f5b76b22175d99abcc17b9d79fbd05d752f', ru: 'h1:c1922eed0a3f4c6c5488cc531bf3d3854a4a11896440bd1e10d45b9545a8cb03'}
+- id: f-guides-history-title-changed
+  at: guide/STUDY.md
+  sha: {en: 'h1:eab95711889a7a679bb22f5e38ce93606d5d4078a84bf0ecb4474ee655fa9355', ru: 'h1:5ef74165004737a0061cde740909cc36a3db6cfbedb0e4925a0fd6681f447ddc'}
+- id: f-guides-no-binary-files-in-history
+  at: guide/STUDY.md
+  sha: {en: 'h1:c31714eefcf14a8391f461597a1905aa8bbf36abc79806fc5e4c4b816e556748', ru: 'h1:eb7fb7528e18c8d5ffbd5b9758769588b5f67bc907f8a5e9cf1495a34526047e'}
+statements:
+- id: s-qtdsa-array-definition
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-qtdsa-concept-definition
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'qtdsa:t-main'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:80851a0cdcc05dc1c0daa127f83caa9bc156e0ac19df98d1628f3b382d82c50d', ru: 'h1:cd9e6a5009e8df0d423bd975fcee715306074c7a0205f41990c09073c1b57e0c'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-qtdsa-spec-thirteen-areas
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-qtdsa-quartz-range-fpga
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'qtdsa:f-spec-quartz-range'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:f4465fb0db91f19cbf89346e9b9b36ab1040f0880635005fd0141db612470e1c', ru: 'h1:e4f338f7e3591f069b3931ac0f209502c2147bcad151c5bb3184f34de548c07a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: quartz range 32 kHz to 50 MHz."
+  - rel: relies_on
+    target: 'qtdsa:f-spec-fpga-tdc-core'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:2bc1ca78821d1d3a9758ce9c4de63aa61f88cbd9d1abeb1294107540595ae001', ru: 'h1:9638295e3008e77149d1799004ca5485b6a822c87a03987bf796b7a92e2ce2ae'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: FPGA measurement core with a TDC."
+- id: s-qtdsa-pre-showcase-readme-only
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'qtdsa:f-spec-structure-only-readme'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:9254b1a86dfc09dbf8b5d49091e4c53f5cdcead465fa83c1abb9525b71ea5444', ru: 'h1:f77bea72d2e52a2a85004d1571fa03d4fa00fa8de221d090023cac6d0e2dcfd3'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: only README.md at the tag; planned tree not created."
+- id: s-qtdsa-ecosystem-counts
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'qtdsa:f-guides-related-repositories-no-dependency'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:f08199883300956192c7ce149ca7b1c61836bf1e44b9671bf738bd6d0a7b07f7', ru: 'h1:6a51faa62d33bf1f6a5af3afd72463390066475e99e9d931b6624e541c6d6856'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: six related repositories."
+  - rel: relies_on
+    target: 'qtdsa:f-spec-ecosystem-patents-not-basis'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:75c3650343f5f1f1678c8c133ce59fdee87eeb0b5c1363bffb8d76435df66cb2', ru: 'h1:7801eda557a68cb33d34dd3fbb27ba9391c49599bcee932bf5c801a389528ff5'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: four patent applications listed as context."
+- id: s-qtdsa-inconsistencies-unfixed
+  at: README.md
+  kind: claim
+  basis: own
+- id: s-qtdsa-ecosystem-no-dependency
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'qtdsa:f-guides-related-repositories-no-dependency'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:f08199883300956192c7ce149ca7b1c61836bf1e44b9671bf738bd6d0a7b07f7', ru: 'h1:6a51faa62d33bf1f6a5af3afd72463390066475e99e9d931b6624e541c6d6856'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no dependency on the listed repositories."
+  - rel: cites
+    target: 'qtdsa:f-guides-depends-on-external-references'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:9699d28a7100232733b49065b2eb4f4217c9af851d388c927c0df7a3659c04e2', ru: 'h1:fe39e983e54d024b2aca47a7cd6b6a84e1b46af4b28d760eb0ff672118d43d5a'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-qtdsa-reference-system
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'qtdsa:f-spec-reference-system'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:3de7ec15506a711fc727c5b74a55ca763eb2ac561a1c9aa1b2deb416c2a9124d', ru: 'h1:152ef5ed0f014ac50bab60bddeb8a1eb778747d335c4c2bfe21711984700e0fd'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-qtdsa-experimental-modes
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+- id: s-qtdsa-atomic-clock-reference-gap
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'qtdsa:f-spec-inconsistency-rubidium-vs-phase4'
+    pin: {commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1, sha: {en: 'h1:de0be09f7ee4e541f5349bd58566919089de7bac84522f32dd248e7d8209569f', ru: 'h1:ede262bc738712e9cbdc3a3f9eb5094fb18da22170251a49af0c24b2932246d8'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: Phase 4 atomic clock versus listed reference system."
+- id: s-qtdsa-numbers-computed-by-script
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+edges:
+- id: f-guides-depends-on-external-references
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/qtdsa.c24-biochronal'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:725b7929970597d2c982429fabb9233525b09eb4172f3db0fb749391a1d1241e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no ASRP study is a dependency."
+- id: p-no-external-claims
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/qtdsa.c24-biochronal'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:725b7929970597d2c982429fabb9233525b09eb4172f3db0fb749391a1d1241e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no downstream consumer, no ties to other ASRP studies."
+retired: []

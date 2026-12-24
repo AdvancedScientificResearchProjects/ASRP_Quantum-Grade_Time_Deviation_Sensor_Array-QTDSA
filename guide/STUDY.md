@@ -17,7 +17,7 @@ template. It does not contain hardware, firmware, software or measurement data.
 ## Why it exists
 
 The README states the purpose as inferring time deviation through phase and frequency instability across a
-heterogeneous oscillator array. The repository gives no scientific hypothesis; the "why" is engineering: an instrument
+heterogeneous oscillator array. <!-- claim:f-guides-purpose-no-hypothesis -->The repository gives no scientific hypothesis<!-- /claim:f-guides-purpose-no-hypothesis -->; the "why" is engineering: an instrument
 that detects instability between oscillators.
 
 ## Question it answers
@@ -28,7 +28,7 @@ interpretation of the document, not a claim made by it.
 
 ## What it feeds into
 
-The README names no downstream consumer. It states no patent, product, course, publication or other study that uses
+The README names no downstream consumer.<!-- /claim:f-guides-no-downstream-consumer --> It states no patent, product, course, publication or other study that uses
 QTDSA. It explicitly says that QTDSA does not tie to any existing ASRP Kazpatent filing and that no patent basis is
 asserted. See [ECOSYSTEM](ECOSYSTEM.md#patent-connection).
 
@@ -51,9 +51,9 @@ and is not tied to their filings. The full list is on [ECOSYSTEM](ECOSYSTEM.md#r
   whose title, "QTDSA — Quantum Time Deviation Sensor Array", has no "Grade", with a planned repository name
   `qtdsa-quantum-time-deviation-sensor-array`.
 - On 2026-07-18 a pull request (`fix/template-alignment`) aligned the README to the house template, renamed the title
-  to "Quantum-Grade", and removed the planned repository name. The prior specification text was reduced; the planned
+  to "Quantum-Grade"<!-- /claim:f-guides-history-title-changed -->, and removed the planned repository name. The prior specification text was reduced; the planned
   structure and an issue template were kept in new form.
-- At tag `pre-showcase-2026-11` only `main` and `origin/main` existed. No binary files are in the history.
+- At tag `pre-showcase-2026-11` only `main` and `origin/main` existed. <!-- claim:f-guides-no-binary-files-in-history -->No binary files are in the history.<!-- /claim:f-guides-no-binary-files-in-history -->
 
 ## Research team
 

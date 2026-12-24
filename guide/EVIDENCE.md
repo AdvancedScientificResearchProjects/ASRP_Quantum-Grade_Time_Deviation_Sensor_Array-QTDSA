@@ -23,7 +23,7 @@ Five design claims of the README and their state in the repository: design targe
 |---|---|
 | At tag `pre-showcase-2026-11` the repository tracked one file, `README.md`; there was no code, data, hardware or firmware file (the showcase later added `guide/`, `tools/`, `tests/`, `archive/`) | `archive/README_2026-11-19_pre-showcase.md:230` |
 | The document says that no hardware has been built, no firmware written and no measurement data collected | `archive/README_2026-11-19_pre-showcase.md:63` |
-| The title uses the term "Quantum-Grade"; the text does not define it | `archive/README_2026-11-19_pre-showcase.md:1` |
+| <!-- claim:f-guides-quantum-grade-undefined -->The title uses the term "Quantum-Grade"; the text does not define it<!-- /claim:f-guides-quantum-grade-undefined --> | `archive/README_2026-11-19_pre-showcase.md:1` |
 | No QTDSA patent filing exists; the README says the study is exploratory | `archive/README_2026-11-19_pre-showcase.md:333` |
 | The principle is phase and frequency instability, not direct time measurement (a description of the concept) | `archive/README_2026-11-19_pre-showcase.md:68` |
 
@@ -53,13 +53,13 @@ Five design claims of the README and their state in the repository: design targe
 
 These are inconsistencies inside the repository. They are recorded here and **not fixed** in the source.
 
-1. **Minimum channel count.** The specification says a minimum of 8 channels (line 126). Phase 1 of the roadmap
-   says 4–8 channels (line 218). The issue template requires at least 8 (line 275). Which minimum is the gate for
+1. **Minimum channel count.** <!-- claim:f-spec-inconsistency-phase1-vs-min8 -->The specification says a minimum of 8 channels (line 126). Phase 1 of the roadmap
+   says 4–8 channels (line 218).<!-- /claim:f-spec-inconsistency-phase1-vs-min8 --> The issue template requires at least 8 (line 275). Which minimum is the gate for
    Phase 1?
-2. **Resolution wording.** The specification gives "≤ 10–50 ps" (line 134); the issue template gives "≤ 50 ps"
-   (line 276). Is 10 ps a target and 50 ps the requirement, or is a range meant?
-3. **Atomic clock.** Phase 4 is atomic clock integration (line 221). The reference system lists GPSDO, rubidium and
-   OCXO only (lines 139–141). Which reference is intended for Phase 4?
+2. **Resolution wording.** <!-- claim:f-spec-inconsistency-resolution-wording -->The specification gives "≤ 10–50 ps" (line 134); the issue template gives "≤ 50 ps"
+   (line 276).<!-- /claim:f-spec-inconsistency-resolution-wording --> Is 10 ps a target and 50 ps the requirement, or is a range meant?
+3. **Atomic clock.** <!-- claim:s-qtdsa-atomic-clock-reference-gap -->Phase 4 is atomic clock integration (line 221). The reference system lists GPSDO, rubidium and
+   OCXO only (lines 139–141).<!-- /claim:s-qtdsa-atomic-clock-reference-gap --> Which reference is intended for Phase 4?
 4. **Security level.** Four data classification levels are defined (lines 322–327). None is assigned to this README
    or to any planned file. Which level applies to the public repository?
 5. **Planned files.** The planned tree includes `metadata.yaml` and three `docs/` files (lines 243, 258–261). None exists
@@ -70,4 +70,4 @@ These are inconsistencies inside the repository. They are recorded here and **no
 ## How to read the numbers
 
 Channel counts, resolution and the number of roadmap phases on these pages are computed from the README by
-`tools/facts.py`. A number here is a design value; it becomes a result only when a measurement is in the repository.
+`tools/facts.py`.<!-- /claim:s-qtdsa-numbers-computed-by-script --> A number here is a design value; it becomes a result only when a measurement is in the repository.

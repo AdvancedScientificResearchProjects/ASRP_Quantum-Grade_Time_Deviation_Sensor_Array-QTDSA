@@ -14,7 +14,7 @@ Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap ph
 
 <div align="center">
 
-**Advanced multi-channel system for ultra-precise measurement of time and frequency deviations using heterogeneous oscillator arrays**
+**<!-- claim:s-qtdsa-array-definition -->Advanced multi-channel system for ultra-precise measurement of time and frequency deviations using heterogeneous oscillator arrays<!-- /claim:s-qtdsa-array-definition -->**
 
 [![ASRP](https://img.shields.io/badge/ASRP-Research-blue)](https://github.com/AdvancedScientificResearchProjects)
 ![Language](https://img.shields.io/badge/Language-EN%2FRU-brightgreen)
@@ -28,7 +28,7 @@ Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap ph
 
 </div>
 
-> **Reading guide.** Badges and numbers describe the design, not measurements. Nothing here is a validated result.
+> **Reading guide.** <!-- claim:f-spec-no-validated-result -->Badges and numbers describe the design, not measurements. Nothing here is a validated result.<!-- /claim:f-spec-no-validated-result -->
 > Numbers are design targets and specification values unless a page says otherwise; see [Claimed vs shown](#claimed-vs-shown).
 
 ---
@@ -40,7 +40,7 @@ Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap ph
 > **If this work is valuable to you — support us.** 7 patron tiers from Principal Philanthropist to Individual Contributor.
 >
 > **Support:** <https://asrp.tech/en/patrons>
-> **Investment inquiries:** _pending — provide URL when available_
+> **Investment inquiries:** _pending — provide URL when available_<!-- /claim:f-guides-open-investment-contact-pending -->
 
 </div>
 
@@ -56,7 +56,7 @@ Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap ph
 | 🗺️ [Roadmap](#roadmap) | Four phases · 0 of 4 started · [guide/DESIGN.md](guide/DESIGN.md#roadmap) |
 | 📁 [Structure](#structure) | Planned repository layout · Planned, not created · [guide/DESIGN.md](guide/DESIGN.md#planned-structure) |
 | 🧩 [Issue templates](#issue-templates) | Reference task for the measurement core · Defined · [guide/DESIGN.md](guide/DESIGN.md#issue-template) |
-| 👥 [Research team](#research-team) | Contributors · Not yet published · [guide/STUDY.md](guide/STUDY.md#research-team) |
+| 👥 [Research team](#research-team) | <!-- claim:f-guides-team-roster-tbd -->Contributors · Not yet published · [guide/STUDY.md](guide/STUDY.md#research-team)<!-- /claim:f-guides-team-roster-tbd --> |
 | 🔒 [Security](#security) | Data classification levels · Standard, applies · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#data-classification) |
 | 📜 [Patent connection](#patent-connection) | IP basis, if any · No QTDSA filing · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#patent-connection) |
 | 🌐 [ASRP ecosystem](#asrp-ecosystem) | Sibling repositories and patent applications · Current · [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md) |
@@ -66,20 +66,20 @@ Hero banner: QTDSA concept stage, 4 sensor types, 8 to 64 channels, 4 roadmap ph
 
 ## Overview
 
-QTDSA is a hardware, firmware and software concept for a multi-channel system. It infers time deviation
-indirectly: it measures phase and frequency instability across a heterogeneous array of independent
-oscillators (quartz, TCXO, OCXO and experimental MCU-based clocks), compensates for cable, hardware and
+QTDSA is a hardware, firmware and software concept for a multi-channel system.<!-- /claim:s-qtdsa-concept-definition --> <!-- claim:f-spec-principle-indirect -->It infers time deviation
+indirectly: it measures phase and frequency instability<!-- /claim:f-spec-principle-indirect --> across a heterogeneous array of independent<!-- claim:f-spec-heterogeneous-array -->
+oscillators (quartz, TCXO, OCXO and experimental MCU-based clocks)<!-- /claim:f-spec-heterogeneous-array -->, compensates for cable, hardware and
 communication delays, and visualizes the result at high resolution.
 
 **Key principle:** the system does not measure time directly. It measures phase, frequency and their
-fluctuations, and infers time deviation from them. **This system is not a clock — it is a detector of instability.**
+fluctuations, and infers time deviation from them. <!-- claim:f-spec-not-a-clock -->**This system is not a clock — it is a detector of instability.**<!-- /claim:f-spec-not-a-clock -->
 
 Full page: [guide/STUDY.md](guide/STUDY.md) (what the study is, why it exists, what it depends on).
 
 ## Claimed vs shown
 
 **Status: concept / design stage.** This repository defines the specification, the architecture and the
-roadmap only. No hardware has been built, no firmware written and no measurement data collected. The
+roadmap only. <!-- claim:f-spec-concept-stage-no-hardware -->No hardware has been built, no firmware written and no measurement data collected.<!-- /claim:f-spec-concept-stage-no-hardware --> The
 table below separates what the README states from what the repository shows.
 
 <picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="guide/assets/diagrams/claimed-vs-shown.en.svg" alt="Claimed versus shown: five design claims and their state"></picture>
@@ -95,10 +95,10 @@ Full page: [guide/EVIDENCE.md](guide/EVIDENCE.md) (every row with its source lin
 ## Technical specification
 
 The specification covers thirteen areas: system concept, architecture, sensor array, measurement core,
-reference system, delay compensation, communication, software, UI, environmental factors, experimental modes,
-hardware blocks and limitations. Headline values: a minimum of 8 channels with a 16–64 channel target;
-a resolution of 10–50 ps; quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.
-MCU clocks are experimental and only an auxiliary channel.
+reference system, delay compensation<!-- /claim:s-qtdsa-spec-thirteen-areas -->, communication, software, UI, environmental factors, experimental modes,
+hardware blocks and limitations. Headline values: <!-- claim:f-spec-channels-min8-target16-64 -->a minimum of 8 channels with a 16–64 channel target<!-- /claim:f-spec-channels-min8-target16-64 -->;<!-- claim:f-spec-resolution-10-50ps -->
+a resolution of 10–50 ps<!-- /claim:f-spec-resolution-10-50ps -->; <!-- claim:s-qtdsa-quartz-range-fpga -->quartz resonators from 32 kHz to 50 MHz; an FPGA measurement core with a TDC.<!-- /claim:s-qtdsa-quartz-range-fpga --><!-- claim:f-spec-mcu-auxiliary -->
+MCU clocks are experimental and only an auxiliary channel.<!-- /claim:f-spec-mcu-auxiliary -->
 
 <picture><source media="(max-width: 600px)" srcset="guide/assets/diagrams/measurement-chain-mobile.en.svg"><img src="guide/assets/diagrams/measurement-chain.en.svg" alt="Measurement chain: oscillators, measurement core, delay compensation, metrics"></picture>
 
@@ -113,22 +113,22 @@ Full page: [guide/DESIGN.md](guide/DESIGN.md).
 ## Roadmap
 
 Four phases: 4–8 channels; 16+ channels with delay compensation; a distributed system; atomic clock
-integration. **None of the four phases has started.**
+integration.<!-- /claim:f-spec-roadmap-four-phases --> <!-- claim:f-spec-roadmap-none-started -->**None of the four phases has started.**<!-- /claim:f-spec-roadmap-none-started -->
 
 Full page: [guide/DESIGN.md](guide/DESIGN.md#roadmap).
 
 ## Structure
 
-At tag `pre-showcase-2026-11` the repository held only this `README.md` (archive line 230: `git ls-tree -r --name-only HEAD` returned only `README.md`); the showcase then added `guide/`, `tools/`, `tests/` and `archive/`. The tree below is still the planned product layout and is not created.
-The layout below (hardware, firmware, software, docs) is the **planned** structure referenced by the
-specification. It is not created yet.
+At tag `pre-showcase-2026-11` the repository held only this `README.md`<!-- /claim:s-qtdsa-pre-showcase-readme-only --> (archive line 230: `git ls-tree -r --name-only HEAD` returned only `README.md`); the showcase then added `guide/`, `tools/`, `tests/` and `archive/`. The tree below is still the planned product layout and is not created.
+The layout below (hardware, firmware, software, docs) is the **planned** structure referenced by the<!-- claim:f-spec-structure-only-readme -->
+specification. It is not created yet.<!-- /claim:f-spec-structure-only-readme -->
 
 Full page: [guide/DESIGN.md](guide/DESIGN.md#planned-structure).
 
 ## Issue templates
 
 The reference task asks for a multi-channel measurement core: at least 8 channels, phase resolution of 50 ps
-or better, synchronous acquisition and integration with a reference clock.
+or better, synchronous acquisition and integration with a reference clock.<!-- /claim:f-spec-issue-template-core -->
 
 Full page: [guide/DESIGN.md](guide/DESIGN.md#issue-template).
 
@@ -141,28 +141,28 @@ Full page: [guide/STUDY.md](guide/STUDY.md#research-team).
 ## Security
 
 The specification defines four data classification levels (PUBLIC, RESEARCH, RESTRICTED, INTERNAL). It does not
-say which level applies to this README; that is an open question.
+say which level applies to this README<!-- /claim:f-guides-open-security-level-unassigned -->; that is an open question.
 
 Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#data-classification).
 
 ## Patent connection
 
-**No QTDSA patent application exists.** The study is exploratory and does not tie to any existing ASRP Kazpatent
-filing. The patent applications listed for the ecosystem are context only, and **an application is not a granted patent**.
+**No QTDSA patent application exists.**<!-- /claim:f-spec-no-qtdsa-patent --> The study is exploratory and does not tie to any existing ASRP Kazpatent
+filing. <!-- claim:f-spec-ecosystem-patents-not-basis -->The patent applications listed for the ecosystem are context only<!-- /claim:f-spec-ecosystem-patents-not-basis -->, and **an application is not a granted patent**.
 
 Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#patent-connection).
 
 ## ASRP ecosystem
 
 Six related research repositories (three hyperbolic-field studies, ASRP.art, a UAP study and PLFM RADAR) and four
-patent applications, listed for context. Neither list is a dependency of QTDSA.
+patent applications, listed for context.<!-- /claim:s-qtdsa-ecosystem-counts --> <!-- claim:s-qtdsa-ecosystem-no-dependency -->Neither list is a dependency of QTDSA.<!-- /claim:s-qtdsa-ecosystem-no-dependency -->
 
 Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md).
 
 ## Open questions
 
 The inconsistencies found inside this repository (channel minimum, resolution wording, security level, planned
-files) are listed without being fixed in the source.
+files) are listed without being fixed in the source.<!-- /claim:s-qtdsa-inconsistencies-unfixed -->
 
 Full page: [guide/EVIDENCE.md](guide/EVIDENCE.md#open-questions).
 
@@ -177,7 +177,7 @@ Full page: [guide/ECOSYSTEM.md](guide/ECOSYSTEM.md#contact).
 
 <div align="center">
 
-**Last Updated:** July 2026
+**Last Updated:** July 2026<!-- /claim:f-guides-last-updated-july-2026 -->
 
 **Status:** Concept and technical specification defined; no hardware built, no firmware written, no measurement
 data collected yet.
