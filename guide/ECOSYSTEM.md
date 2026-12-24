@@ -29,8 +29,8 @@ These are listed as related repositories. The README names no dependency on them
 ## Patent Portfolio (applications, not granted)
 
 **Listed for ecosystem context only.** None of these is the IP basis for QTDSA (see [Patent connection](#patent-connection)).
-The "Application" column is the README's own text. The status of each application is not established by this
-repository. The repository does not name the applicants; an application is not a granted patent.
+The "Application" column is the README's own text. <!-- claim:f-guides-patent-applications-not-granted -->The status of each application is not established by this
+repository.<!-- /claim:f-guides-patent-applications-not-granted --> The repository does not name the applicants; an application is not a granted patent.
 
 | Patent | Application | Link |
 |---|---|---|
@@ -68,8 +68,8 @@ Individual Contributor. Investment inquiries are pending: the URL has not been p
 | Website | [asrp.tech](https://asrp.tech) |
 | Email | info@asrp.tech |
 
-The README names the organization in its contact table only. It does not state that the organization holds the
-patent applications listed above.
+The README names the organization in its contact table only. <!-- claim:f-guides-organization-not-stated-as-holder -->It does not state that the organization holds the
+patent applications listed above.<!-- /claim:f-guides-organization-not-stated-as-holder -->
 
 ## Navigation
 

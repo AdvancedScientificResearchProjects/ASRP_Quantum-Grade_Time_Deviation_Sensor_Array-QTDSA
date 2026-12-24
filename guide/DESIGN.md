@@ -55,7 +55,7 @@ The system measures phase, frequency and their fluctuations; it does not read ti
 
 ## 5. Reference system
 
-- GPSDO
+- GPSDO<!-- /claim:s-qtdsa-reference-system -->
 - Rubidium standard
 - OCXO (fallback)
 
@@ -67,20 +67,20 @@ Model:
 T_corrected = T_measured − T_cable − T_hw − T_comm
 ```
 
-Sources of delay: cables, connectors, FPGA latency, communication. The model is a formula in the specification
-and has not been validated.
+Sources of delay: cables, connectors, FPGA latency, communication. <!-- claim:f-guides-delay-model-unvalidated -->The model is a formula in the specification
+and has not been validated.<!-- /claim:f-guides-delay-model-unvalidated -->
 
 ## 7. Communication
 
 - USB-C
 - Ethernet
-- Wi-Fi and Bluetooth: user interface only
+- Wi-Fi and Bluetooth: user interface only<!-- /claim:f-guides-fpga-required-wireless-ui-only -->
 
 ## 8. Software
 
 **Features:** phase plots, frequency drift, channel comparison, data logging.
 
-**Metrics:** Δf / f, Δφ(t), Allan deviation σ_y(τ).
+**Metrics:** <!-- claim:f-spec-metrics-allan -->Δf / f, Δφ(t), Allan deviation σ_y(τ)<!-- /claim:f-spec-metrics-allan -->.
 
 ## 9. UI
 
@@ -88,11 +88,11 @@ Scientific style, overlay plots, scale down to nanoseconds, dark mode.
 
 ## 10. Environmental factors
 
-Temperature, vibration, electromagnetic fields.
+Temperature, vibration, electromagnetic fields.<!-- /claim:f-spec-environmental-factors -->
 
 ## 11. Experimental modes
 
-- Differential mode
+- Differential mode<!-- /claim:s-qtdsa-experimental-modes -->
 - Reference mode
 - Distributed mode
 
@@ -105,7 +105,7 @@ Temperature, vibration, electromagnetic fields.
 
 ## 13. Limitations
 
-- Quartz is not absolute time. An MCU is not a precision time source. A wireless link is not precise measurement.
+- Quartz is not absolute time. An MCU is not a precision time source. A wireless link is not precise measurement.<!-- /claim:f-guides-limitations-quartz-mcu-wireless -->
 
 ## Roadmap
 
@@ -162,6 +162,6 @@ multiple oscillator channels with picosecond-level resolution.
 - Design TDC module
 - Implement phase comparator
 - Add calibration routine
-- Validate with identical signal input
+- Validate with identical signal input<!-- /claim:f-guides-validation-by-identical-signal -->
 
 The Russian version of the template in the README uses the same requirements.
