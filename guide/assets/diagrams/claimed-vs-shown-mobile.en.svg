@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 646" width="480" height="646" role="img" aria-labelledby="t d"><title id="t">Claimed versus shown</title><desc id="d">Five design claims of the README and their state in the repository: design targets, a formula, a plan and an unasserted patent basis; nothing is measured or built.</desc><defs><marker id='arr' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#8ea0d6'/></marker><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient></defs><rect width="480" height="646" rx="18" fill="url(#bg)"/>
+<rect x="24" y="25" width="10" height="10" rx="2" fill="#e6ecff"/>
+<text x="44" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4ecdc4" font-weight="700" text-anchor="start">Topic</text>
+<rect x="24" y="46" width="10" height="10" rx="2" fill="#8ea0d6"/>
+<text x="44" y="59" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4ecdc4" font-weight="700" text-anchor="start">What the README states (claim)</text>
+<rect x="24" y="67" width="10" height="10" rx="2" fill="#ffa657"/>
+<text x="44" y="80" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4ecdc4" font-weight="700" text-anchor="start">State in this repository</text>
+<rect x="24" y="105" width="432" height="92" rx="10" fill="#0b1430" stroke="#6f9bff" stroke-width="1"/>
+<text x="40" y="133" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e6ecff" font-weight="700" text-anchor="start">Channels</text>
+<text x="40" y="159" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">Minimum 8, target 16–64 channels</text>
+<text x="40" y="184" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffa657" font-weight="700" text-anchor="start">DESIGN TARGET: no hardware</text>
+<rect x="24" y="207" width="432" height="92" rx="10" fill="#0b1430" stroke="#6f9bff" stroke-width="1"/>
+<text x="40" y="235" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e6ecff" font-weight="700" text-anchor="start">Resolution</text>
+<text x="40" y="261" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">≤ 10–50 ps (issue template: ≤ 50 ps)</text>
+<text x="40" y="286" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffa657" font-weight="700" text-anchor="start">NOT SHOWN: no measurement</text>
+<rect x="24" y="309" width="432" height="113" rx="10" fill="#0b1430" stroke="#6f9bff" stroke-width="1"/>
+<text x="40" y="337" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e6ecff" font-weight="700" text-anchor="start">Delay model</text>
+<text x="40" y="363" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">T_corrected = T_measured − T_cable − T_hw −</text>
+<text x="40" y="384" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">T_comm</text>
+<text x="40" y="409" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffa657" font-weight="700" text-anchor="start">FORMULA ONLY: not validated</text>
+<rect x="24" y="432" width="432" height="92" rx="10" fill="#0b1430" stroke="#6f9bff" stroke-width="1"/>
+<text x="40" y="460" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e6ecff" font-weight="700" text-anchor="start">Roadmap</text>
+<text x="40" y="486" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">4 phases, atomic clock integration last</text>
+<text x="40" y="511" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffa657" font-weight="700" text-anchor="start">PLAN ONLY: none started</text>
+<rect x="24" y="534" width="432" height="92" rx="10" fill="#0b1430" stroke="#6f9bff" stroke-width="1"/>
+<text x="40" y="562" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e6ecff" font-weight="700" text-anchor="start">Patent basis</text>
+<text x="40" y="588" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#8ea0d6" font-weight="400" text-anchor="start">No filing; none asserted in the README</text>
+<text x="40" y="613" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#ffa657" font-weight="700" text-anchor="start">NOT ASSERTED: exploratory</text>
+</svg>

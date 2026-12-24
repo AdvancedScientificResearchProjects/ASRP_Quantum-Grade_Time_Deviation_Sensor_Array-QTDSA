@@ -9,7 +9,13 @@ what it **claims but does not prove**, and what is **not yet done**. Every row n
 [the archived README](../archive/README_2026-11-19_pre-showcase.md) (the same bytes as the repository's `README.md`
 at tag `pre-showcase-2026-11`). Nothing here is a measured result.
 
-![Claimed versus shown](assets/diagrams/claimed-vs-shown.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="assets/diagrams/claimed-vs-shown.en.svg" alt="Claimed versus shown"></picture>
+
+<details><summary>Figure description</summary>
+
+Five design claims of the README and their state in the repository: design targets, a formula, a plan and an unasserted patent basis; nothing is measured or built.
+
+</details>
 
 ## Proven by the repository
 
@@ -23,15 +29,15 @@ at tag `pre-showcase-2026-11`). Nothing here is a measured result.
 
 ## Claimed but not proven
 
-| Claim | Source | What is missing |
-|---|---|---|
-| Minimum 8 channels, target 16–64 | `archive/README_2026-11-19_pre-showcase.md:126` | Design target; no hardware |
-| Resolution 10–50 ps | `archive/README_2026-11-19_pre-showcase.md:134` | No measurement in the repository |
-| MCU clocks are experimental and only an auxiliary channel | `archive/README_2026-11-19_pre-showcase.md:121` | Stated limitation; not tested |
-| Delay model `T_corrected = T_measured − T_cable − T_hw − T_comm` | `archive/README_2026-11-19_pre-showcase.md:148` | A formula in the specification; not validated |
-| Four phases, atomic clock integration last | `archive/README_2026-11-19_pre-showcase.md:221` | Plan only |
-| "This system is not a clock — it is a detector of instability." | `archive/README_2026-11-19_pre-showcase.md:71` | Interpretation of the concept |
-| Issue template: phase resolution of 50 ps or better | `archive/README_2026-11-19_pre-showcase.md:276` | Requirement, not result |
+| Claim | Source · What is missing |
+|---|---|
+| Minimum 8 channels, target 16–64 | `archive/README_2026-11-19_pre-showcase.md:126` · Design target; no hardware |
+| Resolution 10–50 ps | `archive/README_2026-11-19_pre-showcase.md:134` · No measurement in the repository |
+| MCU clocks are experimental and only an auxiliary channel | `archive/README_2026-11-19_pre-showcase.md:121` · Stated limitation; not tested |
+| Delay model `T_corrected = T_measured − T_cable − T_hw − T_comm` | `archive/README_2026-11-19_pre-showcase.md:148` · A formula in the specification; not validated |
+| Four phases, atomic clock integration last | `archive/README_2026-11-19_pre-showcase.md:221` · Plan only |
+| "This system is not a clock — it is a detector of instability." | `archive/README_2026-11-19_pre-showcase.md:71` · Interpretation of the concept |
+| Issue template: phase resolution of 50 ps or better | `archive/README_2026-11-19_pre-showcase.md:276` · Requirement, not result |
 
 ## Not yet done (the README's own status lines)
 
